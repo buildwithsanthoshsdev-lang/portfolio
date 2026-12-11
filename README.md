@@ -1,8 +1,8 @@
 <div align="center">
 
-<video src="https://github.com/buildwithsanthoshsdev-lang/portfolio/raw/main/public/banner.mp4" autoplay loop muted playsinline controls width="100%"></video>
-
-[▶ Watch Portfolio Banner Video (`banner.mp4`)](https://github.com/buildwithsanthoshsdev-lang/portfolio/raw/main/public/banner.mp4)
+<a href="https://github.com/buildwithsanthoshsdev-lang/portfolio">
+  <img src="public/banner.gif" alt="Webnovas — Santhosh S Full-Stack & AI Engineering Portfolio" width="100%" />
+</a>
 
 <br/><br/>
 
