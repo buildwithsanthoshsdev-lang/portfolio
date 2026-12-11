@@ -6,15 +6,19 @@
 
 <br/><br/>
 
-# Santhosh S — Product Designer & Full-Stack AI Engineer
+<h2>Santhosh S — Product Designer &amp; Full-Stack AI Engineer</h2>
 
-**Full-Stack Web Applications · UI/UX Product Design · Autonomous AI Agents · Enterprise Cloud & SaaS**
+<p>
+  <sub>Full-Stack Web Applications &nbsp;·&nbsp; UI/UX Product Design &nbsp;·&nbsp; Autonomous AI Agents &nbsp;·&nbsp; Enterprise Cloud &amp; SaaS</sub>
+</p>
 
-[![React 19](https://img.shields.io/badge/React-19-087EA4?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
-[![Vite 8](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
-[![Node.js](https://img.shields.io/badge/Node.js-Express%205-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
-[![Supabase](https://img.shields.io/badge/Supabase-Auth%20%26%20DB-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
-[![Docker](https://img.shields.io/badge/Docker-CI%2FCD-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
+<p>
+  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-19-0f172a?style=flat&logo=react&logoColor=38bdf8" alt="React 19" /></a>
+  <a href="https://vite.dev/"><img src="https://img.shields.io/badge/Vite-8-0f172a?style=flat&logo=vite&logoColor=a78bfa" alt="Vite 8" /></a>
+  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-Express%205-0f172a?style=flat&logo=nodedotjs&logoColor=4ade80" alt="Node.js" /></a>
+  <a href="https://supabase.com/"><img src="https://img.shields.io/badge/Supabase-Auth%20%26%20DB-0f172a?style=flat&logo=supabase&logoColor=3ecf8e" alt="Supabase" /></a>
+  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-CI%2FCD-0f172a?style=flat&logo=docker&logoColor=38bdf8" alt="Docker" /></a>
+</p>
 
 </div>
 
