@@ -109,31 +109,31 @@ A high-performance, multi-page engineering portfolio and client consultation pla
   <tr>
     <td align="center" width="20%">
       <a href="https://www.lntecc.com/" target="_blank">
-        <img src="public/client-logos/lntecc.png" width="56" height="56" alt="L&amp;T Construction" /><br/>
+        <img src="public/readme-logos/lntecc.png" width="84" height="84" alt="L&amp;T Construction" /><br/>
         <sub><b>L&amp;T ECC</b></sub>
       </a>
     </td>
     <td align="center" width="20%">
       <a href="https://www.bricknbolt.com/ce/home-construction-in-chennai" target="_blank">
-        <img src="public/client-logos/bricknbolt.svg" width="56" height="56" alt="Brick&amp;Bolt" /><br/>
+        <img src="public/readme-logos/bricknbolt.svg" width="84" height="84" alt="Brick&amp;Bolt" /><br/>
         <sub><b>Brick&amp;Bolt</b></sub>
       </a>
     </td>
     <td align="center" width="20%">
       <a href="https://www.volcafe.com/network/china-origin" target="_blank">
-        <img src="public/client-logos/volcafe.png" width="56" height="56" alt="Volcafe" /><br/>
+        <img src="public/readme-logos/volcafe.png" width="84" height="84" alt="Volcafe" /><br/>
         <sub><b>Volcafe</b></sub>
       </a>
     </td>
     <td align="center" width="20%">
       <a href="https://www.myholidaytours.in/" target="_blank">
-        <img src="public/client-logos/my-holiday-tours.png" width="56" height="56" alt="My Holiday Tours" /><br/>
+        <img src="public/readme-logos/my-holiday-tours.png" width="84" height="84" alt="My Holiday Tours" /><br/>
         <sub><b>My Holiday Tours</b></sub>
       </a>
     </td>
     <td align="center" width="20%">
       <a href="https://www.thennaiyan.com/" target="_blank">
-        <img src="public/client-logos/thennaiyan.png" width="56" height="56" alt="Thennaiyan" /><br/>
+        <img src="public/readme-logos/thennaiyan.png" width="84" height="84" alt="Thennaiyan" /><br/>
         <sub><b>Thennaiyan</b></sub>
       </a>
     </td>
@@ -141,31 +141,31 @@ A high-performance, multi-page engineering portfolio and client consultation pla
   <tr>
     <td align="center" width="20%">
       <a href="https://welcomemadurai.com/" target="_blank">
-        <img src="public/client-logos/welcome-madurai.svg" width="56" height="56" alt="Welcome Madurai" /><br/>
+        <img src="public/readme-logos/welcome-madurai.svg" width="84" height="84" alt="Welcome Madurai" /><br/>
         <sub><b>Welcome Madurai</b></sub>
       </a>
     </td>
     <td align="center" width="20%">
       <a href="https://maduraikarthiktravels.com/" target="_blank">
-        <img src="public/client-logos/madurai-karthik-travels.png" width="56" height="56" alt="Madurai Karthik Travels" /><br/>
+        <img src="public/readme-logos/madurai-karthik-travels.png" width="84" height="84" alt="Madurai Karthik Travels" /><br/>
         <sub><b>Karthik Travels</b></sub>
       </a>
     </td>
     <td align="center" width="20%">
       <a href="https://samyukthatravels.in/" target="_blank">
-        <img src="public/client-logos/samyuktha-travels.webp" width="56" height="56" alt="Samyuktha Travels" /><br/>
+        <img src="public/readme-logos/samyuktha-travels.png" width="84" height="84" alt="Samyuktha Travels" /><br/>
         <sub><b>Samyuktha Travels</b></sub>
       </a>
     </td>
     <td align="center" width="20%">
       <a href="https://www.maduraibesttoursandtravels.in/" target="_blank">
-        <img src="public/client-logos/madurai-best-tours.png" width="56" height="56" alt="Madurai Best Tours" /><br/>
+        <img src="public/readme-logos/madurai-best-tours.png" width="84" height="84" alt="Madurai Best Tours" /><br/>
         <sub><b>Madurai Best Tours</b></sub>
       </a>
     </td>
     <td align="center" width="20%">
       <a href="https://mm3dprinter.com/" target="_blank">
-        <img src="public/client-logos/mm-3d-printer.svg" width="56" height="56" alt="MM 3D Printer" /><br/>
+        <img src="public/readme-logos/mm-3d-printer.svg" width="84" height="84" alt="MM 3D Printer" /><br/>
         <sub><b>MM 3D Printer</b></sub>
       </a>
     </td>
@@ -173,31 +173,31 @@ A high-performance, multi-page engineering portfolio and client consultation pla
   <tr>
     <td align="center" width="20%">
       <a href="https://www.indiacakes.com/cake-shop/thullukkuttinayakkanur/bapa-bakery-madurai" target="_blank">
-        <img src="public/client-logos/bapa-bakery-indiacakes.jpeg" width="56" height="56" alt="Bapa Bakery" /><br/>
+        <img src="public/readme-logos/bapa-bakery.png" width="84" height="84" alt="Bapa Bakery" /><br/>
         <sub><b>Bapa Bakery</b></sub>
       </a>
     </td>
     <td align="center" width="20%">
       <a href="https://chinacoffeebeans.com/faq/" target="_blank">
-        <img src="public/client-logos/china-coffee-beans.svg" width="56" height="56" alt="China Coffee Beans" /><br/>
+        <img src="public/readme-logos/china-coffee-beans.svg" width="84" height="84" alt="China Coffee Beans" /><br/>
         <sub><b>China Coffee Beans</b></sub>
       </a>
     </td>
     <td align="center" width="20%">
       <a href="https://websitevice.com/construction-examples" target="_blank">
-        <img src="public/client-logos/websitevice.svg" width="56" height="56" alt="WebsiteVice" /><br/>
+        <img src="public/readme-logos/websitevice.svg" width="84" height="84" alt="WebsiteVice" /><br/>
         <sub><b>WebsiteVice</b></sub>
       </a>
     </td>
     <td align="center" width="20%">
       <a href="https://wa.me/919751809288" target="_blank">
-        <img src="public/whatsapp-bot-logo.svg" width="56" height="56" alt="WhatsApp AI Automation" /><br/>
+        <img src="public/readme-logos/whatsapp-bot.svg" width="84" height="84" alt="WhatsApp AI Automation" /><br/>
         <sub><b>WhatsApp AI Bot</b></sub>
       </a>
     </td>
     <td align="center" width="20%">
       <a href="https://github.com/buildwithsanthoshsdev-lang/portfolio" target="_blank">
-        <img src="public/ai-petals-logo.svg" width="56" height="56" alt="AI Studio" /><br/>
+        <img src="public/readme-logos/ai-studio.svg" width="84" height="84" alt="AI Studio" /><br/>
         <sub><b>AI Studio</b></sub>
       </a>
     </td>
@@ -276,7 +276,7 @@ npm run build
 <div align="center">
 
 <a href="https://github.com/SSanthosh38" target="_blank">
-  <img src="public/logo2.png" width="54" height="54" alt="Santhosh S" />
+  <img src="public/readme-logos/santhosh-avatar.png" width="76" height="76" alt="Santhosh S" />
 </a>
 
 <br/>
