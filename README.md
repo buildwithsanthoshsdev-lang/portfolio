@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/buildwithsanthoshsdev-lang/portfolio/blob/main/public/banner2.mp4">
-  <img src="public/banner2.gif" alt="Santhosh S — Portfolio Video Banner (banner2.mp4)" width="100%" />
+  <img src="public/banner2.webp" alt="Santhosh S — Portfolio Video Banner (banner2.mp4)" width="100%" />
 </a>
 
 <br/><br/>
