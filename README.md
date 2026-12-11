@@ -1,7 +1,7 @@
 <div align="center">
 
-<a href="https://github.com/buildwithsanthoshsdev-lang/portfolio">
-  <img src="public/readme-banner.jpg" alt="I'M SANTHOSH — Product Designer &amp; Full-Stack Engineer Portfolio" width="100%" />
+<a href="https://github.com/buildwithsanthoshsdev-lang/portfolio/blob/main/public/banner.mp4">
+  <img src="public/banner.gif" alt="Santhosh S — Portfolio Video Banner (banner.mp4)" width="100%" />
 </a>
 
 <br/><br/>
