@@ -1,22 +1,100 @@
 <div align="center">
 
 <a href="https://github.com/buildwithsanthoshsdev-lang/portfolio">
-  <img src="public/banner.gif" alt="Webnovas — Santhosh S Full-Stack & AI Engineering Portfolio" width="100%" />
+  <img src="public/readme-banner.jpg" alt="I'M SANTHOSH — Product Designer &amp; Full-Stack Engineer Portfolio" width="100%" />
 </a>
 
 <br/><br/>
 
-# Webnovas · Santhosh S — Full-Stack & AI Engineering Portfolio
+# Santhosh S — Product Designer & Full-Stack AI Engineer
 
-**Production Web Applications · Autonomous AI Agents · Enterprise Cloud & SaaS Architecture**
+**Full-Stack Web Applications · UI/UX Product Design · Autonomous AI Agents · Enterprise Cloud & SaaS**
 
 [![React 19](https://img.shields.io/badge/React-19-087EA4?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
-[![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
+[![Vite 8](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![Node.js](https://img.shields.io/badge/Node.js-Express%205-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 [![Supabase](https://img.shields.io/badge/Supabase-Auth%20%26%20DB-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
 [![Docker](https://img.shields.io/badge/Docker-CI%2FCD-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://www.docker.com/)
 
 </div>
+
+---
+
+## Executive Overview
+
+A high-performance, multi-page engineering portfolio and client consultation platform built with **React 19**, **Vite 8**, **Express 5**, and **Supabase**. Designed with a dedicated desktop and mobile experience, lazy-loaded capability deep-dives, interactive AI sandboxes, and an integrated **Gmail SMTP 6-Digit OTP Authentication** backend.
+
+---
+
+## Full Website Analysis & Architecture
+
+### 1. Core Pages & Routes
+
+| Section | Route(s) | Description |
+| :--- | :--- | :--- |
+| **Home** | `/` | Hero showcase, interactive service overview, and instant consultation entry |
+| **48+ Projects** | `/project` | Production portfolio across CRM/ERP, travel portals, e-commerce, and AI systems |
+| **About** | `/about` | Engineering background, 5+ years of product design & full-stack experience |
+| **Solutions** | `/solutions` | End-to-end architecture blueprints for web, cloud, and automation |
+| **AI Builder** | `/ai-builder`, `/ai` | Interactive AI workflow & agentic system builder showcase |
+| **Marketing Hub** | `/marketing` | Growth engineering, conversion optimization, and ad format showcases |
+| **Special Deals** | `/deals`, `/special-deals` | Curated engineering & web development packages |
+| **Offer & Contact** | `/offer`, `/contact` | Service packages, project enquiry modal, and direct consultation booking |
+| **Certifications** | `/certificate` | Verified credentials from Meta, Google Cloud, IBM, and Deep Learning |
+| **Client Trust** | `/trust`, `/client-trust` | Enterprise SLA standards, security posture, and client testimonials |
+| **Admin & Database** | `/admin`, `/database` | Protected enquiry management dashboard (`Alt+A` / `Ctrl+Alt+E`) |
+
+### 2. Engineering Capabilities & Deep-Dive Modules
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <h4>Full-Stack &amp; Cloud Engineering</h4>
+      <ul>
+        <li><b>React 19 &amp; Next.js 15 UI</b> (<code>/react-nextjs-ui</code>)</li>
+        <li><b>Full-Stack Web Apps</b> (<code>/full-stack-web-apps</code>)</li>
+        <li><b>Custom Web Development</b> (<code>/custom-web-development</code>)</li>
+        <li><b>High-Converting E-Commerce</b> (<code>/ecommerce-stores</code>)</li>
+        <li><b>TypeScript &amp; JavaScript</b> (<code>/typescript-javascript</code>)</li>
+        <li><b>Node.js &amp; Express APIs</b> (<code>/nodejs-express-apis</code>)</li>
+        <li><b>MongoDB &amp; PostgreSQL</b> (<code>/mongodb-postgresql</code>)</li>
+        <li><b>REST &amp; GraphQL Architectures</b> (<code>/rest-graphql-architectures</code>)</li>
+        <li><b>Microservices &amp; Auth</b> (<code>/microservices-auth</code>)</li>
+        <li><b>AWS / Vercel / Netlify Cloud</b> (<code>/cloud-infrastructure</code>)</li>
+        <li><b>Docker &amp; CI/CD Pipelines</b> (<code>/docker-cicd-pipelines</code>)</li>
+        <li><b>Edge CDN &amp; Custom DNS</b> (<code>/edge-cdn-custom-dns</code>)</li>
+        <li><b>Lighthouse 99 Speed Audits</b> (<code>/lighthouse-speed-audits</code>)</li>
+        <li><b>Zero-Downtime SLA Migration</b> (<code>/zero-downtime-migration</code>)</li>
+      </ul>
+    </td>
+    <td valign="top" width="50%">
+      <h4>AI, Agentic Systems &amp; Certifications</h4>
+      <ul>
+        <li><b>Autonomous AI Assistants</b> (<code>/autonomous-ai-assistant</code>)</li>
+        <li><b>LangGraph Agent Workflows</b> (<code>/langgraph-agent-workflows</code>)</li>
+        <li><b>Enterprise RAG Retrieval</b> (<code>/enterprise-rag-retrieval</code>)</li>
+        <li><b>OpenAI &amp; Anthropic Claude</b> (<code>/openai-anthropic-claude</code>)</li>
+        <li><b>Vector Search &amp; Pinecone</b> (<code>/vector-search-pinecone</code>)</li>
+        <li><b>Interactive Model Sandbox</b> (<code>/interactive-model-sandbox</code>)</li>
+        <li><b>WhatsApp &amp; Email Automation</b> (<code>/whatsapp-email-automation</code>)</li>
+      </ul>
+      <h4>Verified Certifications</h4>
+      <ul>
+        <li><b>Meta Certified Full-Stack</b> (<code>/meta-certified-fullstack</code>)</li>
+        <li><b>Google Cloud Data Engineer</b> (<code>/google-cloud-data-engineer</code>)</li>
+        <li><b>IBM Enterprise Software</b> (<code>/ibm-enterprise-software</code>)</li>
+        <li><b>Deep Learning &amp; AI Agentic Systems</b></li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### 3. Platform Features
+
+- **Mobile-First Navigation Drawer**: Dedicated mobile media drawer (`MobileDrawer.css`) with active state accent bars, expandable submenus, live page search, multi-language selector, and an integrated Build Studio card.
+- **6-Digit Email OTP Authentication Suite**: Express 5 backend (`server/`) powered by Nodemailer Gmail SMTP (`buildwithsanthosh.s.dev@gmail.com`) with 5-minute OTP expiry, 60-second resend cooldown, IP rate limiting, attempt locking, and Resend/Brevo fallbacks.
+- **Multi-Language Support**: Seamless client-side translation persistence across route transitions.
+- **Performance Optimization**: Lazy-loaded route code splitting (`createLazyRoute`), asset optimization, and `UltraFastSpeedSuite`.
 
 ---
 
@@ -116,8 +194,8 @@
     </td>
     <td align="center" width="20%">
       <a href="https://github.com/buildwithsanthoshsdev-lang/portfolio" target="_blank">
-        <img src="public/ai-petals-logo.svg" width="56" height="56" alt="Webnovas AI Studio" /><br/>
-        <sub><b>Webnovas AI</b></sub>
+        <img src="public/ai-petals-logo.svg" width="56" height="56" alt="AI Studio" /><br/>
+        <sub><b>AI Studio</b></sub>
       </a>
     </td>
   </tr>
@@ -142,11 +220,25 @@
 
 ---
 
-## Key Capabilities & Architecture
+## Project Structure
 
-- **48+ Production Projects**: End-to-end web apps, CRM/ERP platforms, travel booking portals, e-commerce storefronts, and AI workflows.
-- **Webnovas OTP Authentication Suite**: Express 5 + Nodemailer Gmail SMTP (`buildwithsanthosh.s.dev@gmail.com`) with 6-digit OTP verification, 5-minute expiry, cooldown, and Resend/Brevo fallbacks.
-- **Responsive Mobile & Desktop Experience**: Dedicated mobile sidebar navigation drawer, Google One-Tap Build studio integration, and multi-language translation support.
+```text
+portfolio-app/
+├── public/                 # Client logos, media assets, and readme-banner.jpg
+├── server/                 # Express 5 backend, Gmail SMTP OTP & enquiry handlers
+│   ├── index.js
+│   ├── emailTransporter.js
+│   ├── otpController.js
+│   └── otpStore.js
+├── src/
+│   ├── components/         # Navbar, Footer, Modals, AI & UI Showcases
+│   ├── pages/              # Lazy-loaded routes (Home, Project, Offer, AI, Cloud)
+│   ├── services/           # Supabase client, enquiryDb, projectStore
+│   ├── styles/             # Modular CSS + MobileDrawer.css + global.css
+│   └── utils/              # Translation shield, audio ping, route prefetch
+├── .env.example            # Environment variable template
+└── vite.config.js          # Vite 8 build configuration
+```
 
 ---
 
@@ -159,13 +251,16 @@ npm install
 # 2. Configure environment variables
 cp .env.example .env
 
-# 3. Start frontend dev server
+# 3. Start frontend development server
 npm run dev
 
-# 4. Start Webnovas OTP & Enquiry backend server
+# 4. Start OTP & enquiry backend server
 npm run server
 
-# 5. Build for production
+# 5. Run OTP endpoint tests
+npm run test:otp
+
+# 6. Build for production
 npm run build
 ```
 
@@ -178,7 +273,7 @@ npm run build
 <div align="center">
 
 <a href="https://github.com/SSanthosh38" target="_blank">
-  <img src="public/logo2.png" width="52" height="52" alt="Santhosh S" />
+  <img src="public/logo2.png" width="54" height="54" alt="Santhosh S" />
 </a>
 
 <br/>
@@ -192,6 +287,6 @@ npm run build
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com)
 
-<sub>© 2026 <b>Webnovas · Santhosh S</b>. All rights reserved.</sub>
+<sub>© 2026 <b>Santhosh S</b>. All rights reserved.</sub>
 
 </div>
