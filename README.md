@@ -42,7 +42,6 @@ A high-performance, multi-page engineering portfolio and client consultation pla
 | **Offer & Contact** | `/offer`, `/contact` | Service packages, project enquiry modal, and direct consultation booking |
 | **Certifications** | `/certificate` | Verified credentials from Meta, Google Cloud, IBM, and Deep Learning |
 | **Client Trust** | `/trust`, `/client-trust` | Enterprise SLA standards, security posture, and client testimonials |
-| **Admin & Database** | `/admin`, `/database` | Protected enquiry management dashboard (`Alt+A` / `Ctrl+Alt+E`) |
 
 ### 2. Engineering Capabilities & Deep-Dive Modules
 
