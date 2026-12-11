@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/jpeg" href="/faveicone.jpeg" />
+  <link rel="shortcut icon" type="image/jpeg" href="/faveicone.jpeg" />
+  <link rel="apple-touch-icon" href="/faveicone.jpeg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santhosh S | Full-Stack Software Engineer</title>
+
+  <!-- PERFORMANCE PRECONNECT & DNS-PREFETCH -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com">
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com">
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+  <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+
+  <!-- CRITICAL: DOM PROTECT SHIELD (Prevents React crash when Google Translate replaces DOM text nodes) -->
+  <script>
+    if (typeof Node === 'function' && Node.prototype) {
+      if (!Node.prototype.__domShieldActive) {
+        Node.prototype.__domShieldActive = true;
+        var origRemoveChild = Node.prototype.removeChild;
+        Node.prototype.removeChild = function (child) {
+          if (child && child.parentNode !== this) {
+            return child;
+          }
+          return origRemoveChild.apply(this, arguments);
+        };
+        var origInsertBefore = Node.prototype.insertBefore;
+        Node.prototype.insertBefore = function (newNode, referenceNode) {
+          if (referenceNode && referenceNode.parentNode !== this) {
+            return newNode;
+          }
+          return origInsertBefore.apply(this, arguments);
+        };
+      }
+    }
+  </script>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&family=Roboto:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=Prata&family=Sora:wght@500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;0,6..96,700;0,6..96,800;1,6..96,700;1,6..96,800;1,6..96,900&family=Cinzel:wght@600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Dancing+Script:wght@600;700&family=Comfortaa:wght@500;600;700&family=Fredoka:wght@500;600;700&family=Righteous&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600;1,700&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,600&family=Source+Sans+3:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- DEVICONS - Tech Stack Logos -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+
+  <!-- FONT AWESOME -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <style>
+    /* Google Translate Clean Stealth Mode - Hides all logos, banners, popups and tooltips */
+    body > .skiptranslate,
+    .goog-te-banner-frame,
+    iframe.goog-te-banner-frame,
+    #goog-gt-tt,
+    #goog-gt-vt,
+    .goog-te-balloon-frame,
+    .goog-tooltip,
+    .goog-tooltip:hover,
+    .goog-logo-link,
+    .goog-te-gadget,
+    .goog-te-gadget-icon,
+    .goog-te-gadget-simple,
+    .goog-te-spinner-pos,
+    .VIpgJd-ZVi9I-ORHb-OEVmcd,
+    .VIpgJd-ZVi9I-ORHb-OEVmcd-ti6hGc,
+    .VIpgJd-ZVi9I-bRP2kg-bN97Pc,
+    .VIpgJd-ZVi9I-hH1Zaf,
+    .VIpgJd-ZVi9I-aZ2wEe,
+    .VIpgJd-ZVi9I-l4eHX-hSRGPd,
+    .VIpgJd-yAWNEb-L7lbkb,
+    .VIpgJd-yAWNEb-VIpgJd-FmSites,
+    iframe[id^=":1."],
+    iframe[id^=":2."],
+    iframe[class*="VIpgJd"],
+    iframe.VIpgJd-ZVi9I-ORHb-OEVmcd {
+      display: none !important;
+      visibility: hidden !important;
+      opacity: 0 !important;
+      width: 0 !important;
+      height: 0 !important;
+      pointer-events: none !important;
+    }
+
+    /* Off-screen Google Translate Container - Active in DOM but totally hidden from user view */
+    #google_translate_element {
+      position: fixed !important;
+      left: -9999px !important;
+      top: -9999px !important;
+      width: 0 !important;
+      height: 0 !important;
+      opacity: 0 !important;
+      pointer-events: none !important;
+      overflow: hidden !important;
+      z-index: -99999 !important;
+    }
+
+    body,
+    html {
+      top: 0px !important;
+      margin-top: 0px !important;
+      position: static !important;
+    }
+
+    .goog-text-highlight {
+      background: transparent !important;
+      box-shadow: none !important;
+    }
+
+    /* Ultra-Fast Translation Feedback Toast */
+    .site-translate-toast {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-20px);
+      background: rgba(15, 23, 42, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      color: #ffffff;
+      padding: 10px 22px;
+      border-radius: 9999px;
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: -0.2px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2), 0 2px 8px rgba(0, 0, 0, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      z-index: 999999;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .site-translate-toast.active {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Live Translation Feedback Toast -->
+  <div id="site_translate_toast" class="site-translate-toast" role="status" aria-live="polite">
+    <span class="site-toast-icon">🌐</span>
+    <span id="site_toast_text">Translating...</span>
+  </div>
+
+  <!-- OFF-SCREEN GOOGLE TRANSLATE MASTER ENGINE (Maintains Active DOM Hook) -->
+  <div id="google_translate_element"></div>
+  <div id="root"></div>
+
+  <!-- GOOGLE TRANSLATE MASTER ENGINE FOR ULTRA-FAST FULL WEBSITE LOCALIZATION -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      try {
+        new google.translate.TranslateElement({
+          pageLanguage: 'en',
+          autoDisplay: false,
+          multilanguagePage: true,
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+        }, 'google_translate_element');
+      } catch (err) {
+        console.warn('Google Translate Init Info:', err);
+      }
+    }
+
+    // Master Cookie Localization Driver
+    function applyGoogtransCookie(targetCode) {
+      var isEn = (!targetCode || targetCode.toLowerCase() === 'en');
+      var code = isEn ? 'en' : targetCode;
+      var host = window.location.hostname;
+      var domains = ['', host, '.' + host];
+
+      // Delete existing cookies across all variants
+      domains.forEach(function (d) {
+        var dStr = d ? '; domain=' + d : '';
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/' + dStr;
+        document.cookie = 'googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/' + dStr;
+      });
+
+      if (!isEn) {
+        var exp = '; expires=Fri, 31 Dec 9999 23:59:59 GMT; path=/';
+        document.cookie = 'googtrans=/en/' + code + exp;
+        domains.forEach(function (d) {
+          if (d) {
+            document.cookie = 'googtrans=/en/' + code + '; domain=' + d + exp;
+          }
+        });
+      }
+    }
+
+    function showTranslationToast(text) {
+      try {
+        var toast = document.getElementById('site_translate_toast');
+        var toastText = document.getElementById('site_toast_text');
+        if (toast && toastText) {
+          toastText.textContent = text || 'Translating...';
+          toast.classList.add('active');
+          clearTimeout(window.__toastTimer);
+          window.__toastTimer = setTimeout(function () {
+            toast.classList.remove('active');
+          }, 1200);
+        }
+      } catch (e) { }
+    }
+
+    // Ultra-Fast Auto-Refresh Full-Page Translation Driver (User selects language -> Auto-refreshes into translated page)
+    window.translateWebsiteTo = function (targetCode, langName) {
+      var code = (targetCode || 'en').trim();
+      var isEn = (code.toLowerCase() === 'en');
+      applyGoogtransCookie(code);
+
+      showTranslationToast(isEn ? 'Switching to English...' : 'Translating to ' + (langName || code) + '...');
+
+      // Also attempt combo trigger if available
+      try {
+        var combo = document.querySelector('.goog-te-combo');
+        if (combo) {
+          combo.value = isEn ? '' : code;
+          combo.dispatchEvent(new Event('change', { bubbles: true }));
+          combo.dispatchEvent(new Event('input', { bubbles: true }));
+        }
+      } catch (e) { }
+
+      // Auto-refresh seamlessly within 120ms to translate the full page completely with zero white screen
+      setTimeout(function () {
+        window.location.reload();
+      }, 120);
+    };
+
+    // Auto-reapply translation after client-side React route transitions
+    window.reapplyTranslationOnRouteChange = function () {
+      try {
+        var saved = localStorage.getItem('selected_portfolio_lang');
+        if (saved) {
+          var parsed = JSON.parse(saved);
+          var code = parsed.gtCode || (parsed.code ? parsed.code.toLowerCase() : 'en');
+          if (code && code !== 'en') {
+            setTimeout(function () {
+              var combo = document.querySelector('.goog-te-combo');
+              if (combo && combo.value !== code) {
+                combo.value = code;
+                combo.dispatchEvent(new Event('change', { bubbles: true }));
+              }
+            }, 120);
+          }
+        }
+      } catch (e) { }
+    };
+
+    // Suppress Google top banner frame, logos & top body offsets without layout thrashing
+    var suppressGoogleBanner = function () {
+      var selectors = [
+        'body > .skiptranslate',
+        '.goog-te-banner-frame',
+        'iframe.goog-te-banner-frame',
+        '#goog-gt-tt',
+        '#goog-gt-vt',
+        '.goog-te-balloon-frame',
+        '.goog-logo-link',
+        '.goog-te-spinner-pos',
+        '.VIpgJd-ZVi9I-ORHb-OEVmcd',
+        '.VIpgJd-ZVi9I-ORHb-OEVmcd-ti6hGc',
+        '.VIpgJd-ZVi9I-bRP2kg-bN97Pc',
+        '.VIpgJd-ZVi9I-hH1Zaf',
+        '.VIpgJd-ZVi9I-aZ2wEe',
+        '.VIpgJd-ZVi9I-l4eHX-hSRGPd',
+        '.VIpgJd-yAWNEb-L7lbkb'
+      ];
+      for (var i = 0; i < selectors.length; i++) {
+        var els = document.querySelectorAll(selectors[i]);
+        for (var j = 0; j < els.length; j++) {
+          var el = els[j];
+          if (el) {
+            el.style.display = 'none';
+            el.style.visibility = 'hidden';
+            el.style.opacity = '0';
+            el.style.width = '0';
+            el.style.height = '0';
+            el.style.pointerEvents = 'none';
+          }
+        }
+      }
+      if (document.body) {
+        if (document.body.style.top && document.body.style.top !== '0px') {
+          document.body.style.top = '0px';
+        }
+        if (document.body.style.marginTop && document.body.style.marginTop !== '0px') {
+          document.body.style.marginTop = '0px';
+        }
+      }
+    };
+    window.addEventListener('DOMContentLoaded', function () {
+      suppressGoogleBanner();
+      try {
+        if (document.body) {
+          var bodyObserver = new MutationObserver(suppressGoogleBanner);
+          bodyObserver.observe(document.body, {
+            attributes: true,
+            attributeFilter: ['style', 'class'],
+            childList: true
+          });
+        }
+      } catch (e) { }
+    });
+    window.addEventListener('load', suppressGoogleBanner);
+
+    try {
+      var htmlObserver = new MutationObserver(suppressGoogleBanner);
+      htmlObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['style', 'class'] });
+    } catch (e) { }
+  </script>
+  <script type="text/javascript" async defer
+    src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>

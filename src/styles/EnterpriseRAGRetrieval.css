@@ -1,0 +1,651 @@
+/* ==========================================================================
+   ENTERPRISE RAG RETRIEVAL & VECTOR ARCHITECTURES STYLES
+   Exact Meta Webinars / Video Training Layout with Pure Animated White-Box Logo Showcases
+   ========================================================================== */
+
+:root {
+  --rag-primary: #0064e0;
+  --rag-primary-hover: #0052b8;
+  --rag-dark: #0f172a;
+  --rag-text: #1e293b;
+  --rag-muted: #475569;
+  --rag-border: #e2e8f0;
+  --rag-border-light: #f1f5f9;
+  --rag-radius-sm: 8px;
+  --rag-radius-md: 14px;
+  --rag-radius-lg: 20px;
+  --rag-radius-pill: 9999px;
+  --rag-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --rag-transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.rag-page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: var(--rag-text);
+  font-family: var(--rag-font);
+  overflow-x: hidden;
+  padding-top: 80px;
+}
+
+.rag-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.rag-eyebrow {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+/* ==========================================================================
+   1. HERO SECTION (Soft Pastel Ambient Gradient Header from Image 2)
+   ========================================================================== */
+.rag-hero-section {
+  padding: 50px 0 70px;
+  background: linear-gradient(
+    135deg,
+    #edf5ff 0%,
+    #f3e8ff 35%,
+    #e0f2fe 70%,
+    #e6fffa 100%
+  );
+  border-bottom: 1px solid var(--rag-border-light);
+}
+
+.rag-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.rag-hero-content {
+  max-width: 520px;
+}
+
+.rag-hero-title {
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.rag-hero-description {
+  font-size: 19.5px;
+  line-height: 1.7;
+  color: #334155;
+  margin-bottom: 28px;
+}
+
+.rag-hero-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.rag-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 28px;
+  background-color: var(--rag-primary);
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--rag-radius-pill);
+  text-decoration: none;
+  transition: var(--rag-transition);
+  box-shadow: 0 4px 14px rgba(0, 100, 224, 0.25);
+  border: none;
+  cursor: pointer;
+}
+
+.rag-btn-primary:hover {
+  background-color: var(--rag-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 100, 224, 0.35);
+}
+
+.rag-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 24px;
+  background-color: #ffffff;
+  color: var(--rag-dark) !important;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--rag-radius-pill);
+  text-decoration: none;
+  transition: var(--rag-transition);
+  border: 1.5px solid var(--rag-border);
+  cursor: pointer;
+}
+
+.rag-btn-outline:hover {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+/* ── Hero White-Box Logo Showcase (NO WORDS, ONLY LOGOS) ── */
+.rag-white-logo-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  min-height: 330px;
+  background: #ffffff;
+  border-radius: var(--rag-radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.12);
+  border: 1.5px solid rgba(255, 255, 255, 0.8);
+}
+
+.rag-visual-glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(0, 100, 224, 0.14) 0%, rgba(147, 51, 234, 0.1) 45%, transparent 75%);
+  filter: blur(44px);
+  pointer-events: none;
+  animation: ragAuraPulse 6s ease-in-out infinite alternate;
+}
+
+@keyframes ragAuraPulse {
+  0% { transform: scale(0.92) translate(-10px, -10px); opacity: 0.7; }
+  100% { transform: scale(1.15) translate(15px, 15px); opacity: 1; }
+}
+
+.rag-visual-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+}
+
+.rag-center-trio {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  z-index: 3;
+}
+
+.rag-core-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 104px;
+  height: 104px;
+  border-radius: 26px;
+  background: #ffffff;
+  border: 1.5px solid #edf2f7;
+  box-shadow: 0 10px 25px -4px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.rag-core-logo:hover {
+  transform: scale(1.14) translateY(-4px);
+}
+
+.rag-core-logo.vector {
+  color: #0064e0;
+  animation: ragFloatSlow 4s ease-in-out infinite;
+}
+.rag-core-logo.vector:hover {
+  border-color: #0064e0;
+  box-shadow: 0 16px 36px rgba(0, 100, 224, 0.3);
+}
+
+.rag-core-logo.claude {
+  color: #cc785c;
+  animation: ragFloatReverse 4.5s ease-in-out infinite;
+}
+.rag-core-logo.claude:hover {
+  border-color: #cc785c;
+  box-shadow: 0 16px 36px rgba(204, 120, 92, 0.3);
+}
+
+.rag-core-logo.openai {
+  color: #10a37f;
+  animation: ragFloatSlow 4.2s ease-in-out infinite 0.5s;
+}
+.rag-core-logo.openai:hover {
+  border-color: #10a37f;
+  box-shadow: 0 16px 36px rgba(16, 163, 127, 0.3);
+}
+
+.rag-core-logo svg {
+  font-size: 58px;
+}
+
+.rag-satellite-logo {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid #edf2f7;
+  z-index: 2;
+  box-shadow: 0 8px 20px -4px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.rag-satellite-logo:hover {
+  transform: scale(1.18) translateY(-3px);
+  box-shadow: 0 12px 28px -4px rgba(15, 23, 42, 0.16);
+  border-color: #cbd5e1;
+}
+
+.rag-satellite-logo.python {
+  top: 26px;
+  left: 32px;
+  color: #3776ab;
+  animation: ragFloatOrbit1 5s ease-in-out infinite;
+}
+.rag-satellite-logo.python svg { font-size: 28px; }
+
+.rag-satellite-logo.postgres {
+  top: 26px;
+  right: 32px;
+  color: #336791;
+  animation: ragFloatOrbit2 5.5s ease-in-out infinite;
+}
+.rag-satellite-logo.postgres svg { font-size: 28px; }
+
+.rag-satellite-logo.langchain {
+  bottom: 26px;
+  left: 32px;
+  color: #1c3c3c;
+  animation: ragFloatOrbit2 5.2s ease-in-out infinite 0.7s;
+}
+.rag-satellite-logo.langchain svg { font-size: 28px; }
+
+.rag-satellite-logo.redis {
+  bottom: 26px;
+  right: 32px;
+  color: #dc382d;
+  animation: ragFloatOrbit1 5.8s ease-in-out infinite 0.3s;
+}
+.rag-satellite-logo.redis svg { font-size: 26px; }
+
+@keyframes ragFloatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes ragFloatReverse {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(7px); }
+}
+
+@keyframes ragFloatOrbit1 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-6px, -8px); }
+}
+
+@keyframes ragFloatOrbit2 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(8px, -6px); }
+}
+
+/* ==========================================================================
+   2. SECTION 2: 4 CARDS ("Sign up for an upcoming live webinar")
+   ========================================================================== */
+.rag-stages-section {
+  padding: 60px 0 70px;
+  background-color: #ffffff;
+}
+
+.rag-section-heading {
+  font-size: 23px;
+  line-height: 1.35;
+  font-weight: 750;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+  margin-bottom: 8px;
+}
+
+.rag-section-sub {
+  font-size: 16.5px;
+  color: var(--rag-muted);
+  margin-bottom: 28px;
+}
+
+.rag-stages-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.rag-stage-card {
+  background: #ffffff;
+  border: 1.5px solid var(--rag-border);
+  border-radius: var(--rag-radius-md);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: var(--rag-transition);
+  text-decoration: none;
+  color: var(--rag-text);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.02);
+}
+
+.rag-stage-card:hover {
+  transform: translateY(-4px);
+  border-color: #cbd5e1;
+  box-shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.08);
+}
+
+.rag-stage-title {
+  font-size: 17.5px;
+  font-weight: 750;
+  color: #0f172a;
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+
+.rag-stage-desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--rag-muted);
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.rag-stage-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14.5px;
+  font-weight: 650;
+  color: var(--rag-primary);
+}
+
+/* ==========================================================================
+   3. SECTION 3: 6 BLUEPRINT CARDS WITH FILTER PILLS ("Watch recorded webinars")
+   ========================================================================== */
+.rag-blueprints-section {
+  padding: 60px 0 80px;
+  background-color: #ffffff;
+  border-top: 1px solid var(--rag-border-light);
+}
+
+/* Filter Dropdown Bar */
+.rag-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+
+.rag-filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background: #f8fafc;
+  border: 1px solid var(--rag-border);
+  border-radius: var(--rag-radius-pill);
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.rag-filter-pill:hover,
+.rag-filter-pill.active {
+  background: #edf5ff;
+  border-color: var(--rag-primary);
+  color: var(--rag-primary);
+}
+
+/* 6-Card 3x2 Grid */
+.rag-blueprints-grid-6 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 28px;
+  row-gap: 36px;
+  margin-bottom: 40px;
+}
+
+.rag-blueprint-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: var(--rag-text);
+  transition: transform 0.25s ease;
+}
+
+.rag-blueprint-card:hover {
+  transform: translateY(-4px);
+}
+
+.rag-blueprint-preview {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  background: #ffffff;
+  border-radius: var(--rag-radius-md);
+  border: 1.5px solid var(--rag-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-bottom: 14px;
+  position: relative;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+.rag-preview-logos {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  z-index: 2;
+}
+
+.rag-preview-logo-item {
+  width: 78px;
+  height: 78px;
+  border-radius: 20px;
+  background: #ffffff;
+  border: 1.5px solid #edf2f7;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+}
+
+.rag-blueprint-tag {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748b;
+  margin-bottom: 6px;
+}
+
+.rag-blueprint-title {
+  font-size: 16.5px;
+  font-weight: 750;
+  color: #0f172a;
+  line-height: 1.45;
+}
+
+.rag-load-more-wrap {
+  text-align: center;
+}
+
+.rag-btn-load-more {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 24px;
+  background: transparent;
+  border: 1.5px solid var(--rag-primary);
+  color: var(--rag-primary);
+  border-radius: var(--rag-radius-pill);
+  font-size: 14.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.rag-btn-load-more:hover {
+  background: var(--rag-primary);
+  color: #ffffff;
+}
+
+/* ==========================================================================
+   4. SECTION 4: RELATED CONTENT (3x2 Grid)
+   ========================================================================== */
+.rag-related-section {
+  padding: 60px 0 90px;
+  background-color: #ffffff;
+  border-top: 1px solid var(--rag-border-light);
+}
+
+.rag-related-grid-3x2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 36px;
+  row-gap: 18px;
+}
+
+.rag-related-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+  border-bottom: 1px solid #e2e8f0;
+  text-decoration: none;
+  color: #0f172a;
+  transition: border-color 0.2s ease;
+}
+
+.rag-related-item:hover {
+  border-color: var(--rag-primary);
+}
+
+.rag-related-item-text {
+  font-size: 16.5px;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.45;
+  transition: color 0.2s ease;
+}
+
+.rag-related-item:hover .rag-related-item-text {
+  color: var(--rag-primary);
+}
+
+.rag-related-item-arrow {
+  color: #64748b;
+  font-size: 13.5px;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.rag-related-item:hover .rag-related-item-arrow {
+  color: var(--rag-primary);
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .rag-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .rag-stages-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rag-blueprints-grid-6 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .rag-related-grid-3x2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .rag-page-wrapper {
+    padding-top: 60px;
+  }
+
+  .rag-container {
+    padding: 0 20px;
+  }
+
+  .rag-hero-title {
+    font-size: 23px;
+  }
+
+  .rag-hero-description {
+    font-size: 17px;
+  }
+
+  .rag-section-heading {
+    font-size: 20px;
+  }
+
+  .rag-stages-grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .rag-blueprints-grid-6 {
+    grid-template-columns: 1fr;
+  }
+
+  .rag-related-grid-3x2 {
+    grid-template-columns: 1fr;
+  }
+
+  .rag-core-logo {
+    width: 76px;
+    height: 76px;
+  }
+
+  .rag-core-logo svg {
+    font-size: 38px;
+  }
+
+  .rag-satellite-logo {
+    width: 46px;
+    height: 46px;
+  }
+
+  .rag-satellite-logo svg {
+    font-size: 22px;
+  }
+}

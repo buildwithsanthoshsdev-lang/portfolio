@@ -1,0 +1,600 @@
+/* ==========================================================================
+   VECTOR SEARCH & PINECONE STYLES
+   Exact Instagram Ads / Meta Business Layout with Pure Animated White-Box Logo Showcases
+   ========================================================================== */
+
+:root {
+  --vsp-primary: #e1306c;
+  --vsp-primary-hover: #c13584;
+  --vsp-dark: #0f172a;
+  --vsp-text: #1e293b;
+  --vsp-muted: #475569;
+  --vsp-border: #e2e8f0;
+  --vsp-border-light: #f1f5f9;
+  --vsp-radius-sm: 8px;
+  --vsp-radius-md: 14px;
+  --vsp-radius-lg: 20px;
+  --vsp-radius-pill: 9999px;
+  --vsp-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --vsp-transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.vsp-page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: var(--vsp-text);
+  font-family: var(--vsp-font);
+  overflow-x: hidden;
+  padding-top: 80px;
+}
+
+.vsp-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.vsp-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #e1306c;
+  margin-bottom: 12px;
+}
+
+/* ==========================================================================
+   1. HERO SECTION (Instagram Ads Style Header)
+   ========================================================================== */
+.vsp-hero-section {
+  padding: 50px 0 70px;
+  background: linear-gradient(135deg, #fff5f8 0%, #fef2f2 40%, #ffffff 100%);
+  border-bottom: 1px solid var(--vsp-border-light);
+}
+
+.vsp-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.vsp-hero-content {
+  max-width: 530px;
+}
+
+.vsp-hero-title {
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.vsp-gradient-text {
+  background: linear-gradient(90deg, #e1306c 0%, #f77737 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.vsp-hero-description {
+  font-size: 19.5px;
+  line-height: 1.7;
+  color: #334155;
+  margin-bottom: 28px;
+}
+
+.vsp-hero-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.vsp-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 28px;
+  background: linear-gradient(90deg, #e1306c 0%, #fd1d1d 100%);
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--vsp-radius-pill);
+  text-decoration: none;
+  transition: var(--vsp-transition);
+  box-shadow: 0 4px 14px rgba(225, 48, 108, 0.25);
+  border: none;
+  cursor: pointer;
+}
+
+.vsp-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(225, 48, 108, 0.35);
+}
+
+.vsp-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 24px;
+  background-color: #ffffff;
+  color: var(--vsp-dark) !important;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--vsp-radius-pill);
+  text-decoration: none;
+  transition: var(--vsp-transition);
+  border: 1.5px solid var(--vsp-border);
+  cursor: pointer;
+}
+
+.vsp-btn-outline:hover {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+/* ── Pure Animated White-Box Logo Showcase (NO WORDS, ONLY LOGOS) ── */
+.vsp-white-logo-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  min-height: 330px;
+  background: #ffffff;
+  border-radius: var(--vsp-radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.1);
+  border: 1.5px solid rgba(226, 232, 240, 0.9);
+}
+
+.vsp-visual-glow {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(225, 48, 108, 0.15) 0%, rgba(247, 119, 55, 0.1) 45%, transparent 75%);
+  filter: blur(48px);
+  pointer-events: none;
+  animation: vspAuraPulse 6s ease-in-out infinite alternate;
+}
+
+@keyframes vspAuraPulse {
+  0% { transform: scale(0.92) translate(-10px, -10px); opacity: 0.7; }
+  100% { transform: scale(1.15) translate(15px, 15px); opacity: 1; }
+}
+
+.vsp-visual-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+}
+
+.vsp-center-hero-logo {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 124px;
+  height: 124px;
+  border-radius: 30px;
+  background: #ffffff;
+  border: 2px solid #edf2f7;
+  box-shadow: 0 14px 35px -8px rgba(15, 23, 42, 0.12);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+  cursor: pointer;
+  animation: vspFloatCenter 4.5s ease-in-out infinite;
+}
+
+.vsp-center-hero-logo:hover {
+  transform: scale(1.12) translateY(-6px);
+  border-color: #e1306c;
+  box-shadow: 0 20px 45px rgba(225, 48, 108, 0.3);
+}
+
+.vsp-satellite-logo {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid #edf2f7;
+  z-index: 2;
+  box-shadow: 0 8px 20px -4px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.vsp-satellite-logo:hover {
+  transform: scale(1.18) translateY(-3px);
+  box-shadow: 0 12px 28px -4px rgba(15, 23, 42, 0.16);
+  border-color: #cbd5e1;
+}
+
+.vsp-satellite-logo.python {
+  top: 24px;
+  left: 32px;
+  color: #3776ab;
+  animation: vspOrbit1 5.2s ease-in-out infinite;
+}
+.vsp-satellite-logo.python svg { font-size: 32px; }
+
+.vsp-satellite-logo.openai {
+  top: 24px;
+  right: 32px;
+  color: #10a37f;
+  animation: vspOrbit2 5.6s ease-in-out infinite;
+}
+.vsp-satellite-logo.openai svg { font-size: 30px; }
+
+.vsp-satellite-logo.langchain {
+  bottom: 24px;
+  left: 32px;
+  color: #1c3c3c;
+  animation: vspOrbit2 5.4s ease-in-out infinite 0.5s;
+}
+.vsp-satellite-logo.langchain svg { font-size: 30px; }
+
+.vsp-satellite-logo.postgres {
+  bottom: 24px;
+  right: 32px;
+  color: #336791;
+  animation: vspOrbit1 5.8s ease-in-out infinite 0.7s;
+}
+.vsp-satellite-logo.postgres svg { font-size: 30px; }
+
+@keyframes vspFloatCenter {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+@keyframes vspOrbit1 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-6px, -8px); }
+}
+
+@keyframes vspOrbit2 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(8px, -6px); }
+}
+
+/* ==========================================================================
+   2. SECTION 2: 3-PILLAR JOURNEY ("Get results that matter...")
+   ========================================================================== */
+.vsp-journey-section {
+  padding: 65px 0 75px;
+  background-color: #ffffff;
+}
+
+.vsp-section-header {
+  margin-bottom: 40px;
+}
+
+.vsp-section-heading {
+  font-size: 25px;
+  line-height: 1.35;
+  font-weight: 750;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+  margin-bottom: 10px;
+}
+
+.vsp-journey-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.vsp-journey-card {
+  padding: 28px 24px;
+  border-radius: var(--vsp-radius-md);
+  border: 1.5px solid var(--vsp-border);
+  background: #ffffff;
+  transition: var(--vsp-transition);
+}
+
+.vsp-journey-card:hover {
+  transform: translateY(-4px);
+  border-color: #cbd5e1;
+  box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.08);
+}
+
+.vsp-journey-title {
+  font-size: 18px;
+  font-weight: 750;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.vsp-journey-desc {
+  font-size: 15.5px;
+  line-height: 1.68;
+  color: var(--vsp-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   3. SECTION 3: SPLIT FEATURE 1 ("Experiment with tools...")
+   ========================================================================== */
+.vsp-split-section {
+  padding: 70px 0;
+  background-color: #ffffff;
+  border-top: 1px solid var(--vsp-border-light);
+}
+
+.vsp-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.vsp-split-grid.reverse {
+  direction: rtl;
+}
+.vsp-split-grid.reverse > * {
+  direction: ltr;
+}
+
+.vsp-split-title {
+  font-size: 24px;
+  line-height: 1.32;
+  font-weight: 750;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+  margin-bottom: 16px;
+}
+
+.vsp-split-desc {
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--vsp-muted);
+  margin-bottom: 24px;
+}
+
+/* ==========================================================================
+   4. SECTION 4: 5-STEP ACCORDION ("Start boosting in five steps...")
+   ========================================================================== */
+.vsp-steps-section {
+  padding: 70px 0 80px;
+  background: #fdf8fa;
+  border-top: 1px solid var(--vsp-border-light);
+  border-bottom: 1px solid var(--vsp-border-light);
+}
+
+.vsp-steps-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.vsp-steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.vsp-step-item {
+  padding: 18px 22px;
+  background: #ffffff;
+  border: 1.5px solid var(--vsp-border);
+  border-radius: var(--vsp-radius-md);
+  transition: var(--vsp-transition);
+  cursor: pointer;
+}
+
+.vsp-step-item.active,
+.vsp-step-item:hover {
+  border-color: #e1306c;
+  box-shadow: 0 8px 24px -4px rgba(225, 48, 108, 0.12);
+}
+
+.vsp-step-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.vsp-step-title {
+  font-size: 16.5px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.vsp-step-desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--vsp-muted);
+  margin: 10px 0 0;
+}
+
+/* ==========================================================================
+   5. SECTION 5: 2-COLUMN FAQ GRID (Matching Image 2)
+   ========================================================================== */
+.vsp-faq-section {
+  padding: 70px 0 80px;
+  background-color: #ffffff;
+}
+
+.vsp-faq-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.vsp-faq-card {
+  padding: 24px 26px;
+  border: 1.5px solid var(--vsp-border);
+  border-radius: var(--vsp-radius-md);
+  background: #ffffff;
+  transition: var(--vsp-transition);
+  cursor: pointer;
+}
+
+.vsp-faq-card:hover {
+  border-color: #e1306c;
+  box-shadow: 0 10px 28px -6px rgba(0, 0, 0, 0.08);
+}
+
+.vsp-faq-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.vsp-faq-q {
+  font-size: 16.5px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+}
+
+.vsp-faq-arrow {
+  color: #64748b;
+  font-size: 14px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.vsp-faq-card:hover .vsp-faq-arrow {
+  color: #e1306c;
+  transform: translateX(4px);
+}
+
+.vsp-faq-a {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--vsp-muted);
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--vsp-border-light);
+}
+
+/* ==========================================================================
+   6. SECTION 6: RELATED CONTENT (3x2 Grid)
+   ========================================================================== */
+.vsp-related-section {
+  padding: 60px 0 90px;
+  background-color: #ffffff;
+  border-top: 1px solid var(--vsp-border-light);
+}
+
+.vsp-related-grid-3x2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 36px;
+  row-gap: 18px;
+}
+
+.vsp-related-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+  border-bottom: 1px solid #e2e8f0;
+  text-decoration: none;
+  color: #0f172a;
+  transition: border-color 0.2s ease;
+}
+
+.vsp-related-item:hover {
+  border-color: #e1306c;
+}
+
+.vsp-related-item-text {
+  font-size: 16.5px;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.45;
+  transition: color 0.2s ease;
+}
+
+.vsp-related-item:hover .vsp-related-item-text {
+  color: #e1306c;
+}
+
+.vsp-related-item-arrow {
+  color: #64748b;
+  font-size: 13.5px;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.vsp-related-item:hover .vsp-related-item-arrow {
+  color: #e1306c;
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .vsp-hero-grid,
+  .vsp-split-grid,
+  .vsp-steps-grid,
+  .vsp-journey-grid-3,
+  .vsp-faq-grid-2,
+  .vsp-related-grid-3x2 {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .vsp-page-wrapper {
+    padding-top: 60px;
+  }
+
+  .vsp-container {
+    padding: 0 20px;
+  }
+
+  .vsp-hero-title {
+    font-size: 23px;
+  }
+
+  .vsp-hero-description {
+    font-size: 17px;
+  }
+
+  .vsp-section-heading {
+    font-size: 22px;
+  }
+
+  .vsp-split-title {
+    font-size: 21px;
+  }
+
+  .vsp-center-hero-logo {
+    width: 92px;
+    height: 92px;
+    border-radius: 22px;
+  }
+
+  .vsp-satellite-logo {
+    width: 48px;
+    height: 48px;
+  }
+
+  .vsp-satellite-logo svg {
+    font-size: 24px;
+  }
+}

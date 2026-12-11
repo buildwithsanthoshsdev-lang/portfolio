@@ -1,0 +1,691 @@
+/* ==========================================================================
+   EXACT COURSERA 2-BOX PROMO SYSTEM (1:1 MATCH TO REFERENCE IMAGE 2)
+   Left: Soft Blue with Blue Wave Ribbons & 30% Off Browser Card
+   Right: Warm Cream with Circular Blue Graphic & Professional Portrait
+   ========================================================================== */
+
+.coursera-exact-2box-section {
+  width: 100%;
+  background: #ffffff;
+  padding: 36px 0 44px;
+  box-sizing: border-box;
+  font-family: 'Source Sans 3', 'Open Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.coursera-exact-2box-container {
+  max-width: 1380px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 28px;
+  box-sizing: border-box;
+}
+
+/* ── 2-Box Grid Layout (Symmetrical 50/50 Split) ── */
+.coursera-exact-2box-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box;
+  align-items: stretch;
+}
+
+/* ── Shared Card Properties ── */
+.coursera-exact-card {
+  border-radius: 20px;
+  padding: 30px 28px 28px 32px;
+  display: grid;
+  grid-template-columns: 1fr 200px;
+  gap: 16px;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  box-sizing: border-box;
+  min-height: 235px;
+  box-shadow: 0 10px 30px -8px rgba(15, 23, 42, 0.06);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease;
+}
+
+.coursera-exact-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 36px -8px rgba(15, 23, 42, 0.1);
+}
+
+/* ═════════════════════════════════════════════════════════════════
+   CARD 1 (LEFT): SOFT BLUE WITH BLUE WAVES & BROWSER CARD
+   ═════════════════════════════════════════════════════════════════ */
+.card-teams-blue {
+  background: #f0f7ff;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+}
+
+/* Decorative Background Blue Organic Wave Ribbons */
+.shape-blue-1 {
+  position: absolute;
+  top: -60px;
+  right: 80px;
+  width: 220px;
+  height: 240px;
+  background: #2563eb;
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  opacity: 0.12;
+  transform: rotate(25deg);
+  pointer-events: none;
+}
+
+.shape-blue-2 {
+  position: absolute;
+  bottom: -50px;
+  right: 140px;
+  width: 180px;
+  height: 190px;
+  background: #3b82f6;
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+  opacity: 0.15;
+  pointer-events: none;
+}
+
+/* ═════════════════════════════════════════════════════════════════
+   CARD 2 (RIGHT): WARM CREAM WITH PINK & BLUE GEOMETRIC GRAPHICS
+   ═════════════════════════════════════════════════════════════════ */
+.card-career-cream {
+  background: #faf4eb;
+  border: 1px solid rgba(226, 214, 196, 0.6);
+}
+
+/* Background Pink Decorative Curved Arcs */
+.arc-pink-top {
+  position: absolute;
+  top: -40px;
+  right: 20px;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, #f472b6 0%, #fbcfe8 100%);
+  border-radius: 50%;
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+.arc-pink-right {
+  position: absolute;
+  bottom: -30px;
+  right: -20px;
+  width: 180px;
+  height: 180px;
+  background: radial-gradient(circle, #fbcfe8 0%, transparent 70%);
+  border-radius: 50%;
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+/* ═════════════════════════════════════════════════════════════════
+   LEFT CONTENT TYPOGRAPHY & BUTTONS
+   ═════════════════════════════════════════════════════════════════ */
+.exact-card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+  z-index: 2;
+}
+
+/* Brand Row: coursera for teams */
+.exact-card-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  line-height: 1;
+  margin-bottom: 2px;
+}
+
+.brand-coursera-text {
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+  font-size: 20px;
+  font-weight: 850;
+  color: #0056d2;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.brand-sub-text {
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #64748b;
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+
+/* Card Titles */
+.exact-card-title {
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+  font-size: clamp(17px, 1.45vw, 20px);
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin: 0;
+}
+
+.career-title-pad {
+  margin-top: 4px;
+}
+
+/* Card Description */
+.exact-card-desc {
+  font-size: 13.5px;
+  color: #4b5563;
+  line-height: 1.5;
+  margin: 0 0 4px 0;
+}
+
+/* ── Button 1: White Outline Pill Button (Save 30% today →) ── */
+.exact-btn-outline-blue {
+  background: #ffffff;
+  color: #0056d2 !important;
+  border: 1.5px solid #0056d2;
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  letter-spacing: -0.01em;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 2px 8px rgba(0, 86, 210, 0.08);
+}
+
+.exact-btn-outline-blue:hover {
+  background: #f0f7ff;
+  border-color: #0041a8;
+  color: #0041a8 !important;
+  transform: translateY(-1.5px);
+  box-shadow: 0 4px 14px rgba(0, 86, 210, 0.16);
+}
+
+/* ── Button 2: Solid Blue Button (Join for Free →) ── */
+.exact-btn-solid-blue {
+  background: #0056d2;
+  color: #ffffff !important;
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 750;
+  text-decoration: none;
+  padding: 9px 20px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  letter-spacing: -0.01em;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 12px rgba(0, 86, 210, 0.25);
+}
+
+.exact-btn-solid-blue:hover {
+  background: #0041a8;
+  color: #ffffff !important;
+  transform: translateY(-1.5px);
+  box-shadow: 0 6px 18px rgba(0, 86, 210, 0.35);
+}
+
+.exact-arrow-icon {
+  font-size: 11px;
+  transition: transform 0.2s ease;
+}
+
+.exact-btn-outline-blue:hover .exact-arrow-icon,
+.exact-btn-solid-blue:hover .exact-arrow-icon {
+  transform: translateX(3px);
+}
+
+/* ═════════════════════════════════════════════════════════════════
+   RIGHT VISUAL 1: TEAMS BROWSER + TILTED MAGENTA 30% OFF CARD
+   ═════════════════════════════════════════════════════════════════ */
+.exact-card-visual-teams {
+  position: relative;
+  width: 100%;
+  height: 145px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Back Browser Window */
+.teams-browser-window {
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 142px;
+  height: 124px;
+  background: #0f172a;
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.25);
+  overflow: hidden;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.teams-window-header {
+  height: 18px;
+  background: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 0 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.teams-window-title {
+  font-size: 8.5px;
+  color: #94a3b8;
+  font-family: monospace;
+  margin-left: auto;
+}
+
+.tw-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+}
+
+.tw-red {
+  background: #ef4444;
+}
+
+.tw-yellow {
+  background: #f59e0b;
+}
+
+.tw-green {
+  background: #10b981;
+}
+
+.teams-tech-frame {
+  width: 100%;
+  height: calc(100% - 18px);
+  padding: 10px 10px 8px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.15), transparent 70%), #0f172a;
+}
+
+.teams-tech-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.t-logo-chip {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.teams-tech-code-line {
+  font-family: 'Fira Code', monospace, Consolas, sans-serif;
+  font-size: 8.5px;
+  color: #e2e8f0;
+  background: rgba(0, 0, 0, 0.35);
+  padding: 3px 6px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  white-space: nowrap;
+}
+
+.teams-tech-code-line .c-blue {
+  color: #60a5fa;
+}
+
+.teams-tech-code-line .c-green {
+  color: #4ade80;
+}
+
+.teams-tech-code-line .c-cyan {
+  color: #38bdf8;
+}
+
+/* Front Tilted Magenta 30% Off Card */
+.teams-tilted-magenta-card {
+  position: absolute;
+  left: 2px;
+  bottom: 8px;
+  width: 105px;
+  height: 98px;
+  background: #d946ef;
+  border-radius: 10px;
+  box-shadow: 0 12px 28px rgba(217, 70, 239, 0.35), 0 4px 12px rgba(0, 0, 0, 0.18);
+  transform: rotate(-7deg);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  padding: 6px 8px;
+  box-sizing: border-box;
+}
+
+.magenta-card-topbar {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.m-square {
+  width: 4px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.7);
+  border-radius: 1px;
+}
+
+.magenta-card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-grow: 1;
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+}
+
+.magenta-number {
+  font-size: 26px;
+  font-weight: 850;
+  color: #ffffff;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.25);
+}
+
+.magenta-word {
+  font-size: 15px;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1;
+  text-transform: lowercase;
+  letter-spacing: -0.01em;
+}
+
+.magenta-cursor-pointer {
+  position: absolute;
+  right: -5px;
+  bottom: 16px;
+  font-size: 10px;
+  color: #0f172a;
+  transform: rotate(30deg);
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+/* License Pill */
+.teams-license-pill {
+  position: absolute;
+  bottom: 0px;
+  right: 6px;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #0f172a;
+  border-radius: 9999px;
+  padding: 2px 7px;
+  font-size: 8px;
+  font-weight: 800;
+  z-index: 3;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  white-space: nowrap;
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+}
+
+/* ═════════════════════════════════════════════════════════════════
+   RIGHT VISUAL 2: CIRCULAR BLUE GRAPHIC + AI WORKFLOW SHOWCASE
+   ═════════════════════════════════════════════════════════════════ */
+.exact-card-visual-career {
+  position: relative;
+  width: 100%;
+  height: 165px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+/* Big Solid Blue Circular Graphic with C-cutout */
+.career-blue-circle-backdrop {
+  position: absolute;
+  right: -10px;
+  top: 5px;
+  width: 150px;
+  height: 150px;
+  background: #0056d2;
+  border-radius: 50%;
+  z-index: 1;
+  box-shadow: 0 10px 25px rgba(0, 86, 210, 0.3);
+  overflow: hidden;
+}
+
+.career-c-notch {
+  position: absolute;
+  right: -10px;
+  top: 50%;
+  transform: translateY(-50%) rotate(45deg);
+  width: 42px;
+  height: 42px;
+  background: #faf4eb;
+}
+
+/* Floating AI & CRM Architecture Diagram Box */
+.career-ai-showcase-box {
+  position: relative;
+  z-index: 2;
+  width: 168px;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 10px 12px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14), 0 2px 6px rgba(0, 0, 0, 0.06);
+  border: 1px solid rgba(0, 86, 210, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  box-sizing: border-box;
+}
+
+.ai-agent-pill-top {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 750;
+  color: #0f172a;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  padding: 3px 7px;
+  border-radius: 6px;
+}
+
+.ai-pulse-dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.25);
+}
+
+.ai-workflow-node {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.node-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 6px;
+  border-radius: 6px;
+  font-size: 9px;
+  font-weight: 700;
+}
+
+.node-rag {
+  background: #f3e8ff;
+  color: #7e22ce;
+  border: 1px solid #e9d5ff;
+}
+
+.node-crm {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #dbeafe;
+}
+
+.node-arrow {
+  font-size: 10px;
+  color: #94a3b8;
+  font-weight: 800;
+}
+
+.ai-metric-pill {
+  font-size: 9.5px;
+  font-weight: 750;
+  color: #0056d2;
+  background: #eff6ff;
+  border-radius: 4px;
+  padding: 2px 6px;
+  text-align: center;
+}
+
+/* ── Responsive Queries ── */
+@media (max-width: 1180px) {
+  .coursera-exact-2box-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+}
+
+/* ==========================================================================
+   MOBILE MEDIA SCREEN ONLY (<= 768px): ULTRA HD 2-BOX SPECIALIZATIONS
+   All word/font sizes increased, crisp card formatting
+   ========================================================================== */
+@media (max-width: 768px) {
+  .coursera-exact-2box-section {
+    padding: 24px 0 36px 0 !important;
+  }
+
+  .coursera-exact-2box-container {
+    padding: 0 16px !important;
+  }
+
+  .coursera-exact-2box-grid {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+  }
+
+  .coursera-exact-card {
+    grid-template-columns: 1fr !important;
+    padding: 24px 20px !important;
+    border-radius: 22px !important;
+    gap: 20px !important;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06) !important;
+    border: 1.5px solid rgba(15, 23, 42, 0.08) !important;
+  }
+
+  .exact-card-brand {
+    font-size: 13.5px !important;
+    margin-bottom: 10px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+  }
+
+  .brand-coursera-text {
+    font-size: 13.5px !important;
+    font-weight: 850 !important;
+  }
+
+  .brand-sub-text {
+    font-size: 13px !important;
+    font-weight: 700 !important;
+  }
+
+  .exact-card-title {
+    font-size: 23px !important;
+    font-weight: 850 !important;
+    line-height: 1.25 !important;
+    color: #090d16 !important;
+    letter-spacing: -0.03em !important;
+    margin: 0 0 12px 0 !important;
+  }
+
+  .exact-card-desc {
+    font-size: 15.5px !important;
+    line-height: 1.62 !important;
+    color: #334155 !important;
+    font-weight: 500 !important;
+    margin: 0 0 20px 0 !important;
+  }
+
+  .exact-btn-outline-blue,
+  .exact-btn-outline-cream {
+    font-size: 15.5px !important;
+    font-weight: 800 !important;
+    padding: 12px 24px !important;
+    border-radius: 9999px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    box-shadow: 0 4px 14px rgba(0, 86, 210, 0.15) !important;
+  }
+
+  .exact-card-visual-teams,
+  .exact-card-visual-career {
+    height: 150px !important;
+    width: 100% !important;
+    justify-content: center !important;
+  }
+
+  .teams-window-title {
+    font-size: 12.5px !important;
+    font-weight: 750 !important;
+  }
+
+  .ai-agent-pill-top {
+    font-size: 12.5px !important;
+    font-weight: 800 !important;
+    padding: 5px 10px !important;
+  }
+
+  .node-item {
+    font-size: 11.5px !important;
+    padding: 5px 9px !important;
+    font-weight: 750 !important;
+  }
+
+  .ai-metric-pill {
+    font-size: 12px !important;
+    font-weight: 800 !important;
+    padding: 4px 8px !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .exact-card-title {
+    font-size: 21px !important;
+  }
+
+  .exact-card-desc {
+    font-size: 15px !important;
+  }
+
+  .coursera-exact-card {
+    padding: 20px 16px !important;
+  }
+}

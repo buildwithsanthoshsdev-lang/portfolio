@@ -1,0 +1,363 @@
+/* --- META MESSENGER SHOWCASE STYLES --- */
+
+.msg-showcase-section {
+  width: 100%;
+  background: linear-gradient(180deg, #f8fafc 0%, #f1f5f9 100%);
+  padding: 100px 5%;
+  box-sizing: border-box;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow: hidden;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+  position: relative;
+}
+
+.msg-showcase-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 60px;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+@media (max-width: 992px) {
+  .msg-showcase-container {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+}
+
+/* Left Column Text & CTAs */
+.msg-showcase-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  max-width: 560px;
+}
+
+.msg-brand-badge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.msg-icon-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0084ff 0%, #00c6ff 60%, #a033ff 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(0, 132, 255, 0.35);
+  flex-shrink: 0;
+}
+
+.msg-svg-icon {
+  width: 20px;
+  height: 20px;
+}
+
+.msg-brand-name {
+  font-size: 18px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.01em;
+}
+
+.msg-showcase-title {
+  font-family: 'Outfit', 'Inter', sans-serif;
+  font-size: clamp(1.4rem, 2.1vw, 1.95rem);
+  font-weight: 750;
+  color: #0f172a;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin-bottom: 18px;
+}
+
+.msg-showcase-desc {
+  font-size: 1.1rem;
+  color: #334155;
+  line-height: 1.65;
+  margin-bottom: 28px;
+  font-weight: 400;
+}
+
+/* Interactive Scenario Tabs */
+.msg-usecases-tabs {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+}
+
+.msg-usecase-chip {
+  padding: 9px 18px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.msg-usecase-chip:hover {
+  border-color: #0084ff;
+  color: #0084ff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 132, 255, 0.12);
+}
+
+.msg-usecase-chip.active {
+  background: linear-gradient(135deg, #0084ff 0%, #0064e0 100%);
+  color: #ffffff;
+  border-color: #0064e0;
+  box-shadow: 0 6px 18px rgba(0, 100, 224, 0.3);
+}
+
+/* CTA Buttons & Stat Pill */
+.msg-cta-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.msg-boost-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 34px;
+  background: linear-gradient(135deg, #0084ff 0%, #0064e0 100%);
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 9999px;
+  text-decoration: none;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 8px 22px rgba(0, 100, 224, 0.3);
+  cursor: pointer;
+}
+
+.msg-boost-btn:hover {
+  background: linear-gradient(135deg, #0064e0 0%, #0052b8 100%);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 100, 224, 0.42);
+  color: #ffffff;
+}
+
+.msg-stat-badge {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.msg-stat-num {
+  font-family: 'Outfit', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1;
+}
+
+.msg-stat-text {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #64748b;
+  letter-spacing: 0.02em;
+}
+
+/* Right Column Hero & Overlays */
+.msg-showcase-right {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.msg-hero-frame {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  height: 560px;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 24px 50px rgba(15, 23, 42, 0.14);
+  background-color: #e2e8f0;
+}
+
+@media (max-width: 600px) {
+  .msg-hero-frame {
+    height: 460px;
+    border-radius: 20px;
+  }
+}
+
+.msg-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.msg-hero-vignette {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 50%, rgba(0,0,0,0.35) 100%);
+  pointer-events: none;
+}
+
+/* Overlay 1: Product / Offer Card */
+.msg-product-card-overlay {
+  position: absolute;
+  left: 32px;
+  top: 45%;
+  transform: translateY(-50%);
+  width: 225px;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.18);
+  z-index: 5;
+  animation: msgFloatOverlay 4.5s ease-in-out infinite alternate;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.msg-product-card-overlay:hover {
+  box-shadow: 0 26px 50px rgba(0, 0, 0, 0.24);
+}
+
+.msg-brand-avatar-badge {
+  position: absolute;
+  left: -14px;
+  bottom: 84px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #0084ff 0%, #0064e0 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 800;
+  border: 3px solid #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  z-index: 10;
+  letter-spacing: -0.5px;
+}
+
+.msg-product-img-wrapper {
+  width: 100%;
+  height: 145px;
+  border-radius: 20px 20px 0 0;
+  overflow: hidden;
+}
+
+.msg-product-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.msg-product-card-body {
+  padding: 14px 16px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 0 0 20px 20px;
+}
+
+.msg-product-offer-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.4;
+  margin-bottom: 12px;
+}
+
+.msg-shop-btn {
+  width: 100%;
+  padding: 9px 16px;
+  background: linear-gradient(135deg, #0084ff 0%, #0064e0 100%);
+  border: none;
+  border-radius: 12px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(0, 132, 255, 0.25);
+}
+
+.msg-shop-btn:hover {
+  background: linear-gradient(135deg, #0064e0 0%, #0052b8 100%);
+  box-shadow: 0 6px 16px rgba(0, 132, 255, 0.38);
+  color: #ffffff;
+}
+
+/* Overlay 2: Chat Bubble */
+.msg-chat-bubble-overlay {
+  position: absolute;
+  right: 36px;
+  bottom: 48px;
+  background: linear-gradient(135deg, #0084ff 0%, #0064e0 100%);
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 22px 22px 4px 22px;
+  font-size: 14.5px;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(0, 132, 255, 0.35);
+  z-index: 6;
+  animation: msgPulseBubble 3.5s ease-in-out infinite alternate;
+}
+
+/* Animations */
+@keyframes msgFloatOverlay {
+  0% {
+    transform: translateY(-50%) translateY(0px);
+  }
+  100% {
+    transform: translateY(-50%) translateY(-12px);
+  }
+}
+
+@keyframes msgPulseBubble {
+  0% {
+    transform: translateY(0px);
+  }
+  100% {
+    transform: translateY(-6px);
+  }
+}
+
+/* Responsive tweaks for smaller screens */
+@media (max-width: 500px) {
+  .msg-product-card-overlay {
+    left: 14px;
+    width: 190px;
+  }
+  
+  .msg-product-img-wrapper {
+    height: 120px;
+  }
+
+  .msg-chat-bubble-overlay {
+    right: 14px;
+    bottom: 24px;
+    padding: 10px 18px;
+    font-size: 13px;
+  }
+}
+

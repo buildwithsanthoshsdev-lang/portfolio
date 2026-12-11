@@ -1,0 +1,692 @@
+import React, { useEffect, useState, useRef } from 'react';
+import { Link } from 'react-router-dom';
+import WebnovasReveal from '../components/WebnovasReveal';
+import CRMCluster from '../components/CRMCluster';
+import '../styles/Home.css';
+
+function Counter({ target, suffix = '', pad = 0 }) {
+  const [count, setCount] = useState(0);
+
+  useEffect(() => {
+    let rafId;
+    const duration = 1800; // ms
+    const start = performance.now();
+
+    const easeOutQuad = (t) => t * (2 - t);
+
+    const step = (now) => {
+      const elapsed = now - start;
+      const progress = Math.min(elapsed / duration, 1);
+      const current = Math.round(easeOutQuad(progress) * target);
+      setCount(current);
+      if (progress < 1) {
+        rafId = requestAnimationFrame(step);
+      }
+    };
+
+    rafId = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(rafId);
+  }, [target]);
+
+  const formatted = String(count).padStart(pad, '0') + suffix;
+  return <>{formatted}</>;
+}
+
+function HoverSocialLink({ href, color, iconClass, shadowColor }) {
+  const [isHovered, setIsHovered] = useState(false);
+
+  const style = {
+    display: 'flex',
+    alignItems: 'center',
+    justifyContent: 'center',
+    width: '35px',
+    height: '35px',
+    borderRadius: '50%',
+    background: '#ffffff',
+    color: color,
+    fontSize: '1.0rem',
+    textDecoration: 'none',
+    boxShadow: isHovered
+      ? `0 20px 40px ${shadowColor}`
+      : `0 10px 30px ${shadowColor.replace('0.3', '0.1')}`,
+    transition: 'all 0.4s ease',
+    border: `1px solid ${shadowColor.replace('0.3', '0.1')}`,
+    transform: isHovered ? 'translateY(-4px) scale(1.05)' : 'translateY(0) scale(1)'
+  };
+
+  return (
+    <a
+      href={href}
+      style={style}
+      onMouseEnter={() => setIsHovered(true)}
+      onMouseLeave={() => setIsHovered(false)}
+    >
+      <i className={iconClass}></i>
+    </a>
+  );
+}
+
+export default function Home() {
+  const [isVisible, setIsVisible] = useState(false);
+  const statsRef = useRef(null);
+  const [typedText, setTypedText] = useState('');
+  const [phraseIndex, setPhraseIndex] = useState(0);
+  const [isDeleting, setIsDeleting] = useState(false);
+  const phrases = [
+    "Hi, I am a Systems Architect",
+    "Hi, I am a Full-Stack Engineer",
+    "Hi, I am a Cloud DevOps Expert",
+    "Hi, I am an Enterprise Developer"
+  ];
+
+  useEffect(() => {
+    let timer;
+    const currentPhrase = phrases[phraseIndex];
+
+    if (isDeleting) {
+      timer = setTimeout(() => {
+        setTypedText(prev => prev.slice(0, -1));
+      }, 50);
+    } else {
+      timer = setTimeout(() => {
+        setTypedText(currentPhrase.slice(0, typedText.length + 1));
+      }, 100);
+    }
+
+    if (!isDeleting && typedText === currentPhrase) {
+      timer = setTimeout(() => setIsDeleting(true), 2000);
+    } else if (isDeleting && typedText === '') {
+      setIsDeleting(false);
+      setPhraseIndex(prev => (prev + 1) % phrases.length);
+    }
+
+    return () => clearTimeout(timer);
+  }, [typedText, isDeleting, phraseIndex]);
+
+  const [crmTypedText, setCrmTypedText] = useState('');
+  const [crmPhraseIndex, setCrmPhraseIndex] = useState(0);
+  const [crmIsDeleting, setCrmIsDeleting] = useState(false);
+  const crmPhrases = [
+    "Salesforce",
+    "HubSpot",
+    "Zoho CRM",
+    "Pipedrive",
+    "SaaS Platform"
+  ];
+
+  useEffect(() => {
+    let timer;
+    const currentPhrase = crmPhrases[crmPhraseIndex];
+
+    if (crmIsDeleting) {
+      timer = setTimeout(() => {
+        setCrmTypedText(prev => prev.slice(0, -1));
+      }, 50);
+    } else {
+      timer = setTimeout(() => {
+        setCrmTypedText(currentPhrase.slice(0, crmTypedText.length + 1));
+      }, 100);
+    }
+
+    if (!crmIsDeleting && crmTypedText === currentPhrase) {
+      timer = setTimeout(() => setCrmIsDeleting(true), 2000);
+    } else if (crmIsDeleting && crmTypedText === '') {
+      setCrmIsDeleting(false);
+      setCrmPhraseIndex(prev => (prev + 1) % crmPhrases.length);
+    }
+
+    return () => clearTimeout(timer);
+  }, [crmTypedText, crmIsDeleting, crmPhraseIndex]);
+
+  const [serviceTypedText, setServiceTypedText] = useState('');
+  const [servicePhraseIndex, setServicePhraseIndex] = useState(0);
+  const [serviceIsDeleting, setServiceIsDeleting] = useState(false);
+  const servicePhrases = [
+    "Premium Web Design",
+    "Digital Marketing",
+    "Professional Video Editing",
+    "Advanced Photo Editing"
+  ];
+
+  useEffect(() => {
+    let timer;
+    const currentPhrase = servicePhrases[servicePhraseIndex];
+
+    if (serviceIsDeleting) {
+      timer = setTimeout(() => {
+        setServiceTypedText(prev => prev.slice(0, -1));
+      }, 40);
+    } else {
+      timer = setTimeout(() => {
+        setServiceTypedText(currentPhrase.slice(0, serviceTypedText.length + 1));
+      }, 80);
+    }
+
+    if (!serviceIsDeleting && serviceTypedText === currentPhrase) {
+      timer = setTimeout(() => setServiceIsDeleting(true), 3000);
+    } else if (serviceIsDeleting && serviceTypedText === '') {
+      setServiceIsDeleting(false);
+      setServicePhraseIndex(prev => (prev + 1) % servicePhrases.length);
+    }
+
+    return () => clearTimeout(timer);
+  }, [serviceTypedText, serviceIsDeleting, servicePhraseIndex]);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          setIsVisible(true);
+        } else {
+          setIsVisible(false);
+        }
+      });
+    }, { threshold: 0.3 });
+
+    if (statsRef.current) {
+      observer.observe(statsRef.current);
+    }
+    return () => observer.disconnect();
+  }, []);
+
+  const [aiSlide, setAiSlide] = useState(0);
+  useEffect(() => {
+    const aiInterval = setInterval(() => {
+      setAiSlide(prev => (prev + 1) % 3);
+    }, 5000);
+    return () => clearInterval(aiInterval);
+  }, []);
+
+  const [dmSlide, setDmSlide] = useState(0);
+  useEffect(() => {
+    const dmInterval = setInterval(() => {
+      setDmSlide(prev => (prev + 1) % 4);
+    }, 5000);
+    return () => clearInterval(dmInterval);
+  }, []);
+
+  return (
+    <main>
+      <div className="tech-grid-overlay"></div>
+
+      <section className="hero">
+        <div className="tech-grid-overlay"></div>
+        <div className="hero-label reveal">
+          Systems Architect / India
+        </div>
+        <div className="hero-title reveal">
+          <div className="title-main">
+            Architecting Digital Platforms<span className="accent-emerald">.</span>
+          </div>
+          <div className="title-meta">
+            <span className="meta-tag">Expertise</span>
+            <span className="meta-line"></span>
+            <span className="meta-tag dark" style={{ minWidth: '180px', display: 'inline-block' }}>
+              {serviceTypedText}<span style={{ opacity: serviceIsDeleting ? 0 : 1, transition: 'opacity 0.2s', marginLeft: '2px' }}>|</span>
+            </span>
+          </div>
+        </div>
+        <div className="hero-grid">
+          <div className="reveal">
+            <p className="hero-desc">
+              Designing and engineering high-throughput, secure, and responsive full-stack applications.
+              Specializing in enterprise-grade React, Node.js, MongoDB database optimization, and high-performance cloud architectures.
+            </p>
+            <div className="hero-cta">
+              <Link to="/project" className="btn-supreme">Explore Projects</Link>
+              <a href="mailto:kvssanthosh21@gmail.com" className="editorial-link">Request Consultation</a>
+            </div>
+            <div className="tech-stack-hero reveal">
+              <i className="devicon-react-original colored" title="React.js"></i>
+              <i className="devicon-nextjs-original colored" title="Next.js" style={{ color: '#000' }}></i>
+              <i className="devicon-nodejs-plain colored" title="Node.js"></i>
+              <i className="devicon-mongodb-plain colored" title="MongoDB"></i>
+              <i className="devicon-amazonwebservices-plain-wordmark colored" title="AWS"></i>
+              <i className="devicon-docker-plain colored" title="Docker"></i>
+            </div>
+          </div>
+          <div className="hero-visual reveal">
+            <div className="mock-mobile-device">
+              {/* Speaker / Camera Notch */}
+              <div className="mock-mobile-notch"></div>
+
+              {/* Phone Screen */}
+              <div className="mock-mobile-screen">
+                <div className="mock-google-logo">
+                  <span className="g-blue">W</span>
+                  <span className="g-red">e</span>
+                  <span className="g-yellow">b</span>
+                  <span className="g-blue">n</span>
+                  <span className="g-green">o</span>
+                  <span className="g-red">v</span>
+                  <span className="g-yellow">a</span>
+                  <span className="g-blue">s</span>
+                </div>
+              </div>
+
+              {/* Overlapping Floating Search Bar */}
+              <div className="mock-floating-search-bar">
+                <div className="search-input-area">
+                  <span className="search-input-typed-text">{typedText}</span>
+                  <span className="search-cursor">|</span>
+                </div>
+                <button className="search-button-blue" aria-label="Search">
+                  <i className="fa-solid fa-magnifying-glass"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="stats-bar reveal" ref={statsRef}>
+        <div className="stat-item">
+          <div className="stat-num">
+            {isVisible ? <Counter target={2} suffix="+" pad={2} /> : "00+"}
+          </div>
+          <div className="stat-label">Years Systems Engineering</div>
+        </div>
+        <div className="stat-item">
+          <div className="stat-num">
+            {isVisible ? <Counter target={15} suffix="+" pad={0} /> : "00+"}
+          </div>
+          <div className="stat-label">Live Cloud Platforms</div>
+        </div>
+        <div className="stat-item">
+          <div className="stat-num">
+            {isVisible ? <Counter target={8} suffix="+" pad={2} /> : "00+"}
+          </div>
+          <div className="stat-label">Global Corporate Clients</div>
+        </div>
+        <div className="stat-item">
+          <div className="stat-num">
+            {isVisible ? <Counter target={99} suffix=".9%" pad={0} /> : "00%"}
+          </div>
+          <div className="stat-label">System Uptime SLA</div>
+        </div>
+      </section>
+
+      <section className="sol-section reveal">
+        <div className="sol-content">
+          <h2>Solutions for every<br />industry</h2>
+          <p>Architecting tailored digital ecosystems that drive growth and operational excellence across diverse enterprise sectors.</p>
+          <Link to="/project" className="sol-link">See all solutions</Link>
+        </div>
+
+        <div className="sol-mobile-cluster" style={{ transform: 'scale(0.8)', transformOrigin: 'center' }}>
+          <CRMCluster />
+        </div>
+      </section>
+
+      <section className="crm-home-section reveal" style={{ padding: '120px 8%' }}>
+        <div className="crm-home-container">
+          <div className="crm-home-card reverse">
+            <video
+              autoPlay
+              loop
+              muted
+              playsInline
+              style={{ width: '100%', height: 'auto', borderRadius: '12px', mixBlendMode: 'multiply', filter: 'brightness(1.15) contrast(1.1) saturate(1.1)', transform: 'scale(1.35)' }}
+              onTimeUpdate={(e) => {
+                if (e.target.currentTime >= 11 && e.target.currentTime < 18) {
+                  e.target.currentTime = 18;
+                }
+                if (e.target.duration && e.target.currentTime >= e.target.duration - 5) {
+                  e.target.currentTime = 0;
+                }
+              }}
+            >
+              <source src="/crm vedio .mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+            <div className="crm-home-info">
+
+              <h2>Enterprise-Grade CRM Solutions<span className="accent-emerald">.</span></h2>
+              <p>
+                Architecting scalable, intelligent customer relationship platforms. We deliver modular architectures with uncompromised security, seamless integration, and high-performance infrastructure.
+              </p>
+              <div className="crm-home-links-list">
+                <Link to="/project" className="crm-home-link-item">
+                  Explore Architecture <i className="fa-solid fa-arrow-right"></i>
+                </Link>
+                <a href="mailto:kvssanthosh21@gmail.com" className="crm-home-link-item">
+                  Start Global Deployment <i className="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="crm-home-section reveal" style={{ background: '#fcfcfc', borderTop: '1px solid #eee', padding: '10px 8%' }}>
+        <div className="crm-home-container">
+          <div className="crm-home-card">
+            <div className="crm-home-info" style={{ paddingLeft: 0, paddingRight: '20px' }}>
+
+              <h2>The Webnovas Architecture<span className="accent-emerald">.</span></h2>
+              <p>
+                We architect high-end digital ecosystems. From premium editorial websites to complex web applications and modular enterprise CRMs, Webnovas delivers performance-driven engineering at scale.
+              </p>
+              <div className="crm-home-links-list">
+                <Link to="/project" className="crm-home-link-item">
+                  Explore Web Solutions <i className="fa-solid fa-arrow-right"></i>
+                </Link>
+                <a href="mailto:kvssanthosh21@gmail.com" className="crm-home-link-item">
+                  Architect Your Project <i className="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+            <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', padding: '10px 0' }}>
+              <WebnovasReveal />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="ai-vision-section reveal" style={{ padding: '120px 8%', background: '#ffffff', textAlign: 'center', borderTop: '1px solid rgba(0, 0, 0, 0.05)' }}>
+        <div className="ai-vision-container" style={{ maxWidth: '1200px', margin: '0 auto' }}>
+          {/* Header */}
+          <h2 style={{ fontFamily: "'Playfair Display', 'Merriweather', Georgia, serif", fontSize: 'clamp(24px, 3.5vw, 38px)', fontWeight: '800', marginBottom: '80px', letterSpacing: '-1px', color: '#111111', lineHeight: '1.1' }}>
+            The Future of <span style={{ color: 'var(--accent-emerald)' }}>AI</span>
+          </h2>
+
+          {/* Desktop Layout (Hidden on Mobile) */}
+          <div className="ai-vision-grid desktop-ai-grid" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', gap: '50px' }}>
+            {/* Left Content Column */}
+            <div className="ai-vision-col" style={{ flex: '1 1 300px', textAlign: 'right', display: 'flex', flexDirection: 'column', gap: '40px' }}>
+              <div>
+                <h4 style={{ fontFamily: "'Inter', sans-serif", fontSize: '15px', fontWeight: '700', color: '#111', marginBottom: '8px' }}>AI-Powered Visibility</h4>
+                <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '12px', color: '#666', lineHeight: '1.6', margin: 0 }}>Intelligent digital experiences crafted for global resonance.</p>
+              </div>
+              <div className="ai-vision-badges" style={{ display: 'flex', justifyContent: 'flex-end' }}>
+                <span style={{ padding: '10px 20px', border: '1px solid rgba(0,0,0,0.06)', borderRadius: '24px', background: '#f8f9fa', fontSize: '10px', fontWeight: '700', color: '#111', display: 'inline-flex', alignItems: 'center' }}><i className="fa-solid fa-brain" style={{ color: 'var(--accent-emerald)', marginRight: '8px', fontSize: '12px' }}></i> Smart Automation</span>
+              </div>
+              <div>
+                <h4 style={{ fontFamily: "'Inter', sans-serif", fontSize: '15px', fontWeight: '700', color: '#111', marginBottom: '8px' }}>Unrivaled Edge</h4>
+                <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '12px', color: '#666', lineHeight: '1.6', margin: 0 }}>Ensuring your brand stands out as an industry leader.</p>
+              </div>
+            </div>
+
+            {/* Center Video (Round - Ultra HD Look) */}
+            <div className="ai-video-wrapper" style={{ flex: '0 0 auto', width: '350px', height: '350px', borderRadius: '50%', overflow: 'hidden', boxShadow: '0 0 0 10px rgba(16, 185, 129, 0.05), 0 30px 60px rgba(16, 185, 129, 0.2), 0 15px 25px rgba(0,0,0,0.1)', border: '2px solid rgba(16, 185, 129, 0.3)', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#fff', position: 'relative', transform: 'translateZ(0)' }}>
+              <video src="/ai.mp4" autoPlay loop muted playsInline style={{ width: '130%', height: '130%', objectFit: 'cover', filter: 'contrast(1.15) saturate(1.2) brightness(1.05)' }}></video>
+            </div>
+
+            {/* Right Content Column */}
+            <div className="ai-vision-col" style={{ flex: '1 1 300px', textAlign: 'left', display: 'flex', flexDirection: 'column', gap: '40px' }}>
+              <div>
+                <h4 style={{ fontFamily: "'Inter', sans-serif", fontSize: '15px', fontWeight: '700', color: '#111', marginBottom: '8px' }}>Enterprise Architecture</h4>
+                <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '12px', color: '#666', lineHeight: '1.6', margin: 0 }}>Designed for premium clients in the US, Europe & India.</p>
+              </div>
+              <div className="ai-vision-badges" style={{ display: 'flex', justifyContent: 'flex-start', gap: '10px', flexWrap: 'wrap' }}>
+                <span style={{ padding: '10px 20px', border: '1px solid rgba(0,0,0,0.06)', borderRadius: '24px', background: '#f8f9fa', fontSize: '10px', fontWeight: '700', color: '#111', display: 'inline-flex', alignItems: 'center' }}><i className="fa-solid fa-globe" style={{ color: 'var(--accent-emerald)', marginRight: '8px', fontSize: '12px' }}></i> Global Reach</span>
+                <span style={{ padding: '10px 20px', border: '1px solid rgba(0,0,0,0.06)', borderRadius: '24px', background: '#f8f9fa', fontSize: '10px', fontWeight: '700', color: '#111', display: 'inline-flex', alignItems: 'center' }}><i className="fa-solid fa-bolt" style={{ color: 'var(--accent-emerald)', marginRight: '8px', fontSize: '12px' }}></i> Instant Visibility</span>
+              </div>
+            </div>
+          </div>
+
+          {/* Mobile Layout Carousel (Hidden on Desktop) */}
+          <div className="mobile-ai-carousel" style={{ display: 'none', flexDirection: 'column', alignItems: 'center', gap: '20px' }}>
+            {/* Video on top (Ultra HD Look) */}
+            <div className="ai-video-wrapper-mobile" style={{ width: '220px', height: '220px', borderRadius: '50%', overflow: 'hidden', boxShadow: '0 0 0 6px rgba(16, 185, 129, 0.05), 0 20px 40px rgba(16, 185, 129, 0.2), 0 10px 15px rgba(0,0,0,0.1)', border: '2px solid rgba(16, 185, 129, 0.3)', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#fff', margin: '0 auto 15px auto', transform: 'translateZ(0)' }}>
+              <video src="/ai.mp4" autoPlay loop muted playsInline style={{ width: '130%', height: '130%', objectFit: 'cover', filter: 'contrast(1.15) saturate(1.2) brightness(1.05)' }}></video>
+            </div>
+
+            {/* Carousel Container */}
+            <div style={{ position: 'relative', width: '100%', maxWidth: '400px', overflow: 'hidden', margin: '0 auto' }}>
+              <div style={{ display: 'flex', width: '300%', transform: `translateX(-${aiSlide * 33.333}%)`, transition: 'transform 0.5s ease-in-out' }}>
+
+                {/* Slide 1 */}
+                <div style={{ width: '33.333%', textAlign: 'center', padding: '0 15px', boxSizing: 'border-box' }}>
+                  <h4 style={{ fontFamily: "'Inter', sans-serif", fontSize: '16px', fontWeight: '700', color: '#111', marginBottom: '10px' }}>AI-Powered Visibility</h4>
+                  <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '13px', color: '#666', lineHeight: '1.6', marginBottom: '20px' }}>Intelligent digital experiences crafted for global resonance.</p>
+                  <div style={{ display: 'flex', justifyContent: 'center' }}>
+                    <span style={{ padding: '10px 20px', border: '1px solid rgba(0,0,0,0.06)', borderRadius: '24px', background: '#f8f9fa', fontSize: '10px', fontWeight: '700', color: '#111', display: 'inline-flex', alignItems: 'center' }}><i className="fa-solid fa-brain" style={{ color: 'var(--accent-emerald)', marginRight: '8px', fontSize: '12px' }}></i> Smart Automation</span>
+                  </div>
+                </div>
+
+                {/* Slide 2 */}
+                <div style={{ width: '33.333%', textAlign: 'center', padding: '0 15px', boxSizing: 'border-box' }}>
+                  <h4 style={{ fontFamily: "'Inter', sans-serif", fontSize: '16px', fontWeight: '700', color: '#111', marginBottom: '10px' }}>Enterprise Architecture</h4>
+                  <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '13px', color: '#666', lineHeight: '1.6', marginBottom: '20px' }}>Designed for premium clients in the US, Europe & India.</p>
+                  <div style={{ display: 'flex', justifyContent: 'center', gap: '10px', flexWrap: 'wrap' }}>
+                    <span style={{ padding: '8px 16px', border: '1px solid rgba(0,0,0,0.06)', borderRadius: '24px', background: '#f8f9fa', fontSize: '10px', fontWeight: '700', color: '#111', display: 'inline-flex', alignItems: 'center' }}><i className="fa-solid fa-globe" style={{ color: 'var(--accent-emerald)', marginRight: '6px', fontSize: '12px' }}></i> Global Reach</span>
+                    <span style={{ padding: '8px 16px', border: '1px solid rgba(0,0,0,0.06)', borderRadius: '24px', background: '#f8f9fa', fontSize: '10px', fontWeight: '700', color: '#111', display: 'inline-flex', alignItems: 'center' }}><i className="fa-solid fa-bolt" style={{ color: 'var(--accent-emerald)', marginRight: '6px', fontSize: '12px' }}></i> Instant Visibility</span>
+                  </div>
+                </div>
+
+                {/* Slide 3 */}
+                <div style={{ width: '33.333%', textAlign: 'center', padding: '0 15px', boxSizing: 'border-box' }}>
+                  <h4 style={{ fontFamily: "'Inter', sans-serif", fontSize: '16px', fontWeight: '700', color: '#111', marginBottom: '10px' }}>Unrivaled Edge</h4>
+                  <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '13px', color: '#666', lineHeight: '1.6' }}>Ensuring your brand stands out as an industry leader.</p>
+                </div>
+
+              </div>
+            </div>
+
+            {/* Pagination Dots */}
+            <div style={{ display: 'flex', justifyContent: 'center', gap: '8px', marginTop: '10px' }}>
+              {[0, 1, 2].map(index => (
+                <div key={index} onClick={() => setAiSlide(index)} style={{ width: '8px', height: '8px', borderRadius: '50%', background: aiSlide === index ? 'var(--accent-emerald)' : '#e2e8f0', cursor: 'pointer', transition: 'all 0.3s' }}></div>
+              ))}
+            </div>
+          </div>
+                M
+                {/* Megaphone SVG */}
+                <svg style={{ position: 'absolute', top: '30%', right: '-40%', width: '50%', height: '50%', zIndex: 10, transform: 'rotate(-20deg)' }} viewBox="0 0 100 80">
+                  <path d="M20 30 L80 10 A10 40 0 0 1 80 70 L20 50 Z" fill="#FBBC05" />
+                  <rect x="10" y="30" width="10" height="20" rx="3" fill="#94a3b8" />
+                  <rect x="5" y="35" width="5" height="30" rx="2" fill="#475569" />
+                  <path d="M90 20 Q100 40 90 60" fill="none" stroke="#4285F4" strokeWidth="4" strokeLinecap="round" />
+                </svg>
+              </span>
+              <div style={{ position: 'absolute', bottom: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+                <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginBottom: '12px' }}>MEASURABLE</span>
+                <div style={{ width: '1px', height: 'clamp(40px, 8vw, 90px)', background: '#4285F4', marginBottom: '0' }}></div>
+                <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#4285F4' }}></div>
+              </div>
+            </div>
+
+            {/* A - Red */}
+            <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+              <span style={{ color: '#EA4335', textShadow: '0 1px 0 #c53427, 0 2px 0 #c53427, 0 3px 0 #c53427, 0 4px 0 #b32c21, 0 5px 0 #b32c21', position: 'relative', zIndex: 5 }}>
+                A
+                {/* Briefcase SVG */}
+                <svg style={{ position: 'absolute', bottom: '0', left: '-20%', width: '50%', height: '40%', zIndex: 10 }} viewBox="0 0 100 80">
+                  <rect x="20" y="30" width="60" height="45" rx="5" fill="#1f2937" />
+                  <path d="M40 30 V20 Q40 10 50 10 Q60 10 60 20 V30" fill="none" stroke="#1f2937" strokeWidth="6" />
+                  <rect x="45" y="45" width="10" height="8" fill="#FBBC05" />
+                </svg>
+              </span>
+              <div style={{ position: 'absolute', top: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+                <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#EA4335' }}></div>
+                <div style={{ width: '1px', height: 'clamp(35px, 7vw, 70px)', background: '#EA4335', marginTop: '0' }}></div>
+                <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginTop: '12px' }}>ANALYTICS</span>
+              </div>
+            </div>
+
+            {/* R - Yellow */}
+            <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+              <span style={{ color: '#FBBC05', textShadow: '0 1px 0 #dca404, 0 2px 0 #dca404, 0 3px 0 #dca404, 0 4px 0 #c99300, 0 5px 0 #c99300', position: 'relative', zIndex: 5 }}>
+                R
+                {/* Clock/Watch SVG */}
+                <svg style={{ position: 'absolute', top: '-60%', left: '-50%', width: '60%', height: '60%', zIndex: 10 }} viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="45" fill="#FBBC05" stroke="#fff" strokeWidth="5" />
+                  <circle cx="50" cy="50" r="35" fill="#fff" />
+                  <line x1="50" y1="50" x2="50" y2="25" stroke="#1f2937" strokeWidth="4" strokeLinecap="round" />
+                  <line x1="50" y1="50" x2="65" y2="50" stroke="#1f2937" strokeWidth="4" strokeLinecap="round" />
+                </svg>
+              </span>
+              <div style={{ position: 'absolute', bottom: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+                <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginBottom: '12px' }}>RELATABLE</span>
+                <div style={{ width: '1px', height: 'clamp(55px, 10vw, 110px)', background: '#FBBC05', marginBottom: '0' }}></div>
+                <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#FBBC05' }}></div>
+              </div>
+            </div>
+
+            {/* K - Blue */}
+            <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+              <span style={{ color: '#4285F4', textShadow: '0 1px 0 #3367d6, 0 2px 0 #3367d6, 0 3px 0 #3367d6, 0 4px 0 #2b5ebf, 0 5px 0 #2b5ebf', position: 'relative', zIndex: 5 }}>
+                K
+                {/* Laptop SVG */}
+                <svg style={{ position: 'absolute', bottom: '-10%', left: '-70%', width: '70%', height: '50%', zIndex: 10 }} viewBox="0 0 100 70">
+                  <rect x="15" y="10" width="70" height="45" rx="4" fill="#e2e8f0" stroke="#94a3b8" strokeWidth="2" />
+                  <rect x="20" y="15" width="60" height="35" fill="#fff" />
+                  <path d="M5 55 L95 55 L90 65 L10 65 Z" fill="#94a3b8" />
+                </svg>
+              </span>
+              <div style={{ position: 'absolute', top: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+                <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#4285F4' }}></div>
+                <div style={{ width: '1px', height: 'clamp(45px, 8vw, 90px)', background: '#4285F4', marginTop: '0' }}></div>
+                <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginTop: '12px' }}>KNOWLEDGE</span>
+              </div>
+            </div>
+
+            {/* E - Green */}
+            <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+              <span style={{ color: '#34A853', textShadow: '0 1px 0 #288842, 0 2px 0 #288842, 0 3px 0 #288842, 0 4px 0 #217737, 0 5px 0 #217737', position: 'relative', zIndex: 5 }}>
+                E
+                {/* Man sitting with Laptop SVG */}
+                <svg style={{ position: 'absolute', bottom: '15%', left: '15%', width: '50%', height: '70%', zIndex: 10 }} viewBox="0 0 50 80">
+                  <circle cx="25" cy="15" r="12" fill="#FBBC05" />
+                  <rect x="15" y="30" width="20" height="35" rx="5" fill="#4285F4" />
+                  <path d="M5 50 L35 50 L30 55 L10 55 Z" fill="#94a3b8" />
+                  <rect x="10" y="40" width="20" height="10" fill="#e2e8f0" />
+                </svg>
+              </span>
+              <div style={{ position: 'absolute', bottom: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+                <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginBottom: '12px' }}>ENGAGING</span>
+                <div style={{ width: '1px', height: 'clamp(35px, 7vw, 70px)', background: '#9333ea', marginBottom: '0' }}></div>
+                <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#9333ea' }}></div>
+              </div>
+            </div>
+
+            {/* T - Red */}
+            <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+              <span style={{ color: '#EA4335', textShadow: '0 1px 0 #c53427, 0 2px 0 #c53427, 0 3px 0 #c53427, 0 4px 0 #b32c21, 0 5px 0 #b32c21', position: 'relative', zIndex: 5 }}>
+                T
+                {/* Woman sitting on T SVG */}
+                <svg style={{ position: 'absolute', top: '-50%', left: '30%', width: '40%', height: '60%', zIndex: 10 }} viewBox="0 0 40 70">
+                  <circle cx="20" cy="15" r="10" fill="#FBBC05" />
+                  <path d="M10 15 Q20 0 30 15 V25 Q20 30 10 25 Z" fill="#1f2937" />
+                  <rect x="12" y="27" width="16" height="25" rx="4" fill="#34A853" />
+                  <rect x="12" y="50" width="6" height="20" rx="3" fill="#1f2937" />
+                  <rect x="22" y="50" width="6" height="20" rx="3" fill="#1f2937" />
+                </svg>
+              </span>
+              <div style={{ position: 'absolute', top: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+                <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#EA4335' }}></div>
+                <div style={{ width: '1px', height: 'clamp(55px, 10vw, 110px)', background: '#EA4335', marginTop: '0' }}></div>
+                <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginTop: '12px' }}>TARGETED</span>
+              </div>
+            </div>
+
+            {/* I - Yellow */}
+            <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+              <span style={{ color: '#FBBC05', textShadow: '0 1px 0 #dca404, 0 2px 0 #dca404, 0 3px 0 #dca404, 0 4px 0 #c99300, 0 5px 0 #c99300', position: 'relative', zIndex: 5 }}>
+                I
+                {/* Magnifying Glass SVG */}
+                <svg style={{ position: 'absolute', bottom: '0', left: '-50%', width: '70%', height: '50%', zIndex: 10 }} viewBox="0 0 100 100">
+                  <circle cx="40" cy="40" r="25" fill="none" stroke="#FBBC05" strokeWidth="8" />
+                  <line x1="60" y1="60" x2="90" y2="90" stroke="#1f2937" strokeWidth="10" strokeLinecap="round" />
+                  <circle cx="40" cy="40" r="18" fill="rgba(255,255,255,0.7)" />
+                </svg>
+              </span>
+              <div style={{ position: 'absolute', bottom: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+                <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginBottom: '12px' }}>INNOVATIVE</span>
+                <div style={{ width: '1px', height: 'clamp(50px, 9vw, 100px)', background: '#FBBC05', marginBottom: '0' }}></div>
+                <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#FBBC05' }}></div>
+              </div>
+            </div>
+
+            {/* N - Blue */}
+            <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+              <span style={{ color: '#4285F4', textShadow: '0 1px 0 #3367d6, 0 2px 0 #3367d6, 0 3px 0 #3367d6, 0 4px 0 #2b5ebf, 0 5px 0 #2b5ebf', position: 'relative', zIndex: 5 }}>
+                N
+              </span>
+              <div style={{ position: 'absolute', top: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+                <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#4285F4' }}></div>
+                <div style={{ width: '1px', height: 'clamp(35px, 7vw, 70px)', background: '#4285F4', marginTop: '0' }}></div>
+                <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginTop: '12px' }}>NICHE</span>
+              </div>
+            </div>
+
+            {/* G - Green */}
+            <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+              <span style={{ color: '#34A853', textShadow: '0 1px 0 #288842, 0 2px 0 #288842, 0 3px 0 #288842, 0 4px 0 #217737, 0 5px 0 #217737', position: 'relative', zIndex: 5 }}>
+                G
+                {/* Target SVG */}
+                <svg style={{ position: 'absolute', bottom: '10%', right: '-40%', width: '70%', height: '70%', zIndex: 10 }} viewBox="0 0 100 100">
+                  <circle cx="50" cy="50" r="45" fill="#34A853" />
+                  <circle cx="50" cy="50" r="35" fill="#fff" />
+                  <circle cx="50" cy="50" r="25" fill="#34A853" />
+                  <circle cx="50" cy="50" r="15" fill="#fff" />
+                  <circle cx="50" cy="50" r="5" fill="#34A853" />
+                  <line x1="100" y1="0" x2="55" y2="45" stroke="#1f2937" strokeWidth="4" />
+                  <polygon points="50,50 65,45 55,35" fill="#1f2937" />
+                </svg>
+              </span>
+              <div style={{ position: 'absolute', bottom: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+                <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginBottom: '12px' }}>GROWTH</span>
+                <div style={{ width: '1px', height: 'clamp(40px, 7vw, 80px)', background: '#34A853', marginBottom: '0' }}></div>
+                <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#34A853' }}></div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+      <section className="map-home-section" style={{ background: '#ffffff', padding: '60px 8%', borderTop: '1px solid rgba(0, 0, 0, 0.05)', textAlign: 'center' }}>
+        <div className="map-home-container" style={{ maxWidth: '1200px', margin: '0 auto', display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+          <div className="map-home-info" style={{ textAlign: 'left', maxWidth: '700px', margin: '0 0 40px 0', alignSelf: 'flex-start' }}>
+            <h2 className="responsive-map-heading" style={{ fontFamily: "'Playfair Display', 'Merriweather', Georgia, serif", fontSize: 'clamp(32px, 4vw, 42px)', fontWeight: '700', color: '#111111', letterSpacing: '-1px', marginBottom: '20px' }}>Collaborating Worldwide</h2>
+            <p className="responsive-map-paragraph" style={{ fontFamily: "'Inter', sans-serif", fontSize: '15px', color: '#4b5563', lineHeight: '1.7', fontWeight: '400' }}>
+              Partnering with visionary clients across the globe to deliver scalable, high-performance web solutions. Distance is no barrier when it comes to crafting digital excellence. Let's connect and turn your ideas into reality, wherever you are.
+            </p>
+          </div>
+
+          <div className="map-home-image-wrapper" style={{ width: '100%', maxWidth: '800px', margin: '20px 0', display: 'flex', justifyContent: 'center' }}>
+            <img src="/word map 3d .png" alt="Worldwide Global Map" className="responsive-map-image" style={{ maxWidth: '100%', height: 'auto', display: 'block', filter: 'contrast(1.05) saturate(1.05)' }} />
+          </div>
+
+          <div className="map-home-connect" style={{ textAlign: 'right', marginTop: '40px', width: '100%', alignSelf: 'flex-end' }}>
+            <h3 className="responsive-connect-heading" style={{ fontFamily: "'Inter', sans-serif", fontSize: '11px', color: '#94a3b8', letterSpacing: '3px', textTransform: 'uppercase', fontWeight: '700', marginBottom: '20px' }}>Connect With Me</h3>
+            <div className="responsive-social-links" style={{ display: 'flex', gap: '12px', justifyContent: 'flex-end' }}>
+          <div className="marquee-item"><i className="devicon-nextjs-original"></i> <span>Next.js</span></div>
+          <div className="marquee-item"><i className="devicon-typescript-plain"></i> <span>TypeScript</span></div>
+          <div className="marquee-item"><i className="devicon-amazonwebservices-original"></i> <span>AWS</span></div>
+          <div className="marquee-item"><i className="devicon-docker-plain"></i> <span>Deployment</span></div>
+          <div className="marquee-item"><i className="devicon-graphql-plain"></i> <span>API</span></div>
+          <div className="marquee-item"><i className="devicon-googlecloud-plain"></i> <span>Hosting</span></div>
+          <div className="marquee-item"><i className="devicon-tensorflow-original"></i> <span>AI Models</span></div>
+
+          {/* Set 2 */}
+          <div className="marquee-item"><i className="devicon-mongodb-plain"></i> <span>MongoDB</span></div>
+          <div className="marquee-item"><i className="devicon-express-original"></i> <span>Express</span></div>
+          <div className="marquee-item"><i className="devicon-react-original"></i> <span>React</span></div>
+          <div className="marquee-item"><i className="devicon-nodejs-plain"></i> <span>Node.js</span></div>
+          <div className="marquee-item"><i className="devicon-nextjs-original"></i> <span>Next.js</span></div>
+          <div className="marquee-item"><i className="devicon-typescript-plain"></i> <span>TypeScript</span></div>
+          <div className="marquee-item"><i className="devicon-amazonwebservices-original"></i> <span>AWS</span></div>
+          <div className="marquee-item"><i className="devicon-docker-plain"></i> <span>Deployment</span></div>
+          <div className="marquee-item"><i className="devicon-graphql-plain"></i> <span>API</span></div>
+          <div className="marquee-item"><i className="devicon-googlecloud-plain"></i> <span>Hosting</span></div>
+          <div className="marquee-item"><i className="devicon-tensorflow-original"></i> <span>AI Models</span></div>
+
+          {/* Set 3 */}
+          <div className="marquee-item"><i className="devicon-mongodb-plain"></i> <span>MongoDB</span></div>
+          <div className="marquee-item"><i className="devicon-express-original"></i> <span>Express</span></div>
+          <div className="marquee-item"><i className="devicon-react-original"></i> <span>React</span></div>
+          <div className="marquee-item"><i className="devicon-nodejs-plain"></i> <span>Node.js</span></div>
+          <div className="marquee-item"><i className="devicon-nextjs-original"></i> <span>Next.js</span></div>
+          <div className="marquee-item"><i className="devicon-typescript-plain"></i> <span>TypeScript</span></div>
+          <div className="marquee-item"><i className="devicon-amazonwebservices-original"></i> <span>AWS</span></div>
+          <div className="marquee-item"><i className="devicon-docker-plain"></i> <span>Deployment</span></div>
+          <div className="marquee-item"><i className="devicon-graphql-plain"></i> <span>API</span></div>
+          <div className="marquee-item"><i className="devicon-googlecloud-plain"></i> <span>Hosting</span></div>
+          <div className="marquee-item"><i className="devicon-tensorflow-original"></i> <span>AI Models</span></div>
+        </div>
+      </div>
+    </main>
+  );
+}

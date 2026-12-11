@@ -1,0 +1,319 @@
+/* ==========================================================================
+   SET UP THE ESSENTIALS TO GO ONLINE SECTION
+   HD Ultra-Professional Format, Clean Alignment & Increased Word Sizes
+   Optimized for Laptop Screens & Mobile Media Screens
+   ========================================================================== */
+
+.essentials-section-wrapper {
+  position: relative;
+  width: 100%;
+  background: #ffffff;
+  padding: 40px 7% 95px;
+  box-sizing: border-box;
+  font-family: 'DM Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #0f172a;
+}
+
+.essentials-container {
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* Section Header - Clean, Balanced & Elegantly Sized */
+.essentials-section-title {
+  font-family: 'DM Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: clamp(24px, 2.3vw, 28px);
+  font-weight: 750;
+  color: #0b0f19;
+  letter-spacing: -0.02em;
+  margin: 0 0 32px 0;
+  text-align: center;
+  line-height: 1.25;
+}
+
+/* 4-Card Expanding Layout - Clean Alignment */
+.essentials-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .essentials-grid {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 24px;
+  }
+}
+
+/* Individual Card */
+.essentials-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-decoration: none;
+  cursor: pointer;
+  align-items: flex-start;
+  position: relative;
+  width: 100%;
+  transition: flex 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.35s ease;
+}
+
+@media (min-width: 768px) {
+  .essentials-card {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  /* When any card is hovered, non-hovered cards shrink slightly */
+  .essentials-grid:hover .essentials-card {
+    flex: 0.82 1 0;
+  }
+
+  /* Hovered card expands significantly in length/width */
+  .essentials-grid .essentials-card:hover {
+    flex: 1.65 1 0;
+  }
+}
+
+/* Rounded Media Visual Frame - HD Glass & Border */
+.essentials-image-frame {
+  position: relative;
+  width: 100%;
+  height: 265px;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #f8fafc;
+  border: 1.8px solid rgba(226, 232, 240, 0.95);
+  box-shadow: 0 10px 30px -8px rgba(15, 23, 42, 0.08), 0 2px 8px rgba(15, 23, 42, 0.02);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+  will-change: transform;
+}
+
+@media (min-width: 992px) {
+  .essentials-image-frame {
+    height: 285px;
+  }
+}
+
+.essentials-card-img,
+.essentials-card-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: high-quality;
+  filter: contrast(1.035) saturate(1.04) brightness(1.01);
+  transform: translateZ(0);
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.essentials-card:hover .essentials-card-img,
+.essentials-card:hover .essentials-card-video {
+  transform: scale(1.05);
+}
+
+/* Floating Top-Right Arrow Hover Badge */
+.essentials-arrow-badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.94);
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  opacity: 0;
+  transform: scale(0.8) translate(-4px, 4px);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  z-index: 5;
+}
+
+.essentials-hover-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0) 50%, rgba(103, 61, 230, 0.08) 100%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+/* ── Interactive Hover State ── */
+.essentials-card:hover .essentials-image-frame {
+  transform: translateY(-5px);
+  border-color: #a855f7;
+  box-shadow: 0 20px 45px -10px rgba(103, 61, 230, 0.2), 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+
+.essentials-card:hover .essentials-arrow-badge {
+  opacity: 1;
+  transform: scale(1) translate(0, 0);
+  background: #673de6;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(103, 61, 230, 0.4);
+}
+
+.essentials-card:hover .essentials-hover-overlay {
+  opacity: 1;
+}
+
+/* Bottom Label & Subtitle - Increased Word Size & HD Contrast */
+.essentials-label-row {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  width: 100%;
+  padding-left: 2px;
+}
+
+.essentials-card-label {
+  font-family: 'DM Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 20px;
+  font-weight: 850;
+  color: #0b0f19;
+  margin: 0;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  transition: color 0.2s ease;
+}
+
+.essentials-card:hover .essentials-card-label {
+  color: #673de6;
+}
+
+/* Subtext smoothly appears under the expanded hovered card */
+.essentials-card-subtext {
+  font-size: 15px;
+  font-weight: 480;
+  color: #475569;
+  margin: 0;
+  line-height: 1.5;
+  letter-spacing: -0.01em;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+              opacity 0.35s ease,
+              margin-top 0.3s ease;
+}
+
+.essentials-card:hover .essentials-card-subtext {
+  max-height: 60px;
+  opacity: 1;
+  margin-top: 2px;
+}
+
+/* ==========================================================================
+   TABLET & MOBILE MEDIA SCREEN RULES - INCREASED WORD SIZES & CLEAN ALIGNMENT
+   ========================================================================== */
+@media (max-width: 767px) {
+  .essentials-section-wrapper {
+    padding: 24px 18px 65px;
+    background: #ffffff;
+  }
+
+  .essentials-section-title {
+    font-size: clamp(21px, 5.2vw, 24px);
+    font-weight: 750;
+    line-height: 1.25;
+    letter-spacing: -0.015em;
+    color: #0b0f19;
+    margin-bottom: 22px;
+    text-align: center;
+  }
+
+  .essentials-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .essentials-card {
+    gap: 12px;
+  }
+
+  .essentials-image-frame {
+    height: 195px;
+    border-radius: 18px;
+    border: 1.5px solid rgba(226, 232, 240, 0.95);
+    box-shadow: 0 8px 22px rgba(15, 23, 42, 0.05);
+  }
+
+  .essentials-card-label {
+    font-size: 18.5px;
+    font-weight: 850;
+    letter-spacing: -0.015em;
+    color: #0b0f19;
+  }
+
+  .essentials-card-subtext {
+    max-height: none;
+    opacity: 1;
+    font-size: 14.5px;
+    line-height: 1.5;
+    color: #475569;
+    font-weight: 480;
+  }
+
+  .essentials-arrow-badge {
+    top: 12px;
+    right: 12px;
+    width: 32px;
+    height: 32px;
+    opacity: 0.95;
+    transform: scale(1);
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.15);
+  }
+}
+
+@media (max-width: 480px) {
+  .essentials-section-wrapper {
+    padding: 16px 14px 50px;
+  }
+
+  .essentials-section-title {
+    font-size: 20px;
+    font-weight: 750;
+    margin-bottom: 18px;
+  }
+
+  .essentials-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .essentials-image-frame {
+    height: 220px;
+    border-radius: 18px;
+  }
+
+  .essentials-card-label {
+    font-size: 19px;
+    font-weight: 850;
+  }
+
+  .essentials-card-subtext {
+    font-size: 15px;
+    line-height: 1.5;
+    font-weight: 480;
+  }
+}

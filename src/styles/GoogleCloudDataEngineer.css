@@ -1,0 +1,819 @@
+/* ==========================================================================
+   GOOGLE CLOUD & DATA ENGINEER PAGE STYLES
+   Exact layout fidelity to Reference UI Structure
+   Features:
+   - Top Hero Banner with High-Tech Animated GCP Command Center
+   - 3-Column "How does Google Cloud & Data Engineering help" Section
+   - Split Ingestion & Pipelines Section with Animated Flow Visualizer
+   - Wide Animated Data Stream Panoramic Strip
+   - Specification & Schema Architecture Section
+   - Wide Holographic Distributed Cluster Banner
+   - Split Analytics & BI Section with BigQuery/Vertex AI Visualizer
+   - Observability & Monitoring Section
+   - Scoping Callout Box
+   - 3-Card Core Competency Grid
+   ========================================================================== */
+
+.gcp-page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: #1e293b;
+  font-family: var(--font-body, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif);
+  padding-top: 80px;
+  overflow-x: hidden;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   1. HERO SECTION (High-Tech GCP Command Center)
+   ───────────────────────────────────────────────────────────────────────── */
+.gcp-hero-section {
+  max-width: 1280px;
+  margin: 10px auto 50px;
+  padding: 0 24px;
+}
+
+.gcp-hero-card {
+  background: transparent;
+  border-radius: 0;
+  padding: 20px 0;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 48px;
+  align-items: center;
+  position: relative;
+  overflow: visible;
+  box-shadow: none;
+  border: none;
+  color: #0f172a;
+}
+
+.gcp-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 12px;
+  background: #e8f0fe;
+  border: 1px solid #d2e3fc;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #1967d2;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.gcp-hero-title {
+  font-size: clamp(1.35rem, 1.8vw, 1.75rem);
+  font-weight: 800;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+  margin-bottom: 18px;
+}
+
+.gcp-hero-desc {
+  font-size: 1.05rem;
+  line-height: 1.68;
+  color: #475569;
+  margin-bottom: 36px;
+  max-width: 560px;
+}
+
+.gcp-hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.gcp-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 26px;
+  background: #1a73e8;
+  color: #ffffff;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid transparent;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 6px 18px rgba(26, 115, 232, 0.28);
+  cursor: pointer;
+}
+
+.gcp-btn-primary:hover {
+  background: #1557b0;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(26, 115, 232, 0.4);
+}
+
+.gcp-btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px 24px;
+  background: #f8fafc;
+  color: #1e293b;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid #cbd5e1;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.gcp-btn-ghost:hover {
+  background: #e2e8f0;
+  border-color: #94a3b8;
+  transform: translateY(-2px);
+}
+
+/* Right: Animated GCP Architecture Command Hub */
+.gcp-hero-visual-hub {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 380px;
+}
+
+.gcp-orbit-stage {
+  position: relative;
+  width: 320px;
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gcp-orbit-glow {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(66, 133, 244, 0.16) 0%, rgba(52, 168, 83, 0.1) 50%, transparent 75%);
+  filter: blur(28px);
+  animation: pulseGlow 4s ease-in-out infinite alternate;
+}
+
+.gcp-orbit-track {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(66, 133, 244, 0.25);
+  animation: spinOrbit 40s linear infinite;
+}
+
+.gcp-node-badge {
+  position: absolute;
+  padding: 7px 14px;
+  background: #ffffff;
+  border: 1.5px solid rgba(15, 23, 42, 0.1);
+  border-radius: 999px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #0f172a;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  animation: spinCounterOrbit 40s linear infinite;
+}
+
+.node-bigquery { top: -16px; left: calc(50% - 52px); border-color: rgba(66, 133, 244, 0.5); }
+.node-dataflow { bottom: -16px; left: calc(50% - 50px); border-color: rgba(52, 168, 83, 0.5); }
+.node-pubsub { left: -34px; top: calc(50% - 16px); border-color: rgba(251, 188, 5, 0.6); }
+.node-vertex { right: -34px; top: calc(50% - 16px); border-color: rgba(234, 67, 53, 0.5); }
+
+.gcp-core-cloud-box {
+  position: relative;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(0 4px 20px rgba(66, 133, 244, 0.25));
+  animation: logoFloat 4s ease-in-out infinite;
+}
+
+.gcp-core-label {
+  margin-top: 14px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #1e293b;
+  background: #f1f5f9;
+  padding: 5px 16px;
+  border-radius: 999px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   2. HOW DOES GOOGLE CLOUD HELP SECTION (3 Columns)
+   ───────────────────────────────────────────────────────────────────────── */
+.gcp-help-section {
+  max-width: 1280px;
+  margin: 70px auto 90px;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.gcp-section-tag {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #1a73e8;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  display: inline-block;
+}
+
+.gcp-section-title {
+  font-size: clamp(1.4rem, 1.9vw, 1.8rem);
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 40px;
+  line-height: 1.3;
+}
+
+.gcp-help-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  text-align: left;
+}
+
+.gcp-help-card {
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 20px;
+  padding: 36px 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+  transition: all 0.25s ease;
+}
+
+.gcp-help-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(26, 115, 232, 0.4);
+  box-shadow: 0 12px 30px rgba(26, 115, 232, 0.08);
+}
+
+.gcp-help-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #f0f7ff;
+  color: #1a73e8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.3rem;
+  margin-bottom: 22px;
+}
+
+.gcp-help-card-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 12px;
+  line-height: 1.35;
+}
+
+.gcp-help-card-desc {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #64748b;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   3. INGESTION & PIPELINES SECTION (Split Text & Animated Flow Visualizer)
+   ───────────────────────────────────────────────────────────────────────── */
+.gcp-pipeline-section {
+  max-width: 1280px;
+  margin: 90px auto;
+  padding: 0 24px;
+}
+
+.gcp-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.gcp-split-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.gcp-split-title {
+  font-size: clamp(1.35rem, 1.85vw, 1.75rem);
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 24px;
+  line-height: 1.3;
+}
+
+.gcp-feature-item {
+  margin-bottom: 28px;
+}
+
+.gcp-feature-item:last-child {
+  margin-bottom: 0;
+}
+
+.gcp-feature-heading {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 8px;
+}
+
+.gcp-feature-desc {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.gcp-feature-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1a73e8;
+  text-decoration: none;
+  transition: gap 0.2s ease;
+}
+
+.gcp-feature-link:hover {
+  gap: 10px;
+  text-decoration: underline;
+}
+
+/* Right: Animated Ingestion Visualizer (replacing photo) */
+.gcp-pipeline-visual-card {
+  background: linear-gradient(135deg, #0e1726 0%, #15243a 100%);
+  border-radius: 24px;
+  padding: 36px;
+  color: #ffffff;
+  border: 1px solid rgba(66, 133, 244, 0.25);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.pipeline-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 16px;
+}
+
+.pipeline-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.pipeline-live-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.15);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.pipeline-flow-diagram {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.flow-step-box {
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.2s ease;
+}
+
+.flow-step-box:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #4285f4;
+}
+
+.flow-step-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.flow-step-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+}
+
+.icon-blue { background: rgba(66, 133, 244, 0.2); color: #60a5fa; }
+.icon-green { background: rgba(52, 168, 83, 0.2); color: #4ade80; }
+.icon-yellow { background: rgba(251, 188, 5, 0.2); color: #fde047; }
+.icon-red { background: rgba(234, 67, 53, 0.2); color: #f87171; }
+
+.flow-step-info strong {
+  display: block;
+  font-size: 0.85rem;
+  color: #f8fafc;
+}
+
+.flow-step-info span {
+  font-size: 0.72rem;
+  color: #94a3b8;
+}
+
+.flow-step-metric {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.75rem;
+  color: #38bdf8;
+  font-weight: 600;
+}
+
+.pipeline-stats-row {
+  display: flex;
+  justify-content: space-between;
+  background: rgba(15, 23, 42, 0.6);
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  color: #cbd5e1;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   4. WIDE PANORAMIC BANNER (Replacing wide photo)
+   ───────────────────────────────────────────────────────────────────────── */
+.gcp-wide-banner-container {
+  max-width: 1280px;
+  margin: 60px auto;
+  padding: 0 24px;
+}
+
+.gcp-wide-banner {
+  background: #f8fbff;
+  border-radius: 16px;
+  padding: 32px 36px;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid rgba(66, 133, 244, 0.15);
+  box-shadow: none;
+  position: relative;
+}
+
+.gcp-wide-banner-left {
+  max-width: 600px;
+}
+
+.gcp-wide-banner-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.gcp-wide-banner-desc {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.55;
+}
+
+.gcp-wide-banner-badges {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.gcp-stream-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #1e293b;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   5. SPECIFY ARCHITECTURE & DATA MODELING SECTION
+   ───────────────────────────────────────────────────────────────────────── */
+.gcp-modeling-section {
+  max-width: 900px;
+  margin: 70px auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.gcp-modeling-title {
+  font-size: clamp(1.85rem, 2.6vw, 2.3rem);
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 20px;
+  line-height: 1.25;
+}
+
+.gcp-modeling-desc {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: #475569;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   6. ANALYTICS & BI SECTION (Split Text & BigQuery/Vertex AI Visualizer)
+   ───────────────────────────────────────────────────────────────────────── */
+.gcp-analytics-section {
+  max-width: 1280px;
+  margin: 90px auto;
+  padding: 0 24px;
+}
+
+/* Right: Animated BigQuery Telemetry Visualizer (replacing photo) */
+.gcp-bigquery-visual-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 36px;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.bq-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f1f5f9;
+  padding-bottom: 14px;
+}
+
+.bq-card-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.bq-metrics-cluster {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.bq-metric-tile {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bq-metric-tile strong {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #1a73e8;
+  line-height: 1;
+}
+
+.bq-metric-tile span {
+  font-size: 0.78rem;
+  color: #64748b;
+  font-weight: 600;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   7. OBSERVABILITY SECTION (Monitoring & Telemetry)
+   ───────────────────────────────────────────────────────────────────────── */
+.gcp-observability-section {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 0 24px;
+  text-align: center;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   8. SCOPING CALLOUT BOX (Matching Image 2 Section 8)
+   ───────────────────────────────────────────────────────────────────────── */
+.gcp-callout-section {
+  max-width: 1100px;
+  margin: 70px auto 90px;
+  padding: 0 24px;
+}
+
+.gcp-callout-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 50px 40px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+}
+
+.gcp-callout-title {
+  font-size: clamp(1.6rem, 2.2vw, 2rem);
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 12px;
+}
+
+.gcp-callout-desc {
+  font-size: 1rem;
+  color: #64748b;
+  max-width: 650px;
+  margin: 0 auto 28px;
+  line-height: 1.65;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   9. CORE COMPETENCY COURSES / CARDS (Matching Image 2 Section 9)
+   ───────────────────────────────────────────────────────────────────────── */
+.gcp-competency-section {
+  max-width: 1280px;
+  margin: 90px auto 100px;
+  padding: 0 24px;
+  text-align: center;
+}
+
+.gcp-competency-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  text-align: left;
+  margin-top: 40px;
+}
+
+.gcp-course-card {
+  background: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.1);
+  border-radius: 20px;
+  padding: 34px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+  transition: all 0.25s ease;
+}
+
+.gcp-course-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(26, 115, 232, 0.4);
+  box-shadow: 0 14px 30px rgba(26, 115, 232, 0.1);
+}
+
+.gcp-course-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.gcp-course-desc {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #64748b;
+  margin-bottom: 24px;
+}
+
+.gcp-course-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #1a73e8;
+  text-decoration: none;
+  transition: gap 0.2s ease;
+}
+
+.gcp-course-link:hover {
+  gap: 10px;
+  text-decoration: underline;
+}
+
+.gcp-competency-footer-btn {
+  margin-top: 44px;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   ANIMATION KEYFRAMES
+   ───────────────────────────────────────────────────────────────────────── */
+@keyframes gcpPulse {
+  0% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.4); opacity: 0.6; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes pulseGlow {
+  0% { transform: scale(0.95); opacity: 0.5; }
+  100% { transform: scale(1.1); opacity: 0.85; }
+}
+
+@keyframes spinOrbit {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes spinCounterOrbit {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(-360deg); }
+}
+
+@keyframes logoFloat {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   RESPONSIVE MEDIA QUERIES
+   ───────────────────────────────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .gcp-hero-card {
+    grid-template-columns: 1fr;
+    padding: 44px 32px;
+  }
+
+  .gcp-split-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .gcp-help-grid,
+  .gcp-competency-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gcp-wide-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .gcp-hero-title {
+    font-size: 1.35rem;
+  }
+
+  .bq-metrics-cluster {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .gcp-hero-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .gcp-btn-primary,
+  .gcp-btn-ghost {
+    width: 100%;
+  }
+}

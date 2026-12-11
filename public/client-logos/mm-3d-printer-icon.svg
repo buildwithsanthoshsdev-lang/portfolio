@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#2e9bff"/><stop offset="100%" stop-color="#e8192c"/></linearGradient></defs>
+  <rect width="64" height="64" rx="14" fill="#04060d"/>
+  <path d="M32 8 54 20.5v25L32 58 10 45.5v-25Z" fill="none" stroke="url(#g)" stroke-width="2.5"/>
+  <path d="M32 8v50M10 20.5 54 45.5M54 20.5 10 45.5" stroke="#1e90ff" stroke-width=".9" opacity=".35"/>
+  <text x="32" y="41" font-family="Orbitron,Arial Black,sans-serif" font-weight="900" font-size="20" fill="#f3f6fb" text-anchor="middle">MM</text>
+</svg>

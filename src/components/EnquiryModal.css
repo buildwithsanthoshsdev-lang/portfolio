@@ -1,0 +1,2111 @@
+/* =========================================================
+   PROFESSIONAL CLEAN ALIGNED ENQUIRY MODAL (MINIMALIST)
+   ========================================================= */
+
+/* Modal Backdrop */
+.ck-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999999;
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  overflow-y: auto;
+  box-sizing: border-box;
+  animation: ckFadeIn 0.18s ease-out forwards;
+}
+
+@keyframes ckFadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+/* Card Window */
+.ck-modal-card {
+  position: relative;
+  width: 100%;
+  max-width: 536px;
+  max-height: 92vh;
+  background: #ffffff;
+  border-radius: 18px;
+  border: 1px solid #e2e8f0;
+  box-shadow:
+    0 25px 60px -15px rgba(15, 23, 42, 0.22),
+    0 0 0 1px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-sizing: border-box;
+  animation: ckSlideUp 0.22s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes ckSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Top App Header */
+.ck-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background: #ffffff;
+  border-bottom: 1px solid #edf2f7;
+  flex-shrink: 0;
+}
+
+.ck-bar-left {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.ck-main-title {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.ck-sub-title {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.74rem;
+  color: #64748b;
+  margin: 0;
+}
+
+.ck-close-x-btn {
+  background: transparent;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+  font-size: 1.6rem;
+  line-height: 1;
+  padding: 2px 8px;
+  border-radius: 6px;
+  transition: all 0.15s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ck-close-x-btn:hover {
+  color: #0f172a;
+  background: #f1f5f9;
+}
+
+/* Scrollable Form Body */
+.ck-scroll-body {
+  padding: 18px 20px 22px 20px;
+  overflow-y: auto;
+  flex: 1;
+  box-sizing: border-box;
+}
+
+.ck-scroll-body::-webkit-scrollbar {
+  width: 5px;
+}
+
+.ck-scroll-body::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+/* Form Container & Groups */
+.ck-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.ck-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* 2-Column Responsive Grid */
+.ck-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* Clean Form Field */
+.ck-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.ck-field-label {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.73rem;
+  font-weight: 600;
+  color: #334155;
+  letter-spacing: 0.01em;
+}
+
+/* Clean Input Styling */
+.ck-input {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.88rem;
+  color: #0f172a;
+  outline: none;
+  box-sizing: border-box;
+  transition: all 0.15s ease;
+}
+
+.ck-input:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.14);
+}
+
+.ck-input::placeholder {
+  color: #94a3b8;
+  font-size: 0.84rem;
+}
+
+/* Select Dropdown */
+.ck-select {
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  padding-right: 32px;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+/* Country Real Visual Flag Styling */
+.ck-flag-img {
+  width: 22px;
+  height: 15px;
+  border-radius: 2px;
+  object-fit: cover;
+  display: inline-block;
+  vertical-align: middle;
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0.25);
+  flex-shrink: 0;
+}
+
+.ck-flag-globe-svg {
+  display: inline-block;
+  vertical-align: middle;
+  flex-shrink: 0;
+}
+
+.ck-field-label-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ck-country-selected-tag {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #15803d;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  border-radius: 9999px;
+  padding: 2px 8px;
+  line-height: 1.3;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.ck-badge-flag-img {
+  width: 16px;
+  height: 11px;
+}
+
+/* Custom Country Picker (Always renders real flag graphics) */
+.ck-country-custom-picker {
+  position: relative;
+  width: 100%;
+}
+
+.ck-country-picker-btn {
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  user-select: none;
+  box-sizing: border-box;
+}
+
+.ck-country-picker-btn:hover {
+  border-color: #94a3b8;
+  background: #f8fafc;
+}
+
+.ck-country-picker-btn:focus-visible {
+  outline: none;
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.12);
+}
+
+.ck-picker-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow: hidden;
+}
+
+.ck-picker-flag {
+  width: 22px;
+  height: 15px;
+}
+
+.ck-picker-country-name {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #0f172a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ck-picker-dial {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #64748b;
+  flex-shrink: 0;
+}
+
+.ck-picker-arrow {
+  font-size: 0.72rem;
+  color: #64748b;
+  margin-left: 6px;
+  flex-shrink: 0;
+}
+
+/* Custom Dropdown List */
+.ck-country-dropdown-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  max-height: 230px;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+  z-index: 1000;
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  box-sizing: border-box;
+}
+
+.ck-country-dropdown-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.ck-country-dropdown-list::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.ck-country-dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px 10px;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.12s ease;
+  user-select: none;
+  box-sizing: border-box;
+}
+
+.ck-country-dropdown-item:hover {
+  background: #f1f5f9;
+}
+
+.ck-country-dropdown-item.is-selected {
+  background: #f0fdf4;
+}
+
+.ck-dropdown-flag {
+  width: 22px;
+  height: 15px;
+}
+
+.ck-item-name {
+  flex: 1;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.84rem;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.ck-country-dropdown-item.is-selected .ck-item-name {
+  color: #15803d;
+  font-weight: 700;
+}
+
+.ck-item-dial {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.76rem;
+  color: #64748b;
+  font-weight: 600;
+}
+
+/* Custom Service Dropdown Format (Clean Click Selector) */
+.ck-custom-dropdown-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.ck-custom-dropdown-btn {
+  width: 100%;
+  height: 42px;
+  padding: 0 14px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  user-select: none;
+  box-sizing: border-box;
+}
+
+.ck-custom-dropdown-btn:hover {
+  border-color: #94a3b8;
+  background: #f8fafc;
+}
+
+.ck-custom-dropdown-btn:focus-visible {
+  outline: none;
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.12);
+}
+
+.ck-dropdown-selected-name {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #0f172a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: left;
+}
+
+.ck-picker-chevron {
+  font-size: 0.72rem;
+  color: #64748b;
+  margin-left: 6px;
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.ck-picker-chevron.is-open {
+  transform: rotate(180deg);
+}
+
+.ck-custom-dropdown-list {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  max-height: 250px;
+  overflow-y: auto;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.14);
+  z-index: 1000;
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  box-sizing: border-box;
+}
+
+.ck-custom-dropdown-list::-webkit-scrollbar {
+  width: 5px;
+}
+
+.ck-custom-dropdown-list::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+.ck-custom-dropdown-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 9px 12px;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.12s ease;
+  user-select: none;
+  box-sizing: border-box;
+}
+
+.ck-custom-dropdown-item:hover {
+  background: #f1f5f9;
+}
+
+.ck-custom-dropdown-item.is-selected {
+  background: #f0fdf4;
+}
+
+.ck-item-service-name {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.86rem;
+  color: #1e293b;
+  font-weight: 500;
+}
+
+.ck-custom-dropdown-item.is-selected .ck-item-service-name {
+  color: #15803d;
+  font-weight: 700;
+}
+
+.ck-item-check-icon {
+  font-size: 0.86rem;
+  color: #16a34a;
+  font-weight: 800;
+}
+
+/* Quick Flag Buttons Bar (Only Flag Format) */
+.ck-quick-flags-bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  margin-top: 4px;
+}
+
+.ck-quick-flag-btn {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 4px 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  user-select: none;
+  line-height: 1;
+}
+
+.ck-quick-flag-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  transform: translateY(-1px);
+}
+
+.ck-quick-flag-btn.is-active {
+  background: #f0fdf4;
+  border-color: #22c55e;
+  box-shadow: 0 0 0 1.5px #22c55e;
+}
+
+.ck-bar-flag-img {
+  width: 20px;
+  height: 14px;
+}
+
+.ck-phone-flag-img {
+  width: 18px;
+  height: 12px;
+}
+
+/* Phone Aligned Wrap with Clean Dial Badge */
+.ck-phone-aligned-wrap {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  overflow: hidden;
+  height: 42px;
+  box-sizing: border-box;
+  transition: all 0.15s ease;
+}
+
+.ck-phone-aligned-wrap:focus-within {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.14);
+}
+
+.ck-dial-badge-clean {
+  padding: 0 10px;
+  height: 100%;
+  background: #f8fafc;
+  border-right: 1px solid #cbd5e1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #334155;
+  flex-shrink: 0;
+  user-select: none;
+}
+
+.ck-phone-input-clean {
+  border: none !important;
+  box-shadow: none !important;
+  height: 100% !important;
+  border-radius: 0 !important;
+}
+
+/* ── CLIENT DATE TYPE FORMAT & TEXTAREA STYLING ── */
+.ck-date-input {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.88rem;
+  color: #0f172a;
+  cursor: pointer;
+  background-color: #ffffff;
+}
+
+.ck-date-input::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(0.4) sepia(1) saturate(5) hue-rotate(90deg);
+  opacity: 0.8;
+  transition: opacity 0.15s ease;
+}
+
+.ck-date-input::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}
+
+.ck-textarea {
+  height: auto;
+  min-height: 74px;
+  max-height: 180px;
+  resize: vertical;
+  padding: 10px 12px;
+  line-height: 1.45;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.86rem;
+  color: #0f172a;
+  box-sizing: border-box;
+}
+
+/* ── SECTION 3: KEY REQUIREMENTS & DELIVERABLES (SHORT PILLS & LIGHT GREEN FORMAT) ── */
+.ck-req-badge {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #15803d;
+  background: #dcfce7;
+  border: 1px solid #bbf7d0;
+  padding: 2px 9px;
+  border-radius: 9999px;
+  letter-spacing: 0.01em;
+}
+
+.ck-requirements-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-top: 4px;
+}
+
+/* Hide Key Requirements & Deliverables entirely on mobile media screens */
+@media (max-width: 768px) {
+  .ck-field-requirements {
+    display: none !important;
+  }
+}
+
+.ck-req-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 38px;
+  padding: 0 8px;
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  user-select: none;
+  box-sizing: border-box;
+}
+
+.ck-req-pill-btn:hover {
+  background: #f0fdf4;
+  border-color: #86efac;
+  transform: translateY(-1px);
+}
+
+/* CHOSEN / SELECTED STATE: VIBRANT LIGHT GREEN FORMAT */
+.ck-req-pill-btn.is-selected {
+  background: #dcfce7 !important;
+  border-color: #16a34a !important;
+  color: #15803d !important;
+  box-shadow: 0 2px 8px rgba(22, 163, 74, 0.18), 0 0 0 1px #16a34a !important;
+}
+
+.ck-req-pill-btn.is-selected:hover {
+  background: #bbf7d0 !important;
+  border-color: #15803d !important;
+}
+
+.ck-req-pill-icon {
+  width: 17px;
+  height: 17px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.68rem;
+  font-weight: 800;
+  background: #f1f5f9;
+  color: #64748b;
+  flex-shrink: 0;
+  transition: all 0.18s ease;
+}
+
+.ck-req-pill-btn:hover .ck-req-pill-icon {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.ck-req-pill-btn.is-selected .ck-req-pill-icon {
+  background: #16a34a !important;
+  color: #ffffff !important;
+}
+
+.ck-req-pill-text {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.79rem;
+  font-weight: 600;
+  color: #334155;
+  white-space: nowrap;
+  letter-spacing: -0.01em;
+  transition: color 0.18s ease;
+}
+
+.ck-req-pill-btn.is-selected .ck-req-pill-text {
+  color: #15803d !important;
+  font-weight: 750;
+}
+
+/* ── CONTACT METHODS (CLEAN SEGMENTED GROUP WITH CHANNEL THEMES) ── */
+.ck-channel-active-indicator {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.72rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.ck-channel-active-indicator strong {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+.ck-segmented-group {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+  background: #f8fafc;
+  padding: 4px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+}
+
+.ck-segmented-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  padding: 8px 4px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #475569;
+  cursor: pointer;
+  text-align: center;
+  transition: all 0.15s ease;
+  user-select: none;
+}
+
+.ck-segmented-btn:hover {
+  color: #0f172a;
+  background: #f1f5f9;
+}
+
+.ck-seg-brand-logo {
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: middle;
+  filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.05));
+  transition: transform 0.15s ease;
+}
+
+.ck-segmented-btn:hover .ck-seg-brand-logo {
+  transform: scale(1.08);
+}
+
+.ck-submit-brand-logo {
+  flex-shrink: 0;
+  display: inline-block;
+  vertical-align: middle;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.2));
+}
+
+.brand-logo-svg {
+  display: inline-block;
+}
+
+.ck-seg-icon {
+  font-size: 0.85rem;
+  line-height: 1;
+}
+
+.ck-seg-label {
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* Individual Active Segmented Channel States */
+.ck-segmented-btn.ck-seg-whatsapp.is-active {
+  background: #ffffff;
+  color: #15803d;
+  font-weight: 700;
+  border-color: #bbf7d0;
+  box-shadow: 0 1px 3px rgba(21, 128, 61, 0.12);
+}
+
+.ck-segmented-btn.ck-seg-gmail.is-active,
+.ck-segmented-btn.ck-seg-email.is-active {
+  background: #ffffff;
+  color: #d93025;
+  font-weight: 700;
+  border-color: #fecaca;
+  box-shadow: 0 1px 3px rgba(217, 48, 37, 0.12);
+}
+
+.ck-segmented-btn.ck-seg-insta.is-active,
+.ck-segmented-btn.ck-seg-instagram.is-active {
+  background: #ffffff;
+  color: #e1306c;
+  font-weight: 700;
+  border-color: #fbcfe8;
+  box-shadow: 0 1px 3px rgba(225, 48, 108, 0.18);
+}
+
+.ck-segmented-btn.ck-seg-call.is-active {
+  background: #ffffff;
+  color: #0284c7;
+  font-weight: 700;
+  border-color: #bae6fd;
+  box-shadow: 0 1px 3px rgba(2, 132, 199, 0.12);
+}
+
+.ck-segmented-btn.ck-seg-meet.is-active {
+  background: #ffffff;
+  color: #4f46e5;
+  font-weight: 700;
+  border-color: #c7d2fe;
+  box-shadow: 0 1px 3px rgba(79, 70, 229, 0.12);
+}
+
+/* ── FILE ATTACHMENT OPTION (CLEAN EXECUTIVE ATTACHMENT CARD) ── */
+.ck-file-hint {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.70rem;
+  font-weight: 500;
+  color: #94a3b8;
+}
+
+.ck-file-upload-wrap {
+  width: 100%;
+  position: relative;
+}
+
+.ck-file-input-hidden {
+  position: absolute !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  pointer-events: none !important;
+}
+
+.ck-file-upload-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  height: 42px;
+  padding: 0 14px;
+  background: #f8fafc;
+  border: 1.5px dashed #cbd5e1;
+  border-radius: 9px;
+  color: #475569;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  box-sizing: border-box;
+  user-select: none;
+}
+
+.ck-file-upload-btn:hover {
+  background: #f0fdf4;
+  border-color: #16a34a;
+  color: #15803d;
+}
+
+.ck-file-upload-btn svg {
+  flex-shrink: 0;
+  color: #64748b;
+  transition: color 0.18s ease;
+}
+
+.ck-file-upload-btn:hover svg {
+  color: #16a34a;
+}
+
+.ck-file-selected-badge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 42px;
+  padding: 0 12px;
+  background: #dcfce7;
+  border: 1.5px solid #16a34a;
+  border-radius: 9px;
+  box-sizing: border-box;
+  animation: ckFadeIn 0.18s ease-out;
+}
+
+.ck-file-selected-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow: hidden;
+}
+
+.ck-file-icon {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+.ck-file-name {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #15803d;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ck-file-size {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: #166534;
+  flex-shrink: 0;
+}
+
+.ck-file-remove-btn {
+  background: transparent;
+  border: none;
+  color: #15803d;
+  font-size: 1.3rem;
+  line-height: 1;
+  padding: 2px 6px;
+  cursor: pointer;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+
+.ck-file-remove-btn:hover {
+  background: rgba(22, 163, 74, 0.18);
+  color: #14532d;
+}
+
+/* Clean Checkbox */
+.ck-clean-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  margin-top: 2px;
+  padding: 10px 14px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  user-select: none;
+  transition: all 0.15s ease;
+}
+
+.ck-clean-checkbox:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+}
+
+.ck-clean-checkbox input {
+  accent-color: #16a34a;
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.ck-checkbox-text {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.77rem;
+  color: #334155;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+/* Submit Section */
+.ck-submit-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.ck-submit-clean-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 48px;
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.98rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+  user-select: none;
+  letter-spacing: 0.02em;
+  box-shadow: 0 4px 14px rgba(22, 163, 74, 0.32);
+}
+
+.ck-submit-clean-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #15803d, #166534);
+  box-shadow: 0 6px 20px rgba(22, 163, 74, 0.42);
+  transform: translateY(-1px);
+}
+
+.ck-submit-clean-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.ck-submit-clean-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.ck-submit-btn-icon {
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* Primary Clean Submit (Cohesive High-Contrast Emerald) */
+.ck-submit-clean-btn.ck-submit-primary {
+  background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+  box-shadow: 0 4px 16px rgba(22, 163, 74, 0.35);
+}
+
+.ck-submit-clean-btn.ck-submit-primary:hover:not(:disabled) {
+  background: linear-gradient(135deg, #15803d 0%, #166534 100%);
+  box-shadow: 0 6px 22px rgba(22, 163, 74, 0.45);
+}
+
+.ck-submit-send-icon {
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.ck-submit-clean-btn.ck-submit-primary:hover:not(:disabled) .ck-submit-send-icon {
+  transform: translateX(3px) translateY(-1px);
+}
+
+/* WhatsApp Submit */
+.ck-submit-clean-btn.ck-submit-whatsapp {
+  background: linear-gradient(135deg, #16a34a, #15803d);
+  box-shadow: 0 2px 8px rgba(22, 163, 74, 0.25);
+}
+
+.ck-submit-clean-btn.ck-submit-whatsapp:hover:not(:disabled) {
+  background: linear-gradient(135deg, #15803d, #166534);
+  box-shadow: 0 4px 14px rgba(22, 163, 74, 0.35);
+}
+
+/* Gmail Submit */
+.ck-submit-clean-btn.ck-submit-gmail,
+.ck-submit-clean-btn.ck-submit-email {
+  background: linear-gradient(135deg, #ea4335, #d93025);
+  box-shadow: 0 2px 8px rgba(234, 67, 53, 0.25);
+}
+
+.ck-submit-clean-btn.ck-submit-gmail:hover:not(:disabled),
+.ck-submit-clean-btn.ck-submit-email:hover:not(:disabled) {
+  background: linear-gradient(135deg, #d93025, #b31412);
+  box-shadow: 0 4px 14px rgba(234, 67, 53, 0.35);
+}
+
+/* Instagram Submit */
+.ck-submit-clean-btn.ck-submit-insta,
+.ck-submit-clean-btn.ck-submit-instagram {
+  background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+  box-shadow: 0 2px 10px rgba(225, 48, 108, 0.3);
+}
+
+.ck-submit-clean-btn.ck-submit-insta:hover:not(:disabled),
+.ck-submit-clean-btn.ck-submit-instagram:hover:not(:disabled) {
+  background: linear-gradient(45deg, #e08323 0%, #d5572c 25%, #cb1733 50%, #bb1255 75%, #ab0777 100%);
+  box-shadow: 0 4px 16px rgba(225, 48, 108, 0.45);
+}
+
+/* Direct Call Submit (Fallback) */
+.ck-submit-clean-btn.ck-submit-call {
+  background: linear-gradient(135deg, #0284c7, #0369a1);
+  box-shadow: 0 2px 8px rgba(2, 132, 199, 0.25);
+}
+
+.ck-submit-clean-btn.ck-submit-call:hover:not(:disabled) {
+  background: linear-gradient(135deg, #0369a1, #075985);
+  box-shadow: 0 4px 14px rgba(2, 132, 199, 0.35);
+}
+
+/* Video Meet Submit (Fallback) */
+.ck-submit-clean-btn.ck-submit-meet {
+  background: linear-gradient(135deg, #4f46e5, #4338ca);
+  box-shadow: 0 2px 8px rgba(79, 70, 229, 0.25);
+}
+
+.ck-submit-clean-btn.ck-submit-meet:hover:not(:disabled) {
+  background: linear-gradient(135deg, #4338ca, #3730a3);
+  box-shadow: 0 4px 14px rgba(79, 70, 229, 0.35);
+}
+
+.ck-submit-clean-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+.ck-clean-security-text {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.70rem;
+  color: #64748b;
+  text-align: center;
+  margin: 0;
+}
+
+/* =========================================================
+   ULTRA-PROFESSIONAL SUCCESS POPUP (TICK ANIMATION FORMAT)
+   ========================================================= */
+
+.ck-modal-card.ck-success-popup-card {
+  max-width: 360px;
+  width: 90%;
+  padding: 42px 28px 34px;
+  background: #ffffff;
+  border-radius: 24px;
+  border: 1px solid rgba(22, 163, 74, 0.16);
+  box-shadow:
+    0 25px 60px -12px rgba(22, 163, 74, 0.22),
+    0 12px 30px -8px rgba(15, 23, 42, 0.12),
+    0 0 0 1px rgba(22, 163, 74, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  animation: ckPopupPopIn 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  box-sizing: border-box;
+}
+
+@keyframes ckPopupPopIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.85) translateY(16px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.ck-success-close-x {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background: #f1f5f9;
+  color: #64748b;
+  font-size: 20px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 2;
+}
+
+.ck-success-close-x:hover {
+  background: #e2e8f0;
+  color: #0f172a;
+  transform: rotate(90deg);
+}
+
+/* ── ANIMATED TICK ICON ── */
+.ck-tick-wrapper {
+  width: 86px;
+  height: 86px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dcfce7;
+  position: relative;
+  margin-bottom: 22px;
+  box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.35);
+  animation: ckBadgeScaleIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards, ckBadgeGlowPulse 2s 0.6s infinite ease-out;
+}
+
+@keyframes ckBadgeScaleIn {
+  0% {
+    transform: scale(0.2);
+    opacity: 0;
+  }
+
+  65% {
+    transform: scale(1.12);
+    opacity: 1;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes ckBadgeGlowPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(22, 163, 74, 0.45);
+  }
+
+  70% {
+    box-shadow: 0 0 0 18px rgba(22, 163, 74, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(22, 163, 74, 0);
+  }
+}
+
+.ck-tick-svg {
+  width: 76px;
+  height: 76px;
+  display: block;
+}
+
+.ck-tick-circle {
+  stroke-dasharray: 146;
+  stroke-dashoffset: 146;
+  stroke-width: 3.2;
+  stroke: #16a34a;
+  stroke-miterlimit: 10;
+  animation: ckCircleDraw 0.55s 0.1s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+@keyframes ckCircleDraw {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+.ck-tick-check {
+  transform-origin: 50% 50%;
+  stroke-dasharray: 48;
+  stroke-dashoffset: 48;
+  stroke-width: 4;
+  stroke: #16a34a;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  animation: ckCheckDraw 0.38s 0.45s cubic-bezier(0.65, 0, 0.45, 1) forwards;
+}
+
+@keyframes ckCheckDraw {
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* ── POPUP TITLE ── */
+.ck-success-popup-title {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1.38rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 24px 0;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+  animation: ckTitleFadeIn 0.4s 0.5s ease-out both;
+}
+
+@keyframes ckTitleFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ── CLEAN DONE BUTTON ── */
+.ck-success-done-btn {
+  width: 100%;
+  height: 48px;
+  background: #16a34a;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.02em;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 14px rgba(22, 163, 74, 0.3);
+  animation: ckBtnFadeIn 0.4s 0.62s ease-out both;
+}
+
+.ck-success-done-btn:hover {
+  background: #15803d;
+  box-shadow: 0 6px 20px rgba(22, 163, 74, 0.45);
+  transform: translateY(-1px);
+}
+
+.ck-success-done-btn:active {
+  transform: translateY(1px);
+}
+
+@keyframes ckBtnFadeIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* =========================================================
+   NAVBAR & DRAWER SPECIAL DEALS & ENQUIRY TRIGGER BUTTONS
+   ========================================================= */
+
+/* ── PREMIUM SHORT LOOK NAVBAR SPECIAL DEALS BUTTON (Hidden on laptop screen per user request) ── */
+.nav-special-deals-btn {
+  display: none !important;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 5px 16px 5px 6px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 1.5px solid #ff384d;
+  color: #e11d48;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.90rem;
+  font-weight: 750;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow:
+    0 2px 10px rgba(255, 56, 77, 0.22),
+    0 1px 3px rgba(0, 0, 0, 0.04);
+  user-select: none;
+  white-space: nowrap;
+}
+
+.nav-special-deals-btn:hover {
+  background: #fff1f2;
+  border-color: #e11d48;
+  color: #be123c;
+  box-shadow:
+    0 0 18px rgba(255, 56, 77, 0.45),
+    0 4px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+
+.nav-special-deals-btn:hover .nav-deals-round-logo {
+  transform: scale(1.08) rotate(6deg);
+  box-shadow: 0 0 14px rgba(255, 56, 77, 0.75);
+}
+
+.nav-special-deals-btn.active {
+  background: linear-gradient(135deg, #ff384d 0%, #e11d48 100%);
+  color: #ffffff;
+  border-color: #ff384d;
+  box-shadow:
+    0 0 20px rgba(255, 56, 77, 0.65),
+    0 4px 14px rgba(0, 0, 0, 0.12);
+}
+
+.nav-special-deals-btn.active .nav-deals-round-logo {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: #ffffff;
+}
+
+/* ── ROUND CIRCLE OFFER LOGO BADGE (OFFER LOGO FORMAT ROUND CIRCLE) ── */
+.nav-deals-round-logo {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ff384d 0%, #e11d48 55%, #be123c 100%);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(255, 56, 77, 0.45);
+  border: 1.5px solid rgba(255, 255, 255, 0.65);
+  flex-shrink: 0;
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.25s ease;
+  animation: navDealsRoundPulse 2.4s infinite ease-in-out;
+}
+
+@keyframes navDealsRoundPulse {
+
+  0%,
+  100% {
+    box-shadow: 0 2px 8px rgba(255, 56, 77, 0.45);
+  }
+
+  50% {
+    box-shadow: 0 0 14px rgba(255, 56, 77, 0.75);
+  }
+}
+
+.nav-deals-flame-svg {
+  display: block;
+  flex-shrink: 0;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+.nav-deals-text {
+  line-height: 1;
+}
+
+.deals-fire-icon {
+  font-size: 1.05rem;
+  line-height: 1;
+  display: inline-block;
+  animation: dealsFlamePulse 1.8s infinite ease-in-out;
+}
+
+@keyframes dealsFlamePulse {
+
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.18);
+  }
+}
+
+.mobile-nav-deals-btn,
+.mobile-deals-trigger-wrapper {
+  display: none !important;
+}
+
+@media (max-width: 900px) {
+
+  /* On mobile media screen: top Deals button is hidden, only Ping button & Hamburger menu show */
+  .mobile-deals-trigger-wrapper,
+  .mobile-nav-deals-btn {
+    display: none !important;
+  }
+
+  .nav-special-deals-btn {
+    display: none;
+  }
+}
+
+.clean-drawer-deals-item {
+  background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%) !important;
+  border: 1.5px solid #fecdd3 !important;
+  margin-bottom: 10px !important;
+  border-radius: 14px !important;
+}
+
+.clean-deals-icon-wrap {
+  background: #ff384d !important;
+  color: #ffffff !important;
+  font-size: 1rem;
+}
+
+.badge-deal {
+  background: #ff384d !important;
+  color: #ffffff !important;
+  font-weight: 700 !important;
+  font-size: 0.72rem !important;
+  padding: 3px 9px !important;
+  border-radius: 9999px !important;
+}
+
+.nav-enquiry-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 8px 24px 8px 18px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 2px solid #0082fb;
+  color: #0f172a;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', sans-serif;
+  font-size: 0.98rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  cursor: pointer;
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow:
+    0 0 14px rgba(0, 130, 251, 0.28),
+    0 3px 8px rgba(0, 0, 0, 0.05);
+  user-select: none;
+  white-space: nowrap;
+}
+
+.nav-enquiry-btn:hover {
+  background: #f0f7ff;
+  border-color: #0064e1;
+  color: #000000;
+  box-shadow:
+    0 0 20px rgba(0, 130, 251, 0.48),
+    0 4px 14px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+
+.nav-enquiry-btn:active {
+  transform: translateY(0);
+}
+
+.enquiry-neon-icon {
+  flex-shrink: 0;
+  display: block;
+  transition: transform 0.25s ease;
+  color: #0082fb;
+}
+
+.enquiry-neon-icon.ping-meta-loop-icon {
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.25s ease;
+  filter: drop-shadow(0 1px 3px rgba(0, 130, 251, 0.35));
+}
+
+.nav-enquiry-btn:hover .enquiry-neon-icon.ping-meta-loop-icon {
+  transform: scale(1.1);
+  filter: drop-shadow(0 2px 8px rgba(0, 130, 251, 0.65));
+}
+
+.mobile-nav-enquiry-btn {
+  display: none;
+}
+
+/* ==========================================================================
+   MOBILE MEDIA SCREEN "PING" CAPSULE (BLUE LOGO + BLACK LETTERS)
+   ========================================================================== */
+@media (max-width: 900px) {
+  .nav-logo .logo-circle {
+    width: 52px !important;
+    height: 52px !important;
+  }
+
+  .mobile-nav-enquiry-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 11px;
+    padding: 9px 26px 9px 20px;
+    height: 48px;
+    border-radius: 9999px;
+    background: #ffffff;
+    border: 2.5px solid #0082fb;
+    color: #0f172a;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Inter', 'Helvetica Neue', sans-serif;
+    font-size: 1.18rem;
+    font-weight: 800;
+    letter-spacing: -0.015em;
+    cursor: pointer;
+    box-shadow:
+      0 0 18px rgba(0, 130, 251, 0.38),
+      0 2px 8px rgba(0, 0, 0, 0.06),
+      inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    margin-left: auto;
+    margin-right: 12px;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    transition: transform 0.15s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.18s ease, background-color 0.18s ease;
+    position: relative;
+    z-index: 10;
+  }
+
+  .mobile-nav-enquiry-btn .enquiry-neon-icon {
+    width: 28px;
+    height: 19px;
+    flex-shrink: 0;
+    transition: transform 0.22s ease;
+  }
+
+  /* Solid Black Ping Typography matching Meta brand format */
+  .mobile-nav-enquiry-btn .mobile-ping-text {
+    color: #0f172a;
+    font-size: 1.18rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.015em;
+  }
+
+  /* Tactile native app feedback on mobile touch */
+  .mobile-nav-enquiry-btn:active {
+    transform: scale(0.95);
+    background-color: #f0f7ff;
+    box-shadow:
+      0 0 24px rgba(0, 130, 251, 0.6),
+      0 2px 4px rgba(0, 0, 0, 0.08);
+  }
+
+  .mobile-nav-enquiry-btn:active .enquiry-neon-icon {
+    transform: scale(1.12);
+    filter: drop-shadow(0 0 8px rgba(0, 130, 251, 0.75));
+  }
+
+  .nav-enquiry-btn {
+    display: none;
+  }
+}
+
+/* Small mobile devices (under 420px width) */
+@media (max-width: 420px) {
+  .mobile-nav-enquiry-btn {
+    padding: 8px 22px 8px 16px;
+    height: 44px;
+    gap: 9px;
+    border-width: 2.4px;
+    margin-right: 10px;
+  }
+
+  .mobile-nav-enquiry-btn .enquiry-neon-icon {
+    width: 25px;
+    height: 17px;
+  }
+
+  .mobile-nav-enquiry-btn .mobile-ping-text {
+    font-size: 1.08rem;
+  }
+}
+
+.exec-drawer-enquiry-card {
+  margin: 10px 14px 14px 14px;
+  padding: 12px 14px;
+  background: #f0fdf4;
+  border: 1.5px solid #bbf7d0;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.exec-drawer-enquiry-card:hover {
+  border-color: #16a34a;
+  background: #dcfce7;
+  transform: translateY(-1px);
+}
+
+.exec-drawer-enquiry-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.exec-drawer-enquiry-title {
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: #15803d;
+}
+
+.exec-drawer-enquiry-sub {
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.72rem;
+  color: #4b5563;
+}
+
+.exec-drawer-enquiry-pill {
+  background: #16a34a;
+  color: #ffffff;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 0.74rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+/* ==========================================================================
+   ULTRA HD PERFECT CLEAN ALIGNMENT FORMAT (MOBILE MEDIA SCREENS ONLY)
+   ========================================================================== */
+@media (max-width: 540px) {
+
+  /* 1. Backdrop & Window Alignment */
+  .ck-modal-overlay {
+    padding: 8px 6px;
+    align-items: flex-end;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    background: rgba(15, 23, 42, 0.72);
+  }
+
+  .ck-modal-card {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    max-height: 94vh;
+    border-radius: 20px 20px 16px 16px;
+    border: 1px solid rgba(226, 232, 240, 0.95);
+    box-shadow:
+      0 24px 60px -12px rgba(15, 23, 42, 0.45),
+      0 0 0 1px rgba(255, 255, 255, 0.8) inset;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  /* 2. Top Header Bar */
+  .ck-top-bar {
+    padding: 13px 16px;
+    border-bottom: 1px solid #f1f5f9;
+  }
+
+  .ck-main-title {
+    font-size: 1.08rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+  }
+
+  .ck-sub-title {
+    font-size: 0.72rem;
+    color: #64748b;
+    margin-top: 1px;
+    line-height: 1.3;
+  }
+
+  .ck-close-x-btn {
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    border-radius: 50%;
+    background: #f1f5f9;
+    color: #475569;
+    font-size: 1.35rem;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.15s ease, transform 0.1s ease;
+  }
+
+  .ck-close-x-btn:active {
+    transform: scale(0.92);
+    background: #e2e8f0;
+  }
+
+  /* 3. Scroll Body & Form Rhythm */
+  .ck-scroll-body {
+    padding: 14px 15px 20px 15px;
+    box-sizing: border-box;
+  }
+
+  .ck-form {
+    gap: 13px;
+  }
+
+  .ck-form-group {
+    gap: 10px;
+  }
+
+  .ck-grid-2 {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  /* 4. Labels & Badges */
+  .ck-field {
+    gap: 5px;
+  }
+
+  .ck-field-label-row {
+    gap: 6px;
+  }
+
+  .ck-field-label {
+    font-size: 0.75rem;
+    font-weight: 650;
+    color: #334155;
+    letter-spacing: 0.01em;
+  }
+
+  .ck-channel-active-indicator {
+    font-size: 0.72rem;
+  }
+
+  /* 5. Inputs & Selects - 15px/16px prevents iOS Safari auto-zoom while looking ultra sharp */
+  .ck-input {
+    height: 42px;
+    padding: 0 12px;
+    font-size: 15px;
+    border-radius: 9px;
+    border: 1px solid #cbd5e1;
+    color: #0f172a;
+    box-sizing: border-box;
+  }
+
+  .ck-input:focus {
+    border-color: #16a34a;
+    box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.15);
+  }
+
+  .ck-input::placeholder {
+    font-size: 0.82rem;
+  }
+
+  .ck-select {
+    padding-right: 32px;
+    background-size: 11px;
+    background-position: right 12px center;
+  }
+
+  /* 6. Phone Input Clean Alignment */
+  .ck-phone-aligned-wrap {
+    height: 42px;
+    border-radius: 9px;
+    border: 1px solid #cbd5e1;
+  }
+
+  .ck-dial-badge-clean {
+    padding: 0 10px;
+    font-size: 0.80rem;
+    gap: 6px;
+    background: #f8fafc;
+    border-right: 1px solid #e2e8f0;
+  }
+
+  .ck-phone-flag-img {
+    width: 20px;
+    height: 13px;
+    border-radius: 2px;
+  }
+
+  .ck-phone-input-clean {
+    font-size: 15px !important;
+    padding: 0 12px !important;
+  }
+
+  /* 7. Country Custom Picker */
+  .ck-country-picker-btn {
+    height: 42px;
+    padding: 0 12px;
+    border-radius: 9px;
+    border: 1px solid #cbd5e1;
+  }
+
+  .ck-picker-flag {
+    width: 24px;
+    height: 16px;
+    border-radius: 2px;
+  }
+
+  .ck-picker-country-name {
+    font-size: 0.86rem;
+    font-weight: 600;
+  }
+
+  .ck-picker-dial {
+    font-size: 0.76rem;
+  }
+
+  .ck-country-dropdown-list {
+    max-height: 220px;
+    border-radius: 11px;
+    box-shadow: 0 14px 32px rgba(15, 23, 42, 0.16);
+  }
+
+  .ck-country-dropdown-item {
+    padding: 9px 12px;
+    font-size: 0.84rem;
+  }
+
+  /* 8. Hide Requirements Section on Mobile Media Screen */
+  .ck-field-requirements {
+    display: none !important;
+  }
+
+  /* 9. Contact Method (Ultra HD Left-Side Horizontal Scrolling Format) */
+  .ck-segmented-group {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 8px;
+    padding: 6px 8px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 11px;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .ck-segmented-group::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  .ck-segmented-btn {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    padding: 9px 18px;
+    font-size: 0.82rem;
+    font-weight: 650;
+    border-radius: 8px;
+    scroll-snap-align: start;
+    box-sizing: border-box;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  }
+
+  .ck-segmented-btn.is-active {
+    border-width: 1.5px;
+  }
+
+  /* 10. Clean Checkbox & Submit Button */
+  .ck-clean-checkbox {
+    gap: 9px;
+    margin-top: 1px;
+    align-items: flex-start;
+  }
+
+  .ck-clean-checkbox input {
+    width: 16px;
+    height: 16px;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  .ck-checkbox-text {
+    font-size: 0.74rem;
+    line-height: 1.38;
+    color: #475569;
+  }
+
+  .ck-submit-wrap {
+    gap: 8px;
+    margin-top: 4px;
+  }
+
+  .ck-submit-clean-btn {
+    height: 48px;
+    border-radius: 10px;
+    font-size: 0.95rem;
+    font-weight: 750;
+    letter-spacing: 0.01em;
+  }
+
+  .ck-clean-security-text {
+    font-size: 0.70rem;
+    line-height: 1.35;
+  }
+
+  /* 11. Success Popup on Mobile */
+  .ck-modal-card.ck-success-popup-card {
+    max-width: 320px;
+    padding: 34px 22px 28px;
+    border-radius: 20px;
+  }
+
+  .ck-tick-wrapper {
+    width: 76px;
+    height: 76px;
+    margin-bottom: 18px;
+  }
+
+  .ck-tick-svg {
+    width: 66px;
+    height: 66px;
+  }
+
+  .ck-success-popup-title {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+  }
+
+  .ck-success-done-btn {
+    height: 44px;
+    font-size: 0.95rem;
+    border-radius: 10px;
+  }
+}
+
+
+/* Extra Small Phones (<= 380px) */
+@media (max-width: 380px) {
+  .ck-scroll-body {
+    padding: 12px 11px 18px 11px;
+  }
+
+  .ck-top-bar {
+    padding: 12px 12px;
+  }
+
+  .ck-main-title {
+    font-size: 1.02rem;
+  }
+
+  .ck-segmented-btn {
+    padding: 8px 14px;
+    font-size: 0.78rem;
+  }
+}
+
+/* ── WARNING BANNER & FIELD ERROR STATES ── */
+
+.ck-form-warning-banner,
+.ck-submit-inline-warning {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 12px;
+  border-radius: 10px;
+  background: #fffbeb;
+  border: 1px solid #fcd34d;
+  color: #92400e;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.ck-form-warning-icon {
+  width: 19px;
+  height: 19px;
+  border-radius: 50%;
+  background: #f59e0b;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.72rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.ck-input.ck-input-error {
+  border-color: #dc2626 !important;
+  background: #fef2f2 !important;
+  box-shadow: 0 0 0 3px rgba(220, 38, 38, 0.14) !important;
+}
+
+@media (max-width: 768px) {
+  .ck-form-warning-banner,
+  .ck-submit-inline-warning {
+    font-size: 0.75rem;
+    padding: 8px 10px;
+  }
+}

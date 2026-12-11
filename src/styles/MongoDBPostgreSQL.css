@@ -1,0 +1,657 @@
+/* ==========================================================================
+   MONGODB & POSTGRESQL ARCHITECTURE PAGE STYLES
+   Exact layout matching Image 2 with PURE LOGO-ONLY ANIMATIONS (NO BOXES AROUND LOGOS)
+   ========================================================================== */
+
+:root {
+  --db-blue: #0064e0;
+  --db-blue-hover: #0053ba;
+  --db-blue-soft: #edf5ff;
+  --db-postgres: #336791;
+  --db-postgres-glow: rgba(51, 103, 145, 0.45);
+  --db-mongo: #47a248;
+  --db-mongo-glow: rgba(71, 162, 72, 0.45);
+  --db-heading: #0f172a;
+  --db-body: #334155;
+  --db-muted: #64748b;
+  --db-border: #e2e8f0;
+  --db-card-bg: #ffffff;
+  --db-light-bg: #f8fafc;
+  --db-gray-bg: #f0f2f5;
+  --db-radius-sm: 8px;
+  --db-radius-md: 16px;
+  --db-radius-lg: 20px;
+  --db-radius-xl: 28px;
+  --db-transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.db-page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: var(--db-heading);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  overflow-x: hidden;
+  padding-top: 80px; /* Space for fixed navbar */
+}
+
+/* Global Section Container */
+.db-container {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 60px 24px;
+}
+
+.db-eyebrow {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+/* Standard Button Styles matching Image 2 */
+.db-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 30px;
+  background-color: var(--db-blue);
+  color: #ffffff !important;
+  font-size: 15.5px;
+  font-weight: 600;
+  border-radius: 9999px;
+  text-decoration: none;
+  transition: var(--db-transition);
+  box-shadow: 0 4px 14px rgba(0, 100, 224, 0.25);
+  border: none;
+  cursor: pointer;
+}
+
+.db-btn-primary:hover {
+  background-color: var(--db-blue-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(0, 100, 224, 0.35);
+}
+
+.db-btn-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--db-blue);
+  text-decoration: none;
+  transition: var(--db-transition);
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.db-btn-link:hover {
+  color: var(--db-blue-hover);
+  text-decoration: underline;
+}
+
+.db-btn-link svg {
+  transition: transform 0.2s ease;
+}
+
+.db-btn-link:hover svg {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   ANIMATIONS FOR PURE LOGO SHOWCASES (NO ENCLOSING BOXES)
+   ========================================================================== */
+@keyframes dbPulseGlow {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 25px rgba(71, 162, 72, 0.5)) drop-shadow(0 0 50px rgba(51, 103, 145, 0.4));
+  }
+  50% {
+    transform: scale(1.08);
+    filter: drop-shadow(0 0 45px rgba(71, 162, 72, 0.8)) drop-shadow(0 0 75px rgba(51, 103, 145, 0.6));
+  }
+}
+
+@keyframes dbFloatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(1.5deg);
+  }
+}
+
+@keyframes dbFloatReverse {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(8px) rotate(-1.5deg);
+  }
+}
+
+@keyframes dbFloatOrbit1 {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-8px, -10px);
+  }
+}
+
+@keyframes dbFloatOrbit2 {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(10px, -8px);
+  }
+}
+
+@keyframes dbFloatOrbit3 {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(-10px, 8px);
+  }
+}
+
+/* ==========================================================================
+   1. HERO SECTION (Matching Image 2 Layout with Pure Logos)
+   ========================================================================== */
+.db-hero-section {
+  padding: 24px 0 60px;
+  background: #ffffff;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.db-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1.15fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.db-hero-content {
+  max-width: 530px;
+}
+
+.db-hero-title {
+  font-size: 25px;
+  line-height: 1.32;
+  font-weight: 800;
+  color: #050505;
+  letter-spacing: -0.015em;
+  margin-bottom: 18px;
+}
+
+.db-hero-description {
+  font-size: 18.5px;
+  line-height: 1.68;
+  color: var(--db-body);
+  margin-bottom: 32px;
+}
+
+.db-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+/* Hero Right: PURE FLOATING LOGO CONSTELLATION */
+.db-hero-logo-constellation {
+  position: relative;
+  width: 100%;
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle at center, rgba(71, 162, 72, 0.08) 0%, rgba(51, 103, 145, 0.08) 50%, transparent 70%);
+}
+
+.db-hero-center-duo {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  z-index: 3;
+  animation: dbFloatSlow 4s ease-in-out infinite;
+}
+
+.db-hero-pure-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s ease;
+}
+
+.db-hero-pure-logo:hover {
+  transform: scale(1.15);
+}
+
+.db-hero-pure-logo.mongo {
+  font-size: 80px;
+  color: #47a248;
+  filter: drop-shadow(0 0 24px rgba(71, 162, 72, 0.6));
+}
+
+.db-hero-pure-logo.postgres {
+  font-size: 78px;
+  color: #336791;
+  filter: drop-shadow(0 0 24px rgba(51, 103, 145, 0.6));
+}
+
+/* Floating Satellites */
+.db-hero-satellite {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.db-hero-satellite:hover {
+  transform: scale(1.25);
+}
+
+.db-hero-satellite.redis {
+  top: 18px;
+  right: 18%;
+  font-size: 42px;
+  color: #ef4444;
+  filter: drop-shadow(0 0 16px rgba(239, 68, 68, 0.5));
+  animation: dbFloatOrbit2 5s ease-in-out infinite;
+}
+
+.db-hero-satellite.prisma {
+  top: 18px;
+  left: 18%;
+  font-size: 42px;
+  color: #2d3748;
+  filter: drop-shadow(0 0 16px rgba(45, 55, 72, 0.4));
+  animation: dbFloatOrbit1 5.5s ease-in-out infinite;
+}
+
+.db-hero-satellite.docker {
+  bottom: 22px;
+  right: 20%;
+  font-size: 44px;
+  color: #2496ed;
+  filter: drop-shadow(0 0 16px rgba(36, 150, 237, 0.5));
+  animation: dbFloatOrbit3 6s ease-in-out infinite;
+}
+
+.db-hero-satellite.sql {
+  bottom: 22px;
+  left: 20%;
+  font-size: 40px;
+  color: #0064e0;
+  filter: drop-shadow(0 0 16px rgba(0, 100, 224, 0.5));
+  animation: dbFloatOrbit1 5.2s ease-in-out infinite;
+}
+
+/* ==========================================================================
+   2. SECTION 2: SPLIT FEATURE (Synergy Showcase)
+   ========================================================================== */
+.db-split-section {
+  padding: 60px 0;
+  background: #ffffff;
+}
+
+.db-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  align-items: center;
+  gap: 56px;
+}
+
+/* PURE LOGO CANVAS (NO SQUIRCLE OR CIRCLE BOXES) */
+.db-pure-logo-canvas {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  min-height: 290px;
+  background: radial-gradient(circle at center, #0f172a 0%, #090d16 65%, #020617 100%);
+  border-radius: var(--db-radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 20px 45px -15px rgba(0, 0, 0, 0.35);
+}
+
+.db-canvas-aura {
+  position: absolute;
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(circle, rgba(71, 162, 72, 0.35) 0%, rgba(51, 103, 145, 0.35) 50%, transparent 70%);
+  filter: blur(36px);
+  pointer-events: none;
+  animation: dbPulseGlow 5s ease-in-out infinite;
+}
+
+.db-canvas-center-logos {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  z-index: 2;
+  animation: dbFloatSlow 4s ease-in-out infinite;
+  margin-bottom: 26px;
+}
+
+.db-canvas-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  transition: transform 0.3s ease;
+}
+
+.db-canvas-logo.mongo {
+  font-size: 82px;
+  color: #47a248;
+  filter: drop-shadow(0 0 24px rgba(71, 162, 72, 0.7));
+}
+
+.db-canvas-logo.postgres {
+  font-size: 78px;
+  color: #336791;
+  filter: drop-shadow(0 0 24px rgba(51, 103, 145, 0.7));
+}
+
+.db-canvas-satellite-row {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+.db-pure-chip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  font-size: 36px;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), filter 0.3s ease;
+  animation: dbFloatReverse 4.5s ease-in-out infinite;
+}
+
+.db-pure-chip:hover {
+  transform: scale(1.3) translateY(-6px);
+  filter: drop-shadow(0 0 16px currentColor);
+}
+
+.db-split-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.db-split-title {
+  font-size: 20px;
+  line-height: 1.35;
+  font-weight: 750;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+  margin-bottom: 14px;
+}
+
+.db-split-desc {
+  font-size: 17.5px;
+  line-height: 1.68;
+  color: var(--db-body);
+  margin-bottom: 24px;
+}
+
+/* ==========================================================================
+   3. SECTION 3: 6-CARD GRID (3x2 Grid matching Image 2)
+   ========================================================================== */
+.db-grid-section {
+  padding: 60px 0 70px;
+  background-color: #ffffff;
+}
+
+.db-section-header {
+  margin-bottom: 44px;
+  max-width: 780px;
+}
+
+.db-section-title {
+  font-size: 22px;
+  line-height: 1.35;
+  font-weight: 750;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+  margin-bottom: 10px;
+}
+
+.db-section-subtitle {
+  font-size: 18px;
+  line-height: 1.68;
+  color: var(--db-body);
+  margin: 0;
+}
+
+.db-cards-grid-6 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.db-card-item {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--db-radius-lg);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  transition: var(--db-transition);
+}
+
+.db-card-item:hover {
+  transform: translateY(-4px);
+  border-color: #cbd5e1;
+  box-shadow: 0 16px 32px -10px rgba(0, 0, 0, 0.08);
+}
+
+.db-card-icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid #bfdbfe;
+  background: #f0f7ff;
+  color: var(--db-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.db-card-title {
+  font-size: 17px;
+  font-weight: 750;
+  color: #0f172a;
+  line-height: 1.38;
+  margin-bottom: 12px;
+}
+
+.db-card-desc {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--db-body);
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+/* ==========================================================================
+   4. ALTERNATING FEATURES (Matching Sections 4, 5, 6, 7, 8 in Image 2)
+   ========================================================================== */
+.db-feature-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+  padding: 60px 0;
+}
+
+.db-feature-row.reverse {
+  direction: rtl;
+}
+
+.db-feature-row.reverse > * {
+  direction: ltr;
+}
+
+.db-feature-visual-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Pure Logo Display without any enclosing background box */
+.db-feature-canvas {
+  position: relative;
+  width: 100%;
+  min-height: 220px;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.db-feature-duo-logos {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  z-index: 3;
+  animation: dbFloatSlow 4s ease-in-out infinite;
+}
+
+.db-feature-main-logo {
+  font-size: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  transition: transform 0.3s ease;
+}
+
+.db-feature-main-logo:hover {
+  transform: scale(1.15);
+}
+
+/* ==========================================================================
+   5. OPPORTUNITY / ARCHITECTURE SUMMARY BANNER (Image 2 Bottom Section)
+   ========================================================================== */
+.db-bottom-banner-section {
+  padding: 70px 0;
+  background: #ffffff;
+  border-top: 1px solid #f1f5f9;
+}
+
+.db-bottom-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .db-hero-grid,
+  .db-split-grid,
+  .db-feature-row,
+  .db-bottom-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .db-feature-row.reverse {
+    direction: ltr;
+  }
+
+  .db-cards-grid-6 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .db-page-wrapper {
+    padding-top: 60px;
+  }
+
+  .db-container {
+    padding: 40px 18px;
+  }
+
+  .db-hero-title {
+    font-size: 22px;
+  }
+
+  .db-hero-description {
+    font-size: 17px;
+  }
+
+  .db-section-title {
+    font-size: 20px;
+  }
+
+  .db-section-subtitle {
+    font-size: 16.5px;
+  }
+
+  .db-cards-grid-6 {
+    grid-template-columns: 1fr;
+  }
+
+  .db-hero-pure-logo.mongo {
+    font-size: 58px;
+  }
+
+  .db-hero-pure-logo.postgres {
+    font-size: 56px;
+  }
+
+  .db-canvas-logo.mongo {
+    font-size: 60px;
+  }
+
+  .db-canvas-logo.postgres {
+    font-size: 58px;
+  }
+
+  .db-pure-chip {
+    font-size: 28px;
+  }
+}

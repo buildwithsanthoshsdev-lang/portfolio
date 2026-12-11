@@ -1,0 +1,312 @@
+/* ==========================================================================
+   MORE POWER WHEN YOU NEED IT - HD ULTRA-PROFESSIONAL THEMED CARDS
+   High-Definition Typography, Clean Alignment & Increased Word Sizes
+   Optimized for Laptop Screens & Mobile Media Screens
+   ========================================================================== */
+
+.mp-section-wrapper {
+  position: relative;
+  width: 100%;
+  background: radial-gradient(120% 130% at 15% 30%, #eae1fb 0%, #f2ebfd 40%, #f7f3fe 75%, #fbf9ff 100%);
+  padding: 68px 6% 80px;
+  box-sizing: border-box;
+  font-family: 'DM Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #0f172a;
+  overflow: hidden;
+  border-top: 1px solid #e4d8fa;
+  border-bottom: 1px solid #ede5fc;
+}
+
+.mp-container {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* ── HEADER ROW: CLEAN TITLE & ARROW BUTTONS ── */
+.mp-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 34px;
+  gap: 20px;
+}
+
+.mp-title {
+  font-family: 'DM Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: clamp(25px, 2.5vw, 30px);
+  font-weight: 850;
+  color: #0b0f19;
+  letter-spacing: -0.025em;
+  margin: 0;
+  line-height: 1.22;
+}
+
+.mp-nav-arrows {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.mp-arrow-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid #d8b4fe;
+  color: #374151;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(103, 61, 230, 0.08);
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  outline: none;
+}
+
+.mp-arrow-btn:hover:not(:disabled) {
+  background: #673de6;
+  border-color: #673de6;
+  color: #ffffff;
+  transform: scale(1.08);
+  box-shadow: 0 6px 18px rgba(103, 61, 230, 0.3);
+}
+
+.mp-arrow-disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* ── HORIZONTAL SCROLL CARDS TRACK ── */
+.mp-cards-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px 4px 24px;
+  margin: 0 -4px;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.mp-cards-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* ── INDIVIDUAL CARD: HD THEMED LIGHT PASTEL FORMAT ── */
+.mp-card {
+  flex: 0 0 330px;
+  width: 330px;
+  min-height: 275px;
+  background: var(--card-bg, #ffffff);
+  border: 1.8px solid var(--card-border, #e5dbfa);
+  border-radius: 22px;
+  padding: 30px 28px 32px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  text-decoration: none;
+  color: #0f172a;
+  box-shadow: 0 10px 30px -8px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(15, 23, 42, 0.02);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+@media (min-width: 768px) {
+  .mp-card {
+    flex: 0 0 350px;
+    width: 350px;
+    min-height: 280px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .mp-card {
+    flex: 0 0 370px;
+    width: 370px;
+    min-height: 285px;
+  }
+}
+
+.mp-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--card-accent, #673de6);
+  box-shadow: 0 20px 45px -10px var(--card-glow, rgba(103, 61, 230, 0.22)), 0 4px 14px rgba(15, 23, 42, 0.04);
+}
+
+/* Card Top: Themed Icon Box & Sleek Top-Right Arrow */
+.mp-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 26px;
+}
+
+.mp-card-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  border: 1.5px solid var(--card-border, #e2d5ff);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--card-icon-bg, #f5f0ff);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+  transition: transform 0.24s ease;
+}
+
+.mp-card:hover .mp-card-icon-wrap {
+  transform: scale(1.08);
+}
+
+.mp-card-arrow-wrap {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.3px solid rgba(226, 232, 240, 0.95);
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+  transition: all 0.24s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mp-card:hover .mp-card-arrow-wrap {
+  background: var(--card-accent, #673de6);
+  color: #ffffff;
+  border-color: var(--card-accent, #673de6);
+  transform: translate(3px, -3px);
+  box-shadow: 0 4px 12px var(--card-glow, rgba(103, 61, 230, 0.35));
+}
+
+/* Card Main: Precision-Aligned Title & Description - Increased Word Sizes */
+.mp-card-main {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+}
+
+.mp-card-title {
+  font-family: 'DM Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 21px;
+  font-weight: 850;
+  color: #0b0f19;
+  margin: 0;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+}
+
+.mp-card-desc {
+  font-size: 15.5px;
+  line-height: 1.58;
+  color: #475569;
+  margin: 0;
+  font-weight: 480;
+  letter-spacing: -0.01em;
+}
+
+/* ==========================================================================
+   TABLET & MOBILE MEDIA SCREEN RULES - INCREASED WORD SIZES & CLEAN ALIGNMENT
+   ========================================================================== */
+@media (max-width: 768px) {
+  .mp-section-wrapper {
+    padding: 48px 18px 58px;
+    background: #ffffff;
+  }
+
+  .mp-header-row {
+    margin-bottom: 24px;
+  }
+
+  .mp-title {
+    font-size: clamp(21px, 5.2vw, 25px);
+    font-weight: 850;
+    line-height: 1.24;
+    letter-spacing: -0.02em;
+    color: #0b0f19;
+  }
+
+  .mp-arrow-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .mp-cards-track {
+    gap: 16px;
+    padding-bottom: 18px;
+  }
+
+  .mp-card {
+    flex: 0 0 295px;
+    width: 295px;
+    min-height: 250px;
+    padding: 24px 22px 26px;
+    border-radius: 20px;
+    background: #ffffff;
+    border: 1.5px solid rgba(226, 232, 240, 0.95);
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.05);
+  }
+
+  .mp-card-top {
+    margin-bottom: 20px;
+  }
+
+  .mp-card-icon-wrap {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+  }
+
+  .mp-card-title {
+    font-size: 19.5px;
+    font-weight: 850;
+    color: #0b0f19;
+    letter-spacing: -0.015em;
+    line-height: 1.28;
+  }
+
+  .mp-card-desc {
+    font-size: 15px;
+    line-height: 1.55;
+    color: #475569;
+    font-weight: 480;
+  }
+}
+
+@media (max-width: 480px) {
+  .mp-section-wrapper {
+    padding: 38px 14px 48px;
+  }
+
+  .mp-title {
+    font-size: 21px;
+  }
+
+  .mp-card {
+    flex: 0 0 275px;
+    width: 275px;
+    padding: 22px 18px 24px;
+  }
+
+  .mp-card-title {
+    font-size: 18.5px;
+    font-weight: 850;
+  }
+
+  .mp-card-desc {
+    font-size: 14.5px;
+    line-height: 1.5;
+  }
+}

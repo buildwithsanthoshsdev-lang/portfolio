@@ -1,0 +1,8199 @@
+/* COURSERA EXACT SCREENSHOT DESIGN SYSTEM FOR PROJECT PAGE ═════════════════════════════════════════ */
+
+.coursera-page-bg {
+  background-color: #ffffff;
+  color: #0f172a;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  min-height: 100vh;
+  padding-top: 0;
+}
+
+
+
+/* Laptop & Desktop Screen Only: Move Project Page down below fixed navbar */
+@media (min-width: 992px) {
+  .coursera-page-bg {
+    padding-top: 85px;
+  }
+
+
+}
+
+
+
+/* --- TOP NAVIGATION BAR - ULTRA PROFESSIONAL SHOWCASE HEADER --- */
+.coursera-top-navbar {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid #e2e8f0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+
+
+.coursera-navbar-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0.85rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+
+
+.coursera-brand-group {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+
+
+.coursera-logo-text {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: #0056d2;
+  letter-spacing: -0.03em;
+  background: linear-gradient(135deg, #0056d2 0%, #0284c7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+
+
+.coursera-logo-badge {
+  font-size: 9.5px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #0056d2;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 0.25rem 0.65rem;
+  border-radius: 20px;
+  box-shadow: 0 1px 3px rgba(0, 86, 210, 0.08);
+}
+
+
+
+.coursera-nav-right {
+  display: flex;
+  align-items: center;
+}
+
+
+
+.coursera-nav-btn-solid {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: linear-gradient(135deg, #0056d2 0%, #0284c7 100%);
+  color: #ffffff;
+  font-size: 12.5px;
+  font-weight: 800;
+  padding: 0.55rem 1.15rem;
+  border-radius: 8px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 86, 210, 0.25);
+  transition: all 0.25s ease;
+  border: none;
+}
+
+
+
+.coursera-nav-btn-solid:hover {
+  background: linear-gradient(135deg, #0041a3 0%, #0369a1 100%);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 86, 210, 0.4);
+}
+
+
+
+.coursera-chevron-small {
+  font-size: 10px;
+}
+
+
+
+/* Header Search Input */
+.coursera-header-search {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  max-width: 520px;
+  border: 1px solid #cbd5e1;
+  border-radius: 24px;
+  overflow: hidden;
+  background: #f8fafc;
+  transition: all 0.2s ease;
+}
+
+
+
+.coursera-header-search:focus-within {
+  border-color: #0056d2;
+  box-shadow: 0 0 0 3px rgba(0, 86, 210, 0.15);
+  background: #ffffff;
+}
+
+
+
+.coursera-hsearch-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 0.55rem 1rem;
+  font-size: 13px;
+  background: transparent;
+  color: #0f172a;
+}
+
+
+
+.coursera-hsearch-btn {
+  background: #0056d2;
+  color: #ffffff;
+  border: none;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+
+
+
+.coursera-hsearch-btn:hover {
+  background: #0041a3;
+}
+
+
+
+/* --- SEARCH HERO SUBHEADER --- */
+.coursera-search-hero {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 44px 1.5rem 1rem 1.5rem;
+}
+
+
+
+.coursera-search-hero-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+
+
+.coursera-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  margin-bottom: 0.6rem;
+}
+
+
+
+.coursera-bc-sep {
+  color: #cbd5e1;
+}
+
+
+
+.coursera-bc-active {
+  color: #0056d2;
+}
+
+
+
+.coursera-search-hero-title {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+  font-size: clamp(1.1rem, 1.35vw, 1.28rem);
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.02em;
+  color: #0f172a;
+  margin: 0 0 0.45rem 0;
+  display: block;
+}
+
+
+
+/* Desktop vs Mobile Title Switchers */
+.hero-title-desktop {
+  display: inline;
+}
+
+.hero-title-mobile {
+  display: none;
+}
+
+/* Laptop / Desktop: Full word uniform solid bold black/dark color */
+.hero-title-main {
+  color: #0f172a;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  display: inline;
+}
+
+
+
+.hero-title-extra {
+  display: inline;
+}
+
+
+
+.hero-title-amp {
+  color: #0f172a;
+  font-weight: 800;
+  padding: 0 0.25rem;
+  display: inline;
+}
+
+
+
+.hero-title-accent {
+  color: #0f172a;
+  font-weight: 800;
+  letter-spacing: -0.015em;
+  display: inline;
+  background: none;
+  -webkit-text-fill-color: #0f172a;
+}
+
+
+
+.coursera-search-hero-sub {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: #475569;
+  margin: 0.85rem 0 1rem 0;
+  max-width: 900px;
+  font-weight: 400;
+}
+
+
+
+/* --- BROWSE BY TECHNOLOGY CARD (EXACT IMAGE 1 MATCH) --- */
+.coursera-popular-tags {
+  margin-top: 1.15rem;
+  padding: 16px 20px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+
+
+.coursera-tags-header {
+  margin-bottom: 10px;
+}
+
+
+
+.coursera-tags-label {
+  font-size: 12.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: #0056d2;
+  text-transform: uppercase;
+  display: block;
+}
+
+
+
+.coursera-tags-pills-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  align-items: center;
+}
+
+
+
+.coursera-tag-pill {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0f172a;
+  background: #ffffff;
+  border: 1px solid #d0d7de;
+  padding: 7px 18px;
+  border-radius: 9999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+
+
+.coursera-tag-pill:hover {
+  background: #f8fafc;
+  border-color: #0056d2;
+  color: #0056d2;
+  transform: translateY(-1px);
+}
+
+
+
+.coursera-tag-pill.active {
+  background: #0056d2;
+  color: #ffffff;
+  border-color: #0056d2;
+  font-weight: 800;
+  box-shadow: 0 3px 10px rgba(0, 86, 210, 0.32);
+}
+
+
+
+/* --- TECH STACK & ENTERPRISE TOOLS (PILLS WITH ALL LOGOS) --- */
+.project-enterprise-trust-wrap {
+  margin-top: 1.35rem;
+  width: 100%;
+}
+
+
+
+.project-enterprise-trust-title {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 12px 0;
+  letter-spacing: -0.015em;
+  text-align: left;
+}
+
+
+
+.project-enterprise-chips-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow-x: auto;
+  padding: 4px 2px 10px 2px;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+
+
+.project-enterprise-chips-row::-webkit-scrollbar {
+  display: none;
+}
+
+
+
+.project-trust-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 9999px;
+  padding: 7px 16px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0f172a;
+  white-space: nowrap;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  flex-shrink: 0;
+  cursor: pointer;
+  user-select: none;
+}
+
+
+
+.project-trust-chip:hover {
+  transform: translateY(-2px);
+  border-color: #0056d2;
+  box-shadow: 0 5px 14px rgba(0, 86, 210, 0.12);
+  color: #0056d2;
+}
+
+
+
+.project-trust-chip.active {
+  background: #0056d2;
+  color: #ffffff;
+  border-color: #0056d2;
+  box-shadow: 0 4px 12px rgba(0, 86, 210, 0.32);
+}
+
+
+
+.project-trust-chip.active svg {
+  filter: brightness(0) invert(1);
+}
+
+
+
+.project-trust-chip svg {
+  flex-shrink: 0;
+}
+
+
+
+/* --- EXACT MATCH DEVELOPER BADGE BANNER (WITHOUT OUTSIDE BACKGROUND BOX) --- */
+.coursera-developer-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0.6rem 0 0.85rem 0;
+  box-shadow: none;
+}
+
+
+
+.coursera-dev-avatar-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.coursera-dev-avatar-img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+  object-fit: cover;
+  object-position: center;
+  background-color: #ffffff;
+  padding: 0;
+  box-shadow: 0 4px 14px rgba(0, 86, 210, 0.22);
+  flex-shrink: 0;
+  image-rendering: -webkit-optimize-contrast;
+  image-rendering: high-quality;
+  transition: transform 0.25s ease;
+}
+
+
+
+.coursera-dev-avatar-wrapper:hover .coursera-dev-avatar-img {
+  transform: scale(1.06);
+}
+
+
+
+/* SMALL ATTACHED CIRCLE WITH GOOGLE MULTI-COLOR RING */
+.coursera-google-mini-ring {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  padding: 2.5px;
+  background: conic-gradient(#4285f4 0% 25%, #ea4335 25% 50%, #fbbc05 50% 75%, #34a853 75% 100%);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+  transition: transform 0.25s ease;
+}
+
+
+
+.coursera-dev-avatar-wrapper:hover .coursera-google-mini-ring {
+  transform: scale(1.18) rotate(15deg);
+}
+
+
+
+.coursera-google-mini-inner {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.coursera-dev-label {
+  font-size: 15px;
+  font-weight: 400;
+  color: #1e293b;
+}
+
+
+
+.coursera-dev-name {
+  font-size: 15px;
+  font-weight: 500;
+  color: #0f172a;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+  text-decoration-color: #0f172a;
+  cursor: pointer;
+  margin-right: 6px;
+  transition: color 0.2s ease;
+}
+
+
+
+.coursera-dev-name:hover {
+  color: #0056d2 !important;
+  text-decoration-color: #0056d2 !important;
+}
+
+
+
+/* GOOGLE MULTI-COLOR STYLED (+) PLUS BADGE */
+.coursera-google-plus-badge {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #1e293b;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 4px 12px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  box-shadow: 0 2px 6px rgba(66, 133, 244, 0.1);
+  transition: all 0.25s ease;
+}
+
+
+
+.coursera-google-plus-badge:hover {
+  transform: translateY(-1px);
+  border-color: #93c5fd;
+  box-shadow: 0 4px 12px rgba(66, 133, 244, 0.2);
+}
+
+
+
+.coursera-plus-symbol {
+  font-size: 14.5px;
+  font-weight: 900;
+  background: linear-gradient(135deg, #4285f4 0%, #ea4335 35%, #fbbc05 65%, #34a853 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+
+
+/* --- INSTRUCTOR BANNER (EXACT SCREENSHOT MATCHING FORMAT & STYLE) --- */
+.coursera-instructor-banner {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(90deg, #eef4fe 0%, #f4f8fe 70%, #eaf2fd 100%);
+  border: 1px solid rgba(66, 133, 244, 0.2);
+  padding: 6px 20px 6px 6px;
+  border-radius: 9999px;
+  margin: 0.6rem 0 0.85rem 0;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 86, 210, 0.06);
+}
+
+
+
+.coursera-avatar-stack {
+  display: flex;
+  align-items: center;
+  z-index: 2;
+}
+
+
+
+.coursera-avatar-img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2.5px solid #ffffff;
+  object-fit: cover;
+  margin-left: -11px;
+  box-shadow: 0 3px 8px rgba(15, 23, 42, 0.12);
+  transition: transform 0.25 ease, z-index 0.25s ease;
+  z-index: 1;
+}
+
+
+
+.coursera-avatar-img:first-child {
+  margin-left: 0;
+}
+
+
+
+.coursera-avatar-img:hover {
+  transform: translateY(-2px) scale(1.12);
+  z-index: 10;
+}
+
+
+
+/* ULTRA HD COMPANY LOGO CHIPS (NORMAL POSITION & HOVER FORMAT) */
+.coursera-hd-logo-chip {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 3px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: -12px;
+  position: relative;
+  z-index: 2;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.16);
+  transition: all 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  overflow: hidden;
+  padding: 3px;
+}
+
+
+
+.coursera-hd-logo-chip:first-child {
+  margin-left: 0;
+}
+
+
+
+.coursera-hd-logo-chip.logo-myholiday {
+  border-color: #0ea5e9;
+  box-shadow: 0 4px 16px rgba(14, 165, 233, 0.32);
+}
+
+
+
+.coursera-hd-logo-chip.logo-electraa {
+  border-color: #f59e0b;
+  box-shadow: 0 4px 16px rgba(245, 158, 11, 0.32);
+}
+
+
+
+.coursera-hd-logo-chip.logo-adswork {
+  border-color: #8b5cf6;
+  box-shadow: 0 4px 16px rgba(139, 92, 246, 0.32);
+}
+
+
+
+.coursera-hd-logo-chip.logo-thennaiyan {
+  border-color: #10b981;
+  box-shadow: 0 4px 16px rgba(16, 185, 129, 0.32);
+}
+
+
+
+.coursera-hd-logo-chip:hover {
+  transform: translateY(-5px) scale(1.22);
+  z-index: 10;
+  box-shadow: 0 8px 24px rgba(0, 86, 210, 0.35);
+}
+
+
+
+.coursera-hd-img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.15));
+}
+
+
+
+.coursera-hd-fallback-icon {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 18px;
+}
+
+
+
+.coursera-client-quote {
+  font-weight: 500;
+  color: #1e293b;
+  font-style: italic;
+  font-size: 13.5px;
+  letter-spacing: -0.01em;
+}
+
+
+
+.coursera-rating-stars {
+  color: #f59e0b;
+  font-size: 13px;
+  letter-spacing: 1px;
+  margin: 0 0.15rem;
+}
+
+
+
+.coursera-role-pill {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #0369a1;
+  background: #e0f2fe;
+  border: 1px solid #bae6fd;
+  padding: 0.18rem 0.65rem;
+  border-radius: 12px;
+  margin: 0 0.35rem;
+  white-space: nowrap;
+}
+
+
+
+/* CLIENT LOGOS & REVIEWS SHOWCASE STRIP */
+.coursera-client-logos-bar {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 1.1rem 1.35rem;
+  margin: 1.25rem 0 1.1rem 0;
+  box-shadow: 0 4px 20px -4px rgba(15, 23, 42, 0.05);
+}
+
+
+
+.coursera-clogo-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.85rem;
+  padding-bottom: 0.65rem;
+  border-bottom: 1px dashed #e2e8f0;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+
+
+.coursera-clogo-badge {
+  font-size: 11.5px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #0056d2;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+
+
+.coursera-clogo-rating {
+  font-size: 12px;
+  font-weight: 700;
+  color: #d97706;
+  background: #fffbe0;
+  border: 1px solid #fef3c7;
+  padding: 0.25rem 0.65rem;
+  border-radius: 20px;
+}
+
+
+
+.coursera-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+
+
+.coursera-clogo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.85rem;
+}
+
+
+
+.coursera-clogo-card {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 0.65rem 0.85rem;
+  border-radius: 12px;
+  text-decoration: none;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+
+
+.coursera-clogo-card:hover {
+  background: #ffffff;
+  border-color: #0056d2;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px -4px rgba(0, 86, 210, 0.12);
+}
+
+
+
+.coursera-clogo-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 16px;
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+
+
+.coursera-clogo-meta {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+
+
+.coursera-clogo-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #0f172a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+
+.coursera-clogo-domain {
+  font-size: 11px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+
+
+.coursera-clogo-status {
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #15803d;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  padding: 0.15rem 0.55rem;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+
+
+.coursera-live-dot {
+  width: 6px;
+  height: 6px;
+  background: #22c55e;
+  border-radius: 50%;
+  box-shadow: 0 0 6px #22c55e;
+}
+
+
+
+.coursera-instructor-info {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 15.5px;
+  color: #1f2937;
+  z-index: 2;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.3;
+}
+
+
+
+.coursera-instructor-label {
+  font-weight: 400;
+  color: #1e293b;
+}
+
+
+
+.coursera-instructor-name {
+  color: #0f172a;
+  font-weight: 500;
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+  text-decoration-color: #0f172a;
+  cursor: pointer;
+  transition: color 0.2s ease, text-decoration-color 0.2s ease;
+}
+
+
+
+.coursera-instructor-name:hover {
+  color: #0056d2 !important;
+  text-decoration-color: #0056d2 !important;
+}
+
+
+
+.coursera-instructor-more {
+  font-weight: 700;
+  color: #0f172a;
+}
+
+
+
+.coursera-banner-slant-decor {
+  position: absolute;
+  top: 0;
+  right: -10px;
+  bottom: 0;
+  width: 35px;
+  background: rgba(255, 255, 255, 0.45);
+  transform: skewX(-25deg);
+  pointer-events: none;
+  z-index: 1;
+}
+
+
+
+/* Popular Technology Search Tag Pills - Ultra Professional HD Format */
+.coursera-popular-tags {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 1.1rem 1.35rem;
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.04);
+  margin-top: 1.2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+
+
+.coursera-tags-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+
+.coursera-tags-label {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #0056d2;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+
+
+.coursera-tags-pills-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+
+
+.coursera-tag-pill {
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  color: #1e293b;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  padding: 0.4rem 0.9rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.coursera-tag-pill:hover {
+  background: #eff6ff;
+  border-color: #0056d2;
+  color: #0056d2;
+  transform: translateY(-1.5px);
+  box-shadow: 0 4px 12px rgba(0, 86, 210, 0.18);
+}
+
+
+
+.coursera-tag-pill.active {
+  background: linear-gradient(135deg, #0056d2 0%, #0284c7 100%);
+  color: #ffffff;
+  border-color: transparent;
+  font-weight: 800;
+  box-shadow: 0 4px 16px rgba(0, 86, 210, 0.35);
+}
+
+
+
+/* --- BUILT WITH MODERN TECHNOLOGIES TICKER (PILL CAPSULES MATCHING SCREENSHOT) --- */
+.coursera-partner-bar {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 1.25rem 1.5rem;
+}
+
+
+
+.coursera-partner-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  align-items: flex-start;
+}
+
+
+
+.coursera-partner-title {
+  font-size: 14px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+
+
+.coursera-partner-ticker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+
+
+.coursera-tech-pill-capsule {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 9999px;
+  padding: 0.5rem 1.15rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  transition: all 0.2s ease;
+  cursor: default;
+}
+
+
+
+.coursera-tech-pill-capsule:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transform: translateY(-1px);
+}
+
+
+
+.tech-pill-icon {
+  font-size: 1.15rem;
+  flex-shrink: 0;
+}
+
+
+
+.tech-pill-name {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+
+
+.coursera-partner-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 0.3rem 0.65rem;
+  border-radius: 16px;
+  font-size: 11.5px;
+}
+
+
+
+.coursera-partner-name {
+  font-weight: 800;
+  color: #0f172a;
+}
+
+
+
+.coursera-partner-sub {
+  font-size: 10px;
+  color: #0056d2;
+  background: #eef2ff;
+  padding: 0.1rem 0.4rem;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+
+
+/* --- MAIN SEARCH LAYOUT GRID (LEFT FILTERS + RIGHT LISTING) --- */
+.coursera-search-layout-wrap {
+  max-width: 1280px;
+  margin: 1.75rem auto;
+  padding: 0 1.5rem;
+}
+
+
+
+.coursera-search-layout-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.75rem;
+}
+
+
+
+@media (min-width: 992px) {
+  .coursera-search-layout-grid {
+    grid-template-columns: 224px 1fr;
+    align-items: start;
+  }
+
+
+}
+
+
+
+/* MOBILE FILTER TOGGLE BUTTON & DRAWER */
+.coursera-mobile-filter-btn {
+  display: none;
+}
+
+
+
+@media (max-width: 991px) {
+  .coursera-mobile-filter-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    background: linear-gradient(135deg, #eff6ff 0%, #f0f7ff 100%);
+    border: 1.5px solid #bfdbfe;
+    color: #0057ff;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 13.5px;
+    font-weight: 750;
+    padding: 0.75rem 1.25rem;
+    border-radius: 9999px;
+    margin-bottom: 1.25rem;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(0, 87, 255, 0.08);
+    transition: all 0.25s ease;
+  }
+
+
+
+  .coursera-mobile-filter-btn:hover,
+  .coursera-mobile-filter-btn:active {
+    background: linear-gradient(135deg, #0057ff 0%, #0046d1 100%);
+    color: #ffffff;
+    border-color: #0057ff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 18px rgba(0, 87, 255, 0.3);
+  }
+
+
+
+  .coursera-filter-active-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #0056d2;
+    box-shadow: 0 0 8px #0056d2;
+    display: inline-block;
+  }
+
+
+
+  .coursera-filter-sidebar {
+    display: none;
+    position: relative;
+    top: 0;
+    margin-bottom: 1.25rem;
+    width: 100%;
+    box-sizing: border-box;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+  }
+
+
+
+  .coursera-filter-sidebar.open {
+    display: block;
+    animation: fadeInSlide 0.3s ease forwards;
+  }
+
+
+
+  @keyframes fadeInSlide {
+    from {
+      opacity: 0;
+      transform: translateY(-8px);
+    }
+
+
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+
+  }
+
+
+}
+
+
+
+@media (min-width: 992px) {
+  .coursera-filter-sidebar {
+    display: block !important;
+  }
+
+
+}
+
+
+
+/* LEFT SIDEBAR FILTERS PANEL */
+.coursera-filter-sidebar {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  align-self: flex-start;
+  position: sticky;
+  top: 90px;
+  height: fit-content;
+  max-height: none;
+  overflow-y: visible;
+  box-shadow: none;
+}
+
+
+
+.coursera-filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #e2e8f0;
+  margin-bottom: 0.75rem;
+}
+
+
+
+.coursera-filter-header h3 {
+  font-size: 12.5px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+
+
+.coursera-reset-link {
+  background: transparent;
+  border: none;
+  color: #0056d2;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+
+
+.coursera-reset-link:hover {
+  text-decoration: underline;
+}
+
+
+
+.coursera-filter-group {
+  margin-bottom: 0.7rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+
+
+.coursera-filter-group:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+
+
+.coursera-filter-title {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #0f172a;
+  margin: 0 0 0.35rem 0;
+}
+
+
+
+.coursera-filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+
+
+.coursera-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 11.5px;
+  color: #334155;
+  cursor: pointer;
+  user-select: none;
+}
+
+
+
+.coursera-checkbox-label input {
+  display: none;
+}
+
+
+
+.coursera-custom-radio {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  border: 2px solid #cbd5e1;
+  display: inline-block;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+
+
+.coursera-checkbox-label input:checked+.coursera-custom-radio {
+  border-color: #0056d2;
+  background: #0056d2;
+}
+
+
+
+.coursera-checkbox-label input:checked+.coursera-custom-radio::after {
+  content: '';
+  position: absolute;
+  top: 3.5px;
+  left: 3.5px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #ffffff;
+}
+
+
+
+.coursera-checkbox-text {
+  font-weight: 500;
+}
+
+
+
+/* RIGHT RESULTS LISTING COLUMN */
+.coursera-results-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+
+
+.coursera-results-toolbar {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 0.75rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+
+
+@media (min-width: 640px) {
+  .coursera-results-toolbar {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+
+}
+
+
+
+.coursera-results-count {
+  font-size: 13.5px;
+  color: #475569;
+}
+
+
+
+.coursera-results-count strong {
+  color: #0056d2;
+  font-weight: 800;
+}
+
+
+
+.coursera-sort-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 12.5px;
+  color: #475569;
+}
+
+
+
+.coursera-sort-select {
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 0.35rem 0.65rem;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #0f172a;
+  outline: none;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+
+
+.coursera-sort-select:focus {
+  border-color: #0056d2;
+}
+
+
+
+/* Active Filter Chips */
+.coursera-active-filters-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  background: #f0f4ff;
+  border: 1px solid #c7d2fe;
+  padding: 0.5rem 0.85rem;
+  border-radius: 8px;
+}
+
+
+
+.coursera-af-label {
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #0056d2;
+}
+
+
+
+.coursera-af-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: #ffffff;
+  border: 1px solid #0056d2;
+  color: #0056d2;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 12px;
+}
+
+
+
+.coursera-af-chip svg {
+  cursor: pointer;
+  font-size: 10px;
+}
+
+
+
+.coursera-af-clear-all {
+  background: transparent;
+  border: none;
+  color: #64748b;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-left: 0.4rem;
+}
+
+
+
+/* COMPACT PROFESSIONAL SHORT LOOK FORMAT CARDS */
+.coursera-results-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+
+
+.coursera-search-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 20px -4px rgba(15, 23, 42, 0.06);
+  -webkit-font-smoothing: antialiased;
+}
+
+
+
+@media (min-width: 768px) {
+  .coursera-search-card {
+    flex-direction: row;
+  }
+
+
+}
+
+
+
+.coursera-search-card:hover {
+  transform: none;
+  border-color: #cbd5e1;
+  box-shadow: 0 6px 24px -4px rgba(15, 23, 42, 0.08);
+}
+
+
+
+.coursera-scard-banner {
+  padding: 1.35rem 1.15rem;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  text-align: center;
+  min-width: 190px;
+  position: relative;
+  border-top-left-radius: 13px;
+  border-bottom-left-radius: 13px;
+}
+
+
+
+.coursera-scard-badge {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.24);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+
+
+.coursera-scard-icon-box {
+  font-size: 2.1rem;
+  margin: 1.1rem 0;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+}
+
+
+
+.coursera-scard-status {
+  font-size: 10px;
+  font-weight: 800;
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(8px);
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  letter-spacing: 0.05em;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: #ffffff;
+  text-transform: uppercase;
+}
+
+
+
+.coursera-status-dot {
+  color: #4ade80;
+  font-size: 8px;
+}
+
+
+
+.coursera-scard-content {
+  padding: 1.35rem 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+
+
+.coursera-scard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.55rem;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+
+
+.coursera-scard-partner {
+  font-size: 11px;
+  font-weight: 800;
+  color: #0056d2;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  padding: 0.2rem 0.7rem;
+  border-radius: 20px;
+  display: inline-flex;
+  align-items: center;
+}
+
+
+
+.coursera-scard-level {
+  font-size: 11px;
+  color: #334155;
+  font-weight: 700;
+  background: #f8fafc;
+  border: 1px solid #cbd5e1;
+  padding: 0.2rem 0.7rem;
+  border-radius: 20px;
+  letter-spacing: 0.02em;
+}
+
+
+
+.coursera-scard-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 0.45rem 0;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+
+
+
+.coursera-scard-desc {
+  font-size: 13.5px;
+  line-height: 1.58;
+  color: #475569;
+  margin-bottom: 0.8rem;
+  font-weight: 400;
+}
+
+
+
+/* Ultra HD Impact Callout Box */
+.coursera-scard-impact {
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  border-left: 4px solid #0284c7;
+  padding: 0.65rem 0.9rem;
+  border-radius: 0 8px 8px 0;
+  font-size: 12px;
+  line-height: 1.55;
+  color: #0369a1;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  margin-bottom: 0.8rem;
+  box-shadow: inset 0 1px 2px rgba(2, 132, 199, 0.05);
+}
+
+
+
+.coursera-scard-impact div {
+  flex: 1;
+  color: #0c4a6e;
+}
+
+
+
+.coursera-scard-impact strong {
+  color: #0369a1;
+  font-weight: 800;
+  margin-right: 0.35rem;
+}
+
+
+
+.coursera-impact-icon {
+  color: #0284c7;
+  font-size: 14px;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+
+
+.coursera-scard-skills {
+  margin-top: auto;
+  margin-bottom: 0.8rem;
+}
+
+
+
+.coursera-skills-title {
+  font-size: 10px;
+  font-weight: 800;
+  color: #64748b;
+  text-transform: uppercase;
+  display: block;
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.06em;
+}
+
+
+
+.coursera-skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+}
+
+
+
+.coursera-skill-tag {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 0.25rem 0.65rem;
+  border-radius: 6px;
+  transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+
+
+.coursera-skill-tag:hover {
+  background: #eff6ff;
+  border-color: #0056d2;
+  color: #0056d2;
+}
+
+
+
+.coursera-scard-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid #f1f5f9;
+}
+
+
+
+.coursera-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  background: linear-gradient(135deg, #0056d2 0%, #0284c7 100%);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 86, 210, 0.25);
+}
+
+
+
+.coursera-btn-primary:hover {
+  background: linear-gradient(135deg, #0041a3 0%, #0369a1 100%);
+  color: #ffffff;
+  transform: translateY(-1.5px);
+  box-shadow: 0 4px 14px rgba(0, 86, 210, 0.35);
+}
+
+
+
+.coursera-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 0.5rem 1.1rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+
+
+.coursera-btn-secondary:hover {
+  background: #f8fafc;
+  border-color: #0056d2;
+  color: #0056d2;
+  transform: translateY(-1.5px);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+
+
+.coursera-no-results {
+  text-align: center;
+  padding: 2.5rem 1.5rem;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+}
+
+
+
+/* TECH TICKER CHIPS (ABOVE BOTTOM CTA) */
+.tech-ticker-bottom {
+  margin-top: 2.5rem;
+}
+
+
+
+.tech-chip {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+}
+
+
+
+/* BOTTOM CTA BANNER ("Let's build together.") */
+.portfolio-cta-section {
+  max-width: 1280px;
+  margin: 2.5rem auto 0 auto;
+  padding: 0 1.5rem;
+}
+
+
+
+.image-match-cta {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 24px;
+  padding: 2.5rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+  text-align: center;
+}
+
+
+
+@media (min-width: 768px) {
+  .image-match-cta {
+    flex-direction: row;
+    justify-content: space-between;
+    text-align: left;
+  }
+
+
+}
+
+
+
+.cta-heading-large {
+  font-size: 2.25rem;
+  font-weight: 900;
+  color: #0f172a;
+  margin: 0 0 0.25rem 0;
+  letter-spacing: -0.03em;
+}
+
+
+
+.cta-sub-text {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+}
+
+
+
+.cta-right-buttons {
+  display: flex;
+  gap: 0.75rem;
+
+}
+
+
+
+.cta-btn-blue {
+  background: #0056d2;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 13.5px;
+  padding: 0.7rem 1.5rem;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: background 0.2s ease;
+}
+
+
+
+.cta-btn-blue:hover {
+  background: #0041a3;
+  color: #ffffff;
+}
+
+
+
+.cta-btn-outline-white {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 13.5px;
+  padding: 0.7rem 1.5rem;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+
+
+.cta-btn-outline-white:hover {
+  background: #f8fafc;
+  border-color: #0056d2;
+  color: #0056d2;
+}
+
+
+
+/* 5-COLUMN SCREENSHOT FOOTER */
+.screenshot-footer {
+  margin-top: 3.5rem;
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  padding: 3rem 1.5rem 1.5rem 1.5rem;
+}
+
+
+
+.coursera-footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+
+
+.coursera-footer-cols-5 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+
+
+@media (min-width: 768px) {
+  .coursera-footer-cols-5 {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+
+}
+
+
+
+.coursera-footer-head {
+  font-size: 11px;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+
+
+.coursera-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+
+
+.coursera-footer-links a {
+  font-size: 11.5px;
+  color: #64748b;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+
+
+.coursera-footer-links a:hover {
+  color: #0056d2;
+}
+
+
+
+/* Social Platforms Row */
+.coursera-footer-social-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid #f1f5f9;
+  border-bottom: 1px solid #f1f5f9;
+  margin-bottom: 1.25rem;
+}
+
+
+
+@media (min-width: 640px) {
+  .coursera-footer-social-row {
+    flex-direction: row;
+    align-items: center;
+  }
+
+
+}
+
+
+
+.social-row-label {
+  font-size: 11px;
+  font-weight: 800;
+  text-transform: uppercase;
+  color: #0f172a;
+  margin-right: 0.75rem;
+}
+
+
+
+.social-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+
+
+.social-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #334155;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 0.3rem 0.75rem;
+  border-radius: 16px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+
+
+.social-chip:hover {
+  border-color: #0056d2;
+  color: #0056d2;
+  background: #eef2ff;
+}
+
+
+
+/* Subfooter */
+.screenshot-subfooter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  font-size: 11px;
+  color: #64748b;
+}
+
+
+
+@media (min-width: 768px) {
+  .screenshot-subfooter {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+
+}
+
+
+
+/* SUBFOOTER */
+.subfooter-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+
+
+.subfooter-links span {
+  cursor: pointer;
+}
+
+
+
+.subfooter-links span:hover {
+  color: #0056d2;
+}
+
+
+
+/* ULTRA-PROFESSIONAL CASE STUDY MODAL OVERLAY STYLES */
+.modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(10px);
+  z-index: 2500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  animation: fadeInModal 0.25s ease-out;
+}
+
+
+
+@keyframes fadeInModal {
+  from {
+    opacity: 0;
+  }
+
+
+
+  to {
+    opacity: 1;
+  }
+
+
+}
+
+
+
+.modal-content {
+  background: #ffffff;
+  border-radius: 20px;
+  max-width: 820px;
+  width: 100%;
+  max-height: 88vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  animation: slideUpModal 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+
+
+@keyframes slideUpModal {
+  from {
+    transform: translateY(20px) scale(0.97);
+    opacity: 0;
+  }
+
+
+
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+
+
+}
+
+
+
+.modal-close-btn {
+  position: absolute;
+  top: 1.25rem;
+  right: 1.25rem;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.9);
+  color: #0f172a;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 20;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: all 0.2s ease;
+}
+
+
+
+.modal-close-btn:hover {
+  background: #ffffff;
+  transform: scale(1.08);
+}
+
+
+
+.modal-header-banner {
+  padding: 2.25rem 2rem 2rem 2rem;
+  color: #ffffff;
+}
+
+
+
+.modal-badge {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(4px);
+  padding: 0.25rem 0.65rem;
+  border-radius: 4px;
+  display: inline-block;
+  margin-bottom: 0.6rem;
+}
+
+
+
+.modal-title {
+  font-size: 1.65rem;
+  font-weight: 900;
+  color: #ffffff;
+  margin: 0;
+  line-height: 1.25;
+}
+
+
+
+.modal-body-scroll {
+  padding: 2rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+
+
+/* Custom Scrollbar for Modal Body */
+.modal-body-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+
+
+.modal-body-scroll::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+
+
+.modal-body-scroll::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 3px;
+}
+
+
+
+.modal-body-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+
+
+.modal-section-title {
+  font-size: 13px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 0.45rem 0;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+
+
+.modal-text {
+  font-size: 13.5px;
+  line-height: 1.6;
+  color: #475569;
+  margin: 0;
+}
+
+
+
+.modal-grid-2col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+
+
+@media (min-width: 640px) {
+  .modal-grid-2col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+
+}
+
+
+
+.modal-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.1rem;
+}
+
+
+
+.problem-box {
+  border-left: 4px solid #ef4444;
+}
+
+
+
+.solution-box {
+  border-left: 4px solid #10b981;
+}
+
+
+
+.challenge-box {
+  border-left: 4px solid #f59e0b;
+}
+
+
+
+.result-box {
+  border-left: 4px solid #3b82f6;
+}
+
+
+
+.modal-box-title {
+  font-size: 13px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 0.4rem 0;
+}
+
+
+
+.modal-actions-footer {
+  display: flex;
+  gap: 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #e2e8f0;
+}
+
+
+
+/* WHY PEOPLE CHOOSE COURSERA FOR THEIR CAREER TESTIMONIAL SECTION */
+.coursera-testimonial-section {
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 3.5rem 1.5rem;
+  margin-top: 2.5rem;
+}
+
+
+
+.coursera-testimonial-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+
+
+.coursera-testimonial-title {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 1.75rem 0;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+
+
+.coursera-testimonial-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+
+
+@media (min-width: 640px) {
+  .coursera-testimonial-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+
+}
+
+
+
+@media (min-width: 1024px) {
+  .coursera-testimonial-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+
+}
+
+
+
+.coursera-testimonial-card {
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 1.35rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+
+
+.coursera-testimonial-card:hover {
+  border-color: #9ca3af;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+
+
+.coursera-tcard-header {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 0.85rem;
+}
+
+
+
+.coursera-tcard-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+
+
+.coursera-tcard-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+
+
+.coursera-tcard-name {
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+  line-height: 1.2;
+}
+
+
+
+.coursera-tcard-sub {
+  font-size: 12px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+
+
+.coursera-tcard-quote {
+  font-size: 13px;
+  line-height: 1.55;
+  color: #334155;
+  margin: 0;
+  font-weight: 400;
+}
+
+
+
+/* ═════════════════════════════════════════════════════════════════
+   COMPREHENSIVE RESPONSIVE DESIGN FOR PROJECT PAGE (ALL MEDIA SCREENS)
+   ═════════════════════════════════════════════════════════════════ */
+
+/* --- TABLET & LAPTOP ADJUSTMENTS (max-width: 1024px) --- */
+@media (max-width: 1024px) {
+  .coursera-navbar-container {
+    padding: 0.75rem 1.25rem;
+    gap: 1rem;
+  }
+
+
+
+  .coursera-header-search {
+    max-width: 360px;
+  }
+
+
+
+  .coursera-projects-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.25rem;
+  }
+
+
+}
+
+
+
+/* --- MOBILE & PORTRAIT TABLET (max-width: 768px) --- */
+@media (max-width: 768px) {
+  .coursera-top-navbar {
+    padding: 0.5rem 0;
+  }
+
+
+
+  .coursera-navbar-container {
+    padding: 0.65rem 1rem;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+
+
+  .coursera-header-search {
+    order: 3;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 0.25rem;
+  }
+
+
+
+  .coursera-logo-text {
+    font-size: 1.3rem;
+  }
+
+
+
+  .coursera-search-hero {
+    padding: 1.25rem 1rem 1rem 1rem;
+  }
+
+
+
+  .coursera-categories-strip {
+    display: flex;
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 0.5rem;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+
+
+  .coursera-categories-strip::-webkit-scrollbar {
+    display: none;
+  }
+
+
+
+  .coursera-category-chip {
+    flex-shrink: 0;
+    font-size: 12px;
+    padding: 0.4rem 0.85rem;
+  }
+
+
+
+  .coursera-projects-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding: 1rem 0;
+  }
+
+
+
+  .coursera-project-card {
+    border-radius: 12px;
+  }
+
+
+
+  .coursera-pcard-body {
+    padding: 1.1rem;
+  }
+
+
+
+  .coursera-pcard-title {
+    font-size: 16px;
+  }
+
+
+
+  .coursera-pcard-ctas {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+
+
+  .coursera-btn-live,
+  .coursera-btn-github,
+  .coursera-btn-case {
+    flex: 1 1 calc(50% - 0.5rem);
+    justify-content: center;
+    font-size: 12px;
+    padding: 0.55rem 0.75rem;
+  }
+
+
+
+  /* Modal Responsive Fixes */
+  .case-study-modal-content {
+    width: 95vw !important;
+    max-height: 88vh !important;
+    padding: 1.25rem !important;
+    border-radius: 16px !important;
+  }
+
+
+
+  .modal-grid-2col {
+    grid-template-columns: 1fr !important;
+  }
+
+
+}
+
+
+
+/* --- SMALL MOBILE SCREENS (max-width: 480px) --- */
+@media (max-width: 480px) {
+  .coursera-page-bg {
+    overflow-x: hidden;
+  }
+
+
+
+  .coursera-logo-badge {
+    display: none;
+  }
+
+
+
+  .coursera-nav-btn-solid {
+    font-size: 11.5px;
+    padding: 0.45rem 0.85rem;
+  }
+
+
+
+  .coursera-pcard-ctas {
+    flex-direction: column;
+  }
+
+
+
+  .coursera-btn-live,
+  .coursera-btn-github,
+  .coursera-btn-case {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+
+
+
+  .coursera-testimonial-section {
+    padding: 2rem 1rem;
+  }
+
+
+
+  .coursera-testimonial-title {
+    font-size: 1.35rem;
+  }
+
+
+}
+
+
+
+/* ═════════════════════════════════════════════════════════════════
+   BEHANCE PREMIER FREELANCER SHOWCASE (EXACT MATCH TO REFERENCE IMAGE)
+   HD TYPOGRAPHY, CLEAN ALIGNMENTS & GAP SPACING FOR LAPTOP SCREENS
+   ═════════════════════════════════════════════════════════════════ */
+
+/* HD Text Rendering & Behance Typography */
+.behance-project-card,
+.behance-top-toolbar,
+.behance-sidebar-availability-box,
+.behance-sidebar-categories-box,
+.behance-categories-strip-wrap {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+
+
+/* Sidebar Top CTA Pill (Outside Card) */
+.behance-sidebar-pill-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding-bottom: 0;
+  border-bottom: none;
+  width: 100%;
+}
+
+.behance-sidebar-pill-btn {
+  width: 100%;
+  height: 38px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+  box-sizing: border-box;
+}
+
+.behance-sidebar-pill-btn:hover {
+  border-color: #cbd5e1;
+  background: #f8fafc;
+  color: #0f172a;
+}
+
+/* Sidebar Primary CTA - Behance Blue Pill */
+.behance-sidebar-new-job-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  height: 40px;
+  background: #0057ff;
+  color: #ffffff !important;
+  border-radius: 9999px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+  border: none;
+  box-shadow: 0 1px 3px rgba(0, 87, 255, 0.22);
+  margin-bottom: 0;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+  box-sizing: border-box;
+}
+
+.behance-sidebar-plus-circle {
+  font-size: 16px;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.behance-sidebar-new-job-btn:hover {
+  background: #0046d1;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 87, 255, 0.28);
+}
+
+/* White Card Container for Availability + Categories */
+.behance-sidebar-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.03);
+}
+
+.behance-sidebar-availability-box {
+  padding: 16px 15px 18px 15px;
+  margin-bottom: 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.behance-sidebar-heading {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 12px 0;
+  letter-spacing: -0.01em;
+  display: block;
+}
+
+.behance-availability-pill-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.behance-avail-pill-btn {
+  width: 100%;
+  height: 36px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #111827;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+  box-sizing: border-box;
+}
+
+.behance-avail-pill-btn:hover {
+  border-color: #9ca3af;
+  background: #f9fafb;
+}
+
+.behance-avail-pill-btn.active {
+  border: 1.5px solid #0057ff !important;
+  color: #0057ff !important;
+  font-weight: 600;
+  background: #ffffff !important;
+  box-shadow: none;
+}
+
+/* Sidebar Categories Widget - Classic Behance Radio List */
+.behance-sidebar-categories-box {
+  padding: 16px 15px 18px 15px;
+  margin-bottom: 0;
+  border-bottom: none;
+}
+
+.behance-sidebar-cat-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  background: transparent;
+  border: none;
+  padding: 0 0 12px 0;
+  margin: 0;
+  cursor: pointer;
+  text-align: left;
+}
+
+.behance-sidebar-cat-header .behance-sidebar-heading {
+  margin: 0;
+}
+
+.behance-sidebar-chevron {
+  font-size: 11px;
+  color: #60a5fa;
+  transition: transform 0.2s ease, color 0.15s ease;
+}
+
+.behance-sidebar-cat-header:hover .behance-sidebar-chevron {
+  color: #0057ff;
+}
+
+.behance-sidebar-chevron.collapsed {
+  transform: rotate(180deg);
+}
+
+.behance-sidebar-filter-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.behance-radio-label {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 2px 0;
+  border-radius: 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 13.25px;
+  color: #1f2937;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  user-select: none;
+  transition: color 0.12s ease;
+  box-sizing: border-box;
+}
+
+.behance-radio-label:hover {
+  background: transparent;
+  color: #0057ff;
+}
+
+.behance-radio-label.active {
+  background: transparent;
+  border-color: transparent;
+  color: #111827;
+  font-weight: 500;
+}
+
+.behance-radio-label input[type="radio"] {
+  display: none;
+}
+
+.behance-radio-circle {
+  width: 17px;
+  height: 17px;
+  min-width: 17px;
+  border-radius: 50%;
+  border: 1.5px solid #cbd5e1;
+  background: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.behance-radio-label:hover .behance-radio-circle {
+  border-color: #94a3b8;
+}
+
+.behance-radio-label input[type="radio"]:checked + .behance-radio-circle {
+  border-color: #0057ff;
+  background: #0057ff;
+  box-shadow: inset 0 0 0 3px #ffffff;
+}
+
+.behance-radio-text {
+  flex: 1;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.behance-popular-label {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: #6b7280;
+  margin: 10px 0 4px 0;
+  padding: 0;
+  border-top: none;
+  text-transform: uppercase;
+}
+
+
+
+/* --- LAPTOP & DESKTOP SCREEN ONLY: STICKY SIDEBAR (Categories, POPULAR) & STICKY TOOLBAR (Available Projects, Sort) --- */
+.behance-sticky-toolbar-wrapper {
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  .coursera-page-bg,
+  .coursera-search-layout-wrap,
+  .coursera-search-layout-grid {
+    overflow: visible !important;
+    overflow-x: clip !important;
+  }
+
+  .coursera-results-main {
+    min-width: 0;
+  }
+
+  /* Left Sidebar Sticky: Always stays visible while scrolling up & down on laptop/desktop */
+  .coursera-filter-sidebar {
+    position: -webkit-sticky !important;
+    position: sticky !important;
+    top: 88px !important;
+    align-self: start !important;
+    z-index: 50 !important;
+    max-height: calc(100vh - 104px) !important;
+    overflow-y: auto !important;
+    scrollbar-width: thin !important;
+  }
+
+  /* Right Header: Normal Scroll Position (Non-Sticky) */
+  .behance-sticky-toolbar-wrapper {
+    position: relative !important;
+    top: auto !important;
+    z-index: 1 !important;
+    background: #ffffff !important;
+    padding: 16px 20px 12px 20px !important;
+    margin-bottom: 20px !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 16px !important;
+    box-shadow: 0 4px 16px -6px rgba(15, 23, 42, 0.06) !important;
+  }
+
+  .behance-sticky-toolbar-wrapper .behance-top-toolbar {
+    margin-bottom: 12px !important;
+  }
+
+  .behance-sticky-toolbar-wrapper .behance-categories-strip-wrap {
+    margin-bottom: 4px !important;
+  }
+
+  .behance-sticky-toolbar-wrapper .coursera-active-filters-chips {
+    margin-top: 10px !important;
+    margin-bottom: 2px !important;
+  }
+}
+
+/* Main Top Toolbar (Delivered Websites, Search & Sort) */
+.behance-top-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+  flex-wrap: nowrap;
+}
+
+.behance-toolbar-left {
+  min-width: 0;
+  flex: 1;
+}
+
+.behance-toolbar-title {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+  font-size: clamp(18px, 1.45vw, 20.5px);
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+}
+
+.behance-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.behance-search-box {
+  position: relative;
+  width: 245px;
+}
+
+
+
+.behance-search-icon {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #0057ff;
+  font-size: 14px;
+  pointer-events: none;
+  transition: color 0.2s ease;
+}
+
+
+
+.behance-search-input {
+  width: 100%;
+  height: 42px;
+  padding: 0 34px 0 40px;
+  border-radius: 9999px;
+  background: #f0f7ff;
+  border: 1.5px solid #bfdbfe;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13.5px;
+  color: #0f172a;
+  outline: none;
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(0, 87, 255, 0.04);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.behance-search-input::placeholder {
+  color: #64748b;
+  font-weight: 450;
+}
+
+.behance-search-input:hover {
+  background: #eef6ff;
+  border-color: #93c5fd;
+}
+
+.behance-search-input:focus {
+  background: #ffffff;
+  border-color: #0057ff;
+  box-shadow: 0 0 0 3.5px rgba(0, 87, 255, 0.15), 0 3px 12px rgba(0, 87, 255, 0.08);
+}
+
+
+
+.behance-search-clear {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 87, 255, 0.08);
+  border: none;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  color: #0057ff;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  transition: all 0.2s ease;
+}
+
+.behance-search-clear:hover {
+  background: #0057ff;
+  color: #ffffff;
+}
+
+
+
+.behance-sort-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+
+.behance-sort-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  color: #475569;
+  font-weight: 650;
+  letter-spacing: -0.01em;
+}
+
+
+
+.behance-sort-select {
+  background: #f0f7ff;
+  border: 1.5px solid #bfdbfe;
+  border-radius: 9999px;
+  padding: 8px 16px;
+  height: 42px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  color: #0057ff;
+  outline: none;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0, 87, 255, 0.04);
+  transition: all 0.2s ease;
+}
+
+.behance-sort-select:hover {
+  background: #eef6ff;
+  border-color: #93c5fd;
+}
+
+.behance-sort-select:focus {
+  background: #ffffff;
+  border-color: #0057ff;
+  box-shadow: 0 0 0 3px rgba(0, 87, 255, 0.15);
+}
+
+
+
+/* Horizontal Category Chips Strip matching Image */
+.behance-categories-strip-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+  position: relative;
+  width: 100%;
+}
+
+
+
+.behance-categories-strip {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+  padding: 4px 2px;
+  flex: 1;
+}
+
+
+
+.behance-categories-strip::-webkit-scrollbar {
+  display: none;
+}
+
+
+
+.behance-cat-chip {
+  position: relative;
+  flex-shrink: 0;
+  height: 44px;
+  padding: 0 22px;
+  border-radius: 8px;
+  font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  white-space: nowrap;
+  overflow: hidden;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background 0.18s ease;
+  background: #1e293b;
+  color: #ffffff;
+  border: 1.5px solid transparent;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+}
+
+.behance-cat-chip-all {
+  min-width: 78px;
+  padding: 0 26px;
+  background: #1f2937;
+  color: #ffffff;
+}
+
+.behance-cat-chip.has-bg-tile {
+  background-color: #1f2937;
+  background-image:
+    linear-gradient(180deg, rgba(15, 23, 42, 0.56) 0%, rgba(15, 23, 42, 0.72) 100%),
+    var(--cat-bg);
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.72);
+}
+
+.behance-cat-chip-label {
+  position: relative;
+  z-index: 1;
+}
+
+.behance-cat-chip:hover {
+  transform: translateY(-1px);
+  background: #0057ff;
+  border-color: #0057ff;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 87, 255, 0.35);
+}
+
+.behance-cat-chip.has-bg-tile:hover {
+  background-image:
+    linear-gradient(180deg, rgba(0, 87, 255, 0.68) 0%, rgba(0, 62, 194, 0.8) 100%),
+    var(--cat-bg);
+  border-color: #0057ff;
+  box-shadow: 0 4px 14px rgba(0, 87, 255, 0.35);
+}
+
+.behance-cat-chip-all.active {
+  background: #0057ff !important;
+  color: #ffffff !important;
+  border-color: #0057ff !important;
+  box-shadow: 0 3px 12px rgba(0, 87, 255, 0.35);
+}
+
+.behance-cat-chip.has-bg-tile.active {
+  background-image:
+    linear-gradient(180deg, rgba(0, 87, 255, 0.68) 0%, rgba(0, 62, 194, 0.8) 100%),
+    var(--cat-bg) !important;
+  border-color: #0057ff !important;
+  box-shadow: 0 3px 12px rgba(0, 87, 255, 0.35);
+}
+
+
+
+.behance-cat-arrow-btn {
+  width: 34px;
+  height: 34px;
+  min-width: 34px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  color: #374151;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.15s ease;
+}
+
+
+
+.behance-cat-arrow-btn:hover {
+  background: #f9fafb;
+  color: #0057ff;
+  border-color: #d1d5db;
+}
+
+
+
+/* Behance Project Cards List & Cards */
+.behance-project-cards-list {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  width: 100%;
+}
+
+.behance-project-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 30px 32px;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+  box-sizing: border-box;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+  width: 100%;
+  text-align: left;
+}
+
+.behance-project-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 8px 24px -6px rgba(15, 23, 42, 0.08);
+}
+
+/* Card Header */
+.behance-card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 22px;
+  margin-bottom: 8px;
+}
+
+.behance-header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+  min-width: 0;
+}
+
+.behance-avatar-wrap {
+  width: 118px;
+  height: 66px;
+  min-width: 118px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1.5px solid #e2e8f0;
+  background: #ffffff;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06);
+  box-sizing: border-box;
+  cursor: zoom-in;
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.behance-avatar-wrap:hover {
+  border-color: #94a3b8;
+  box-shadow: 0 6px 16px rgba(15, 23, 42, 0.12);
+}
+
+.behance-avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transform: scale(var(--logo-scale, 1.06));
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.behance-avatar-wrap:hover .behance-avatar-img {
+  transform: scale(calc(var(--logo-scale, 1.06) * 1.1));
+}
+
+.behance-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.behance-name-row {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+
+
+
+.behance-project-name {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+  font-size: 16.5px;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin: 0;
+  line-height: 1.25;
+}
+
+
+
+.behance-pro-badge {
+  background: #0057ff;
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+
+
+.behance-specialty-pill {
+  background: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 7.5px;
+  border-radius: 9999px;
+  letter-spacing: 0.02em;
+}
+
+
+
+.behance-link-icon {
+  color: #9ca3af;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+
+
+.behance-link-icon:hover {
+  color: #0057ff;
+}
+
+
+
+.behance-role-text {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13.5px;
+  font-weight: 400;
+  color: #1f2937;
+  line-height: 1.4;
+  margin-top: 2px;
+}
+
+
+
+.behance-location-text {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: #6b7280;
+  line-height: 1.35;
+  margin-top: 1px;
+}
+
+
+
+/* Header Action Buttons */
+.behance-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+
+
+.behance-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #0057ff;
+  color: #ffffff !important;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  height: 40px;
+  padding: 0 20px;
+  border-radius: 9999px;
+  text-decoration: none;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 87, 255, 0.22);
+  cursor: pointer;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+}
+
+
+
+.behance-btn-primary:hover {
+  background: #0046d1;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 87, 255, 0.3);
+}
+
+
+
+.behance-btn-save {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #ffffff;
+  color: #111827 !important;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  height: 40px;
+  padding: 0 18px;
+  border-radius: 9999px;
+  border: 1.5px solid #d1d5db;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+}
+
+
+
+.behance-btn-save:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+  color: #000000 !important;
+  transform: translateY(-1px);
+}
+
+.behance-btn-live {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #ffffff;
+  color: #0f172a !important;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  height: 40px;
+  padding: 0 18px;
+  border-radius: 9999px;
+  border: 1.5px solid #cbd5e1;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.16s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+}
+
+.behance-btn-live:hover {
+  background: #f0f7ff;
+  border-color: #0057ff;
+  color: #0057ff !important;
+  transform: translateY(-1px);
+  box-shadow: 0 3px 10px rgba(0, 87, 255, 0.14);
+}
+
+
+
+.behance-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #ffffff;
+  color: #374151;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: 9999px;
+  border: 1.5px solid #d1d5db;
+  cursor: pointer;
+  transition: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+  white-space: nowrap;
+}
+
+
+
+.behance-btn-secondary:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+  color: #111827;
+  transform: translateY(-1px);
+}
+
+
+
+.behance-btn-icon-save {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1.5px solid #d1d5db;
+  background: #ffffff;
+  color: #374151;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.15s ease;
+}
+
+
+
+.behance-btn-icon-save:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+  color: #111827;
+}
+
+
+
+/* Sections: Experience & Architecture (Clean Spacious Breathing Format) */
+.behance-section {
+  margin-top: 22px;
+}
+
+.behance-section-title {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+  font-size: 13.75px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0 0 10px 0;
+  letter-spacing: -0.015em;
+}
+
+.behance-experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.behance-exp-line,
+.behance-edu-line {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13.5px;
+  color: #334155;
+  line-height: 1.62;
+  letter-spacing: -0.008em;
+}
+
+.behance-muted-paren {
+  color: #6b7280;
+  font-weight: 400;
+}
+
+.behance-link-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.behance-btn-save.saved {
+  background: #eff6ff;
+  border-color: #0057ff;
+  color: #0057ff !important;
+}
+
+/* Skills Tags Row */
+.behance-skills-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+.behance-skill-pill {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  padding: 5.5px 13px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 12.25px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: #0f172a;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+  transition: all 0.15s ease;
+}
+
+.behance-skill-pill:hover {
+  border-color: #9ca3af;
+  background: #f9fafb;
+}
+
+.behance-skill-pill.pill-more {
+  background: #ffffff;
+  color: #6b7280;
+  font-weight: 600;
+  border-color: #d1d5db;
+  padding: 6px 11px;
+}
+
+/* Work Thumbnail Previews Row */
+.behance-work-section {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid #f3f4f6;
+}
+
+.behance-work-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+
+
+.behance-work-nav-arrows {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+
+
+.behance-nav-arrow {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  color: #6b7280;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+
+
+.behance-nav-arrow:hover {
+  background: #f9fafb;
+  color: #111827;
+  border-color: #d1d5db;
+}
+
+
+
+/* Horizontal Work Carousel matching Clean HD Showcase Format */
+.behance-work-grid {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  scroll-behavior: smooth;
+  scroll-snap-type: x proximity;
+  padding: 4px 2px 10px 2px;
+}
+
+
+
+.behance-work-grid::-webkit-scrollbar {
+  display: none;
+}
+
+
+
+.behance-work-thumb-card {
+  flex: 0 0 228px;
+  width: 228px;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f8fafc;
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  cursor: zoom-in;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+  position: relative;
+  text-decoration: none;
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+}
+
+.behance-work-thumb-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.13);
+  border-color: rgba(0, 87, 255, 0.35);
+}
+
+.behance-work-thumb-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  image-rendering: auto;
+  backface-visibility: hidden;
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.behance-work-thumb-card:hover .behance-work-thumb-img {
+  transform: scale(1.03);
+}
+
+.behance-work-thumb-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 16px 10px 7px 10px;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0) 0%, rgba(15, 23, 42, 0.72) 100%);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .behance-work-thumb-card:hover .behance-work-thumb-overlay {
+    opacity: 1;
+  }
+}
+
+.behance-work-thumb-caption {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+
+/* Completed Jobs Strip matching Behance Image */
+.behance-completed-jobs-strip {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid #f3f4f6;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+
+
+.behance-completed-jobs-strip:hover .behance-jobs-text {
+  color: #0057ff;
+}
+
+
+
+.behance-jobs-pill {
+  background: #0057ff;
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  border-radius: 9999px;
+  padding: 2px 8px;
+  letter-spacing: 0.02em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+.behance-jobs-text {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 13.5px;
+  color: #111827;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+
+
+
+.behance-reviews-link {
+  font-weight: 600;
+  color: #0057ff;
+  margin-left: 2px;
+}
+
+
+
+
+/* ═════════════════════════════════════════════════════════════════
+   EXACT CLUTCH AI CLEAN BANNER DESIGN FOR PROJECT CARDS (IMAGE 2 FORMAT)
+   ═════════════════════════════════════════════════════════════════ */
+.clutch-project-banner-card {
+  width: 100%;
+  background: #dbeafe;
+  border: 1px solid #bfdbfe;
+  border-radius: 16px;
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  box-shadow: 0 4px 16px rgba(0, 86, 210, 0.05);
+  margin-bottom: 18px;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+}
+
+
+
+.clutch-project-banner-card:hover {
+  border-color: #93c5fd;
+  box-shadow: 0 6px 20px rgba(0, 86, 210, 0.08);
+}
+
+
+
+/* 1. Left Document Mockup with 3 Floating Prompt Bubbles (Exact Clutch AI Alignment) */
+.clutch-doc-mockup-wrapper {
+  flex-shrink: 0;
+  width: 230px;
+  height: 175px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 0;
+  box-sizing: border-box;
+}
+
+
+
+.clutch-doc-sheet {
+  width: 150px;
+  height: 160px;
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px 14px;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.07);
+  box-sizing: border-box;
+  position: relative;
+}
+
+
+
+.clutch-doc-header {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+
+
+.clutch-doc-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11.5px;
+  font-weight: 800;
+  color: #334155;
+  letter-spacing: 0.02em;
+  margin-bottom: 6px;
+  display: block;
+}
+
+
+
+.clutch-doc-line {
+  height: 3px;
+  background: #e2e8f0;
+  border-radius: 3px;
+}
+
+
+
+.clutch-doc-line.line-short {
+  width: 45%;
+}
+
+
+
+.clutch-doc-line.line-med {
+  width: 70%;
+}
+
+
+
+.clutch-doc-line.line-long {
+  width: 90%;
+}
+
+
+
+/* 3 Floating Speech Prompt Pills - Non-overlapping & Perfect Hierarchy */
+.clutch-prompt-bubble {
+  position: absolute;
+  background: #ffffff;
+  border: 1.5px solid #bfdbfe;
+  border-radius: 8px;
+  padding: 4.5px 10px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 9.5px;
+  color: #1e293b;
+  box-shadow: 0 6px 16px rgba(0, 86, 210, 0.14);
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+  z-index: 5;
+}
+
+
+
+.clutch-prompt-bubble.bubble-1 {
+  top: 42px;
+  left: -20px;
+}
+
+
+
+.clutch-prompt-bubble.bubble-2 {
+  top: 82px;
+  right: -24px;
+}
+
+
+
+.clutch-prompt-bubble.bubble-3 {
+  bottom: 8px;
+  left: -12px;
+}
+
+
+
+.clutch-sparkle {
+  color: #0056d2;
+  font-size: 11px;
+  font-weight: 900;
+}
+
+
+
+.blue-bold {
+  color: #0056d2;
+  font-weight: 800;
+}
+
+
+
+/* 2. Right Content Column with Pixel-Perfect Alignment */
+.clutch-project-info-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 8px;
+}
+
+
+
+.clutch-top-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  line-height: 1;
+}
+
+
+
+.clutch-powered-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11.5px;
+  color: #475569;
+  line-height: 1;
+}
+
+
+
+.powered-text {
+  color: #64748b;
+  font-weight: 500;
+}
+
+
+
+.clutch-brand-logo {
+  font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  font-size: 12.5px;
+  color: #0f172a;
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
+
+
+.clutch-brand-logo strong {
+  font-weight: 800;
+  color: #0056d2;
+}
+
+
+
+.ai-text {
+  font-size: 9.5px;
+  font-weight: 800;
+  color: #0284c7;
+  background: #e0f2fe;
+  padding: 2px 5px;
+  border-radius: 4px;
+  margin-left: 4px;
+  line-height: 1;
+}
+
+
+
+.clutch-level-tag {
+  background: #ffffff;
+  border: 1px solid #bfdbfe;
+  color: #0056d2;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(0, 86, 210, 0.06);
+  line-height: 1;
+}
+
+
+
+.clutch-project-title {
+  font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.22rem;
+  font-weight: 850;
+  color: #0f172a;
+  margin: 0;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  text-align: left;
+}
+
+
+
+.clutch-project-desc {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 12.5px;
+  color: #334155;
+  line-height: 1.5;
+  margin: 0;
+  text-align: left;
+}
+
+
+
+.clutch-key-features {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid rgba(191, 219, 254, 0.9);
+  border-radius: 7px;
+  padding: 5px 12px;
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 11.5px;
+  color: #0f172a;
+  line-height: 1.35;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+
+
+.clutch-check {
+  color: #16a34a;
+  font-weight: 900;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+
+
+.clutch-features-text {
+  font-weight: 500;
+}
+
+
+
+.clutch-tech-stack-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  line-height: 1;
+}
+
+
+
+.clutch-tech-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 800;
+  color: #64748b;
+  letter-spacing: 0.05em;
+  line-height: 1;
+}
+
+
+
+.clutch-tech-pill {
+  background: #ffffff;
+  border: 1px solid #bfdbfe;
+  color: #0f172a;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  padding: 2.5px 8px;
+  border-radius: 5px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+  line-height: 1;
+}
+
+
+
+.clutch-actions-strip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  flex-wrap: wrap;
+}
+
+
+
+/* Clutch Style Outline Primary Action Button */
+.clutch-primary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #0056d2;
+  color: #ffffff !important;
+  border: 1.5px solid #0056d2;
+  padding: 7.5px 18px;
+  border-radius: 8px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(0, 86, 210, 0.2);
+  cursor: pointer;
+  line-height: 1;
+}
+
+
+
+.clutch-primary-btn:hover {
+  opacity: 0.92;
+}
+
+
+
+.clutch-secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1.2px solid #bfdbfe;
+  padding: 7px 14px;
+  border-radius: 8px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 750;
+  text-decoration: none;
+  cursor: pointer;
+  line-height: 1;
+}
+
+
+
+.clutch-secondary-btn:hover {
+  background: #f8fafc;
+  border-color: #0056d2;
+  color: #0056d2;
+}
+
+
+
+/* ═════════════════════════════════════════════════════════════════
+   COMPREHENSIVE RESPONSIVE MEDIA QUERIES (ALL DEVICES: 320px to 4K)
+   ═════════════════════════════════════════════════════════════════ */
+
+/* 1. Large Displays & 4K (> 1440px) - UNCHANGED FOR DESKTOP/LAPTOP */
+@media (min-width: 1440px) {
+
+  .coursera-navbar-container,
+  .coursera-search-hero-container,
+  .coursera-search-layout-wrap {
+    max-width: 1380px;
+  }
+
+
+}
+
+
+
+/* 2. Laptops & Small Desktops (1200px - 1439px) - UNCHANGED FOR LAPTOP */
+@media (max-width: 1200px) and (min-width: 992px) {
+  .coursera-search-layout-grid {
+    grid-template-columns: 200px 1fr;
+    gap: 20px;
+    align-items: start;
+  }
+
+
+
+  .clutch-project-banner-card {
+    padding: 18px 20px;
+    gap: 20px;
+  }
+
+
+
+  .clutch-doc-mockup-wrapper {
+    width: 200px;
+  }
+
+
+}
+
+
+
+/* ═════════════════════════════════════════════════════════════════
+   MOBILE & TABLET MEDIA QUERIES ONLY (CLEAN, PERFECT MOBILE ALIGNMENT)
+   ═════════════════════════════════════════════════════════════════ */
+
+/* 3. Tablets & Compact Devices (max-width: 991px) */
+@media (max-width: 991px) {
+  .coursera-page-bg {
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
+    padding-top: 75px !important;
+  }
+
+
+
+  .coursera-search-hero {
+    padding: 20px 1.25rem 1rem 1.25rem;
+  }
+
+
+
+  .coursera-breadcrumb {
+    display: none !important;
+  }
+
+
+
+  .hero-title-desktop {
+    display: none !important;
+  }
+
+  .hero-title-mobile {
+    display: block !important;
+    font-size: 1.12rem !important;
+    font-weight: 850 !important;
+    line-height: 1.22 !important;
+    letter-spacing: -0.02em !important;
+    color: #090d16 !important;
+  }
+
+  .hero-title-extra {
+    display: none !important;
+  }
+
+
+
+  .coursera-search-hero-title {
+    font-size: 1.15rem;
+    font-weight: 750;
+    line-height: 1.32;
+    letter-spacing: -0.015em;
+    color: #0f172a;
+    margin: 0 0 10px 0;
+    text-align: left;
+  }
+
+
+
+  .hero-title-main {
+    color: #0f172a;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    display: inline-block;
+  }
+
+
+
+  .coursera-developer-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    margin: 0 0 12px 0;
+  }
+
+
+
+  .coursera-search-hero-sub {
+    font-size: 15.5px;
+    line-height: 1.6;
+    color: #475569;
+    margin: 0 0 14px 0;
+    text-align: left;
+  }
+
+
+
+  /* Horizontal scrolling technology filter chips */
+  .coursera-popular-tags {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+  }
+
+
+
+  .coursera-tags-pills-wrap {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 8px;
+    padding-bottom: 4px;
+  }
+
+
+
+  .coursera-tags-pills-wrap::-webkit-scrollbar {
+    display: none;
+  }
+
+
+
+  .coursera-tag-pill {
+    flex-shrink: 0;
+    white-space: nowrap;
+    font-size: 12px;
+    padding: 6px 14px;
+  }
+
+
+
+  /* Search layout single column */
+  .coursera-search-layout-wrap {
+    padding: 1rem 1.25rem 2.5rem 1.25rem;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+
+
+  .coursera-search-layout-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+
+
+  .coursera-mobile-filter-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    background: linear-gradient(135deg, #eff6ff 0%, #f0f7ff 100%);
+    border: 1.5px solid #bfdbfe;
+    color: #0057ff;
+    font-size: 13.5px;
+    font-weight: 750;
+    padding: 0.75rem 1.4rem;
+    border-radius: 9999px;
+    margin-bottom: 0.85rem;
+    cursor: pointer;
+    box-shadow: 0 2px 10px rgba(0, 87, 255, 0.08);
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .coursera-mobile-filter-btn:hover,
+  .coursera-mobile-filter-btn:active {
+    background: linear-gradient(135deg, #0057ff 0%, #0046d1 100%);
+    color: #ffffff;
+    border-color: #0057ff;
+    box-shadow: 0 6px 18px rgba(0, 87, 255, 0.28);
+    transform: translateY(-1px);
+  }
+
+
+
+  .coursera-filter-sidebar {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+
+
+
+  /* Behance Project Cards on Tablets/Mobile (max-width: 991px) */
+  .behance-top-toolbar {
+    gap: 12px;
+  }
+
+
+
+  .behance-project-card {
+    padding: 22px 20px;
+    border-radius: 16px;
+  }
+
+
+
+  .behance-work-grid {
+    gap: 12px;
+  }
+
+
+
+  /* Case Study Modal Mobile */
+  .modal-content {
+    max-width: 95vw;
+    max-height: 90vh;
+    border-radius: 16px;
+  }
+
+
+
+  .modal-header-banner {
+    padding: 1.5rem 1.25rem;
+  }
+
+
+
+  .modal-title {
+    font-size: 1.35rem;
+  }
+
+
+
+  .modal-body-scroll {
+    padding: 1.25rem 1.25rem;
+    gap: 1.15rem;
+  }
+
+
+
+  .modal-grid-2col {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+
+
+  .modal-actions-footer {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+
+
+  .modal-actions-footer a {
+    width: 100%;
+    justify-content: center;
+    height: 40px;
+  }
+
+
+}
+
+
+
+/* 4. Standard Mobile Screens (max-width: 768px) */
+@media (max-width: 768px) {
+  .coursera-page-bg {
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
+    padding-top: 70px !important;
+  }
+
+
+
+  .coursera-search-hero {
+    padding: 18px 14px 16px 14px;
+  }
+
+
+
+  .coursera-breadcrumb {
+    display: none !important;
+  }
+
+
+
+  .hero-title-desktop {
+    display: none !important;
+  }
+
+  .hero-title-mobile {
+    display: block !important;
+    font-size: 1.12rem !important;
+    font-weight: 850 !important;
+    line-height: 1.22 !important;
+    letter-spacing: -0.02em !important;
+    color: #090d16 !important;
+  }
+
+  .hero-title-extra {
+    display: none !important;
+  }
+
+
+
+  .coursera-search-hero-title {
+    font-size: 1.12rem;
+    font-weight: 750;
+    line-height: 1.32;
+    letter-spacing: -0.015em;
+    color: #0f172a;
+    margin: 0 0 12px 0;
+    text-align: left;
+  }
+
+
+
+  .coursera-developer-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 12px;
+    margin: 0 0 14px 0;
+  }
+
+
+
+  .coursera-dev-avatar-wrapper {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+  }
+
+
+
+  .coursera-dev-avatar-img {
+    width: 44px;
+    height: 44px;
+  }
+
+
+
+  .coursera-google-mini-ring {
+    width: 18px;
+    height: 18px;
+    bottom: -1px;
+    right: -1px;
+  }
+
+
+
+  .coursera-dev-label {
+    font-size: 14px;
+    color: #64748b;
+    font-weight: 600;
+  }
+
+
+
+  .coursera-dev-name {
+    font-size: 15px;
+    font-weight: 750;
+  }
+
+
+
+  .coursera-google-plus-badge {
+    font-size: 12.5px;
+    padding: 3.5px 11px;
+    border-radius: 8px;
+  }
+
+
+
+  .coursera-search-hero-sub {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #334155;
+    text-align: left;
+    text-wrap: pretty;
+    margin: 0 0 16px 0;
+  }
+
+
+
+  .coursera-popular-tags {
+    padding: 12px 14px;
+    border-radius: 12px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    margin: 0;
+  }
+
+
+
+  .coursera-tags-label {
+    font-size: 11.5px;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    color: #0056d2;
+    margin-bottom: 10px;
+    display: block;
+  }
+
+
+
+  .coursera-tags-pills-wrap {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 8px;
+    padding-bottom: 4px;
+  }
+
+
+
+  .coursera-tag-pill {
+    font-size: 12.5px;
+    padding: 6px 13px;
+    border-radius: 20px;
+  }
+
+
+
+  .coursera-search-layout-wrap {
+    padding: 1rem 14px 2.5rem 14px;
+  }
+
+
+
+  .coursera-mobile-filter-btn {
+    font-size: 14px;
+    padding: 0.75rem 1.25rem;
+    height: 44px;
+  }
+
+
+
+  /* Behance Project Showcase Responsive Layout (max-width: 768px) */
+  .behance-sidebar-top-box {
+    padding: 14px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+  }
+
+
+
+  .behance-sticky-toolbar-wrapper {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 14px 14px 10px 14px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+  }
+
+  .behance-top-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+
+  .behance-toolbar-title {
+    font-size: 1.15rem;
+    font-weight: 800;
+  }
+
+
+
+  .behance-toolbar-right {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+  }
+
+
+
+  .behance-search-box {
+    width: 100%;
+    min-width: 100%;
+  }
+
+
+
+  .behance-sort-wrap {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+
+
+  .behance-sort-select {
+    flex: 1;
+    max-width: 190px;
+  }
+
+
+
+  .behance-categories-strip-wrap {
+    margin-bottom: 18px;
+    padding-bottom: 2px;
+  }
+
+
+
+  .behance-cat-chip {
+    font-size: 13px;
+    height: 40px;
+    padding: 0 16px;
+    border-radius: 8px;
+  }
+
+
+
+  .behance-project-cards-list {
+    gap: 16px;
+  }
+
+
+
+  .behance-project-card {
+    padding: 18px 16px;
+    border-radius: 14px;
+    margin-bottom: 16px;
+  }
+
+
+
+  .behance-card-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+
+
+
+  .behance-header-left {
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+
+
+  .behance-avatar-wrap {
+    width: 104px;
+    height: 60px;
+    min-width: 104px;
+  }
+
+
+
+  .behance-name-row {
+    flex-wrap: wrap;
+    gap: 6px 8px;
+  }
+
+
+
+  .behance-project-name {
+    font-size: 1.18rem;
+    line-height: 1.28;
+  }
+
+
+
+  .behance-role-text {
+    font-size: 13.5px;
+    margin-top: 2px;
+  }
+
+
+
+  .behance-location-text {
+    font-size: 12.5px;
+    margin-top: 2px;
+  }
+
+
+
+  .behance-header-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    width: 100%;
+    margin-top: 2px;
+  }
+
+  .behance-btn-primary,
+  .behance-btn-save,
+  .behance-btn-secondary {
+    height: 40px;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 0 12px;
+    justify-content: center;
+  }
+
+
+
+  .behance-btn-icon-save {
+    width: 42px;
+    height: 42px;
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+
+
+
+  .behance-section {
+    margin-top: 18px;
+    padding-top: 0;
+  }
+
+  .behance-section-title {
+    font-size: 13.5px;
+    margin-bottom: 8px;
+  }
+
+  .behance-experience-list {
+    gap: 8px;
+  }
+
+  .behance-exp-line,
+  .behance-edu-line {
+    font-size: 13px;
+    line-height: 1.6;
+    word-spacing: 0.03em;
+  }
+
+  .behance-skills-row {
+    gap: 8px;
+    margin-top: 16px;
+  }
+
+  .behance-skill-pill {
+    font-size: 12px;
+    padding: 5px 12px;
+    border-radius: 6px;
+  }
+
+  .behance-work-section {
+    margin-top: 18px;
+    padding-top: 14px;
+  }
+
+
+
+  .behance-work-grid {
+    display: flex;
+    overflow-x: auto;
+    gap: 10px;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    scroll-snap-type: x mandatory;
+  }
+
+
+
+  .behance-work-grid::-webkit-scrollbar {
+    display: none;
+  }
+
+
+
+  .behance-work-thumb-card {
+    flex: 0 0 212px;
+    width: 212px;
+    min-width: 212px;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    scroll-snap-align: start;
+  }
+
+
+
+  .behance-thumb-img-box {
+    height: 110px;
+  }
+
+
+
+  .behance-work-title {
+    font-size: 12px;
+    padding: 7px 9px;
+  }
+
+
+}
+
+
+
+/* 5. Compact Mobile Screens (max-width: 480px) */
+@media (max-width: 480px) {
+  .coursera-page-bg {
+    width: 100vw;
+    overflow-x: hidden;
+    padding-top: 65px !important;
+  }
+
+
+
+  .coursera-search-hero {
+    padding: 16px 14px 14px 14px;
+  }
+
+
+
+  .coursera-breadcrumb {
+    display: none !important;
+  }
+
+
+
+  .hero-title-desktop {
+    display: none !important;
+  }
+
+  .hero-title-mobile {
+    display: block !important;
+    font-size: 1.12rem !important;
+    font-weight: 850 !important;
+    line-height: 1.22 !important;
+    letter-spacing: -0.02em !important;
+    color: #090d16 !important;
+  }
+
+  .hero-title-extra {
+    display: none !important;
+  }
+
+
+
+  .coursera-search-hero-title {
+    font-size: 1.05rem;
+    font-weight: 750;
+    line-height: 1.32;
+    letter-spacing: -0.015em;
+    color: #0f172a;
+    margin: 0 0 10px 0;
+    text-align: left;
+  }
+
+
+
+  .coursera-developer-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 10px;
+    margin: 0 0 12px 0;
+  }
+
+
+
+  .coursera-dev-avatar-wrapper {
+    width: 40px;
+    height: 40px;
+    min-width: 40px;
+  }
+
+
+
+  .coursera-dev-avatar-img {
+    width: 40px;
+    height: 40px;
+  }
+
+
+
+  .coursera-google-mini-ring {
+    width: 16px;
+    height: 16px;
+    bottom: -1px;
+    right: -1px;
+  }
+
+
+
+  .coursera-dev-label {
+    font-size: 13.5px;
+    color: #64748b;
+    font-weight: 600;
+  }
+
+
+
+  .coursera-dev-name {
+    font-size: 14px;
+    font-weight: 750;
+  }
+
+
+
+  .coursera-google-plus-badge {
+    font-size: 11.5px;
+    padding: 3px 8.5px;
+    border-radius: 6px;
+  }
+
+
+
+  .coursera-search-hero-sub {
+    font-size: 15px;
+    line-height: 1.58;
+    color: #334155;
+    text-align: left;
+    text-wrap: pretty;
+    margin: 0 0 14px 0;
+  }
+
+
+
+  .coursera-popular-tags {
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    margin: 0;
+  }
+
+
+
+  .coursera-tags-label {
+    font-size: 11.5px;
+    font-weight: 800;
+    color: #0056d2;
+    letter-spacing: 0.05em;
+    margin-bottom: 8px;
+  }
+
+
+
+  .coursera-tag-pill {
+    font-size: 12.5px;
+    padding: 6px 12px;
+    border-radius: 18px;
+  }
+
+
+
+  .coursera-search-layout-wrap {
+    padding: 0.85rem 12px 2.2rem 12px;
+  }
+
+
+
+  .coursera-mobile-filter-btn {
+    font-size: 13.5px;
+    padding: 0.7rem 1rem;
+    height: 42px;
+  }
+
+
+
+  /* Behance Project Card on Compact Mobile (max-width: 480px) */
+  .behance-sidebar-top-box {
+    padding: 12px 10px;
+    margin-bottom: 14px;
+    border-radius: 10px;
+  }
+
+
+
+  .behance-sidebar-cta-btn {
+    height: 40px;
+    font-size: 13px;
+  }
+
+
+
+  .behance-avail-btn {
+    font-size: 12px;
+    padding: 6px 10px;
+  }
+
+
+
+  .behance-top-toolbar {
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+
+
+
+  .behance-toolbar-title {
+    font-size: 1.15rem;
+  }
+
+
+
+  .behance-search-input {
+    font-size: 13px;
+    height: 38px;
+  }
+
+
+
+  .behance-sort-label {
+    font-size: 11.5px;
+  }
+
+
+
+  .behance-sort-select {
+    font-size: 12px;
+    height: 34px;
+  }
+
+
+
+  .behance-cat-chip {
+    font-size: 12.5px;
+    height: 38px;
+    padding: 0 14px;
+    border-radius: 8px;
+  }
+
+
+
+  .behance-cat-arrow-btn {
+    display: none;
+  }
+
+
+
+  .behance-project-cards-list {
+    gap: 14px;
+  }
+
+
+
+  .behance-project-card {
+    padding: 16px 14px;
+    border-radius: 12px;
+    margin-bottom: 14px;
+  }
+
+
+
+  .behance-card-header {
+    gap: 12px;
+  }
+
+
+
+  .behance-avatar-wrap {
+    width: 92px;
+    height: 54px;
+    min-width: 92px;
+    padding: 2px;
+  }
+
+
+
+  .behance-project-name {
+    font-size: 1.08rem;
+  }
+
+
+
+  .behance-pro-badge {
+    font-size: 9.5px;
+    padding: 2px 5.5px;
+  }
+
+
+
+  .behance-specialty-pill {
+    font-size: 10px;
+    padding: 2px 7px;
+  }
+
+
+
+  .behance-role-text {
+    font-size: 12.5px;
+  }
+
+
+
+  .behance-location-text {
+    font-size: 12px;
+  }
+
+
+
+  .behance-client-badge {
+    font-size: 11px;
+    padding: 2.5px 8px;
+  }
+
+
+
+  .behance-header-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+
+
+
+  .behance-btn-primary,
+  .behance-btn-save,
+  .behance-btn-secondary {
+    height: 39px;
+    font-size: 12.5px;
+    padding: 0 10px;
+    justify-content: center;
+  }
+
+
+
+  .behance-btn-icon-save {
+    grid-column: span 2;
+    width: 100%;
+    height: 36px;
+    border-radius: 8px;
+  }
+
+
+
+  .behance-section-title {
+    font-size: 12.5px;
+    margin-bottom: 5px;
+  }
+
+
+
+  .behance-exp-line,
+  .behance-edu-line {
+    font-size: 12.5px;
+    line-height: 1.45;
+  }
+
+
+
+  .behance-skill-pill {
+    font-size: 11.5px;
+    padding: 4px 9px;
+  }
+
+
+
+  .behance-work-thumb-card {
+    flex: 0 0 196px;
+    width: 196px;
+    min-width: 196px;
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+
+
+  .behance-thumb-img-box {
+    height: 100px;
+  }
+
+
+
+  .behance-work-title {
+    font-size: 11.5px;
+    padding: 6px 8px;
+  }
+
+
+
+  /* Modal on compact mobile */
+  .modal-content {
+    max-width: 96vw;
+    max-height: 92vh;
+    border-radius: 14px;
+  }
+
+
+
+  .modal-close-btn {
+    top: 0.75rem;
+    right: 0.75rem;
+    width: 34px;
+    height: 34px;
+    font-size: 14px;
+  }
+
+
+
+  .modal-header-banner {
+    padding: 1.3rem 1.1rem;
+  }
+
+
+
+  .modal-title {
+    font-size: 1.3rem;
+  }
+
+
+
+  .modal-body-scroll {
+    padding: 1.1rem;
+    gap: 0.95rem;
+  }
+
+
+
+  .modal-section-title,
+  .modal-box-title {
+    font-size: 13.5px;
+  }
+
+
+
+  .modal-text {
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+
+
+
+  .coursera-skill-tag {
+    font-size: 12px;
+    padding: 4px 10px;
+  }
+
+
+}
+
+
+
+/* 6. Extra Small Screens (max-width: 360px) */
+@media (max-width: 360px) {
+  .coursera-search-hero-title {
+    font-size: 0.98rem;
+  }
+
+
+
+  /* Behance Project Card on Extra Small (max-width: 360px) */
+  .behance-toolbar-title {
+    font-size: 1.05rem;
+  }
+
+
+
+  .behance-project-card {
+    padding: 13px 11px;
+    border-radius: 10px;
+  }
+
+
+
+  .behance-avatar-wrap {
+    width: 82px;
+    height: 48px;
+    min-width: 82px;
+    padding: 2px;
+  }
+
+
+
+  .behance-project-name {
+    font-size: 1rem;
+  }
+
+
+
+  .behance-header-actions {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+
+
+  .behance-btn-icon-save {
+    grid-column: auto;
+    width: 100%;
+    height: 36px;
+  }
+
+
+
+  .behance-btn-primary,
+  .behance-btn-save,
+  .behance-btn-secondary {
+    height: 37px;
+    font-size: 12px;
+    justify-content: center;
+  }
+
+
+
+  .behance-work-thumb-card {
+    flex: 0 0 178px;
+    width: 178px;
+    min-width: 178px;
+    height: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+
+
+  .behance-thumb-img-box {
+    height: 90px;
+  }
+
+
+}
+
+/* ═════════════════════════════════════════════════════════════════
+   BEHANCE REVIEWS SLIDE-OVER DRAWER (IMAGE 3 EXACT FORMAT)
+   ═════════════════════════════════════════════════════════════════ */
+/* ==========================================================================
+   BEHANCE SLIDE-OVER REVIEW DRAWER (EXACT 1:1 REPLICATION OF BEHANCE PROFILE DRAWER)
+   ========================================================================== */
+
+.behance-drawer-backdrop {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  bottom: 0 !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  height: 100dvh !important;
+  background: rgba(15, 23, 42, 0.32);
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  z-index: 999999 !important;
+  display: flex !important;
+  justify-content: flex-end !important;
+  align-items: stretch !important;
+  animation: drawerFadeIn 0.25s ease forwards;
+  overflow: hidden !important;
+}
+
+@keyframes drawerFadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.behance-drawer-nav-bar {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border-radius: 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 6px;
+  z-index: 20;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.behance-drawer-nav-arrow {
+  background: transparent;
+  border: none;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #334155;
+  border-radius: 6px;
+  font-size: 11px;
+  transition: all 0.15s ease;
+}
+
+.behance-drawer-nav-arrow:hover {
+  background: #f1f5f9;
+  color: #0057ff;
+}
+
+.behance-drawer-panel {
+  width: 100%;
+  max-width: 540px;
+  height: 100vh !important;
+  height: 100dvh !important;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  box-shadow: -14px 0 45px rgba(0, 0, 0, 0.28);
+  border-top-left-radius: 16px;
+  border-bottom-left-radius: 16px;
+  animation: slideDrawerIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  overflow: hidden;
+  margin: 0;
+  flex-shrink: 0;
+}
+
+@keyframes slideDrawerIn {
+  from {
+    transform: translateX(100%);
+  }
+
+  to {
+    transform: translateX(0);
+  }
+}
+
+.behance-drawer-banner {
+  height: 155px;
+  width: 100%;
+  position: relative;
+  flex-shrink: 0;
+  overflow: hidden;
+  background: #0f172a;
+}
+
+.behance-drawer-banner-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.behance-drawer-close-btn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  transition: all 0.15s ease;
+  z-index: 10;
+  backdrop-filter: blur(4px);
+}
+
+.behance-drawer-close-btn:hover {
+  background: rgba(0, 0, 0, 0.85);
+  transform: scale(1.05);
+}
+
+.behance-drawer-profile-box {
+  padding: 0 28px 20px 28px;
+  text-align: center;
+  border-bottom: 1px solid #f1f5f9;
+  position: relative;
+  background: #ffffff;
+  flex-shrink: 0;
+}
+
+.behance-drawer-avatar-wrap {
+  width: 156px;
+  height: 88px;
+  border-radius: 16px;
+  border: 4px solid #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
+  margin: -44px auto 12px auto;
+  position: relative;
+  background: #ffffff;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  cursor: zoom-in;
+  z-index: 5;
+}
+
+.behance-drawer-logo-clip {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.behance-drawer-avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  object-fit: contain;
+  display: block;
+  transform: scale(var(--logo-scale, 1.06));
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.behance-drawer-avatar-wrap:hover .behance-drawer-avatar-img {
+  transform: scale(calc(var(--logo-scale, 1.06) * 1.08));
+}
+
+.behance-drawer-pro-badge {
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0057ff;
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+  box-shadow: 0 2px 6px rgba(0, 87, 255, 0.35);
+}
+
+.behance-drawer-title {
+  font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 12px 0 4px 0;
+  letter-spacing: -0.015em;
+}
+
+.behance-drawer-role-tag {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #0057ff;
+  margin: 0 0 6px 0;
+}
+
+.behance-drawer-subtitle {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 13px;
+  color: #64748b;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.behance-drawer-active-status {
+  color: #16a34a;
+  font-weight: 600;
+}
+
+.behance-drawer-badge-pill {
+  display: inline-block;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 9999px;
+  padding: 5px 16px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 16px;
+  background: #ffffff;
+}
+
+.behance-drawer-action-row {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  width: 100%;
+}
+
+.behance-drawer-btn-inquiry {
+  flex: 1;
+  max-width: 195px;
+  height: 40px;
+  border-radius: 9999px;
+  background: #0057ff;
+  color: #ffffff !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  text-decoration: none;
+  border: none;
+  box-shadow: 0 2px 8px rgba(0, 87, 255, 0.25);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.behance-drawer-btn-inquiry:hover {
+  background: #0046d1;
+  transform: translateY(-1px);
+}
+
+.behance-drawer-btn-profile {
+  flex: 1;
+  max-width: 195px;
+  height: 40px;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #0f172a !important;
+  border: 1.5px solid #cbd5e1;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.behance-drawer-btn-profile:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+  transform: translateY(-1px);
+}
+
+.behance-drawer-tabs {
+  display: flex;
+  gap: 32px;
+  padding: 0 28px;
+  border-bottom: 1px solid #e2e8f0;
+  background: #ffffff;
+  flex-shrink: 0;
+}
+
+.behance-drawer-tab {
+  background: transparent;
+  border: none;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #64748b;
+  padding: 13px 4px 11px 4px;
+  cursor: pointer;
+  position: relative;
+  transition: color 0.15s;
+}
+
+.behance-drawer-tab:hover {
+  color: #0f172a;
+}
+
+.behance-drawer-tab.active {
+  color: #0f172a;
+  font-weight: 800;
+  border-bottom: 2.5px solid #0f172a;
+}
+
+.behance-drawer-content-scroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 22px 28px;
+  background: #ffffff;
+}
+
+.behance-drawer-reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.behance-review-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px 22px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+}
+
+.behance-review-author-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.behance-reviewer-avatar {
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  border-radius: 50%;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 14px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.behance-reviewer-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.behance-reviewer-name-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.behance-reviewer-name {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 750;
+  color: #0f172a;
+}
+
+.behance-reviewer-pro {
+  background: #0057ff;
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 800;
+  padding: 1.5px 5px;
+  border-radius: 3px;
+  line-height: 1;
+}
+
+.behance-reviewer-jobs {
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 1.5px 7px;
+  border-radius: 9999px;
+}
+
+.behance-reviewer-role {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.behance-review-stars {
+  display: flex;
+  gap: 3px;
+  font-size: 12px;
+  color: #f59e0b;
+  margin-bottom: 8px;
+}
+
+.star-gold {
+  color: #f59e0b;
+}
+
+.behance-review-text {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 13.5px;
+  color: #1f2937;
+  line-height: 1.6;
+  margin: 0 0 10px 0;
+}
+
+.behance-review-date {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: #94a3b8;
+  margin-bottom: 8px;
+}
+
+/* Minimalist developer reply matching Behance Image 2 */
+.behance-reply-minimal-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 8px;
+  margin-bottom: 6px;
+  padding-left: 2px;
+}
+
+.behance-reply-mini-avatar {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #cbd5e1;
+}
+
+.behance-reply-quote {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 13px;
+  font-style: italic;
+  color: #4b5563;
+  line-height: 1.4;
+}
+
+/* Collapsed previous jobs list */
+.behance-prev-jobs-list {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.behance-prev-job-item {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+/* Centered Pagination Pill matching Image 2 */
+.behance-drawer-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 24px auto 12px auto;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 9999px;
+  background: #ffffff;
+  width: fit-content;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
+}
+
+.behance-drawer-page-btn {
+  background: transparent;
+  border: none;
+  padding: 7px 16px;
+  font-size: 12px;
+  color: #334155;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.15s, color 0.15s;
+}
+
+.behance-drawer-page-btn:first-child {
+  border-right: 1px solid #e2e8f0;
+}
+
+.behance-drawer-page-btn:hover {
+  background: #f1f5f9;
+  color: #0057ff;
+}
+
+.behance-drawer-case-study {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.behance-drawer-work-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 10px 0;
+}
+
+.behance-case-block {
+  margin-top: 16px;
+}
+
+.behance-case-block h4 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13.5px;
+  font-weight: 750;
+  color: #0057ff;
+  margin: 0 0 4px 0;
+}
+
+.behance-case-block p {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: #374151;
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 640px) {
+  .behance-drawer-panel {
+    max-width: 100%;
+    border-radius: 0;
+  }
+
+  .behance-drawer-action-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .behance-drawer-btn-inquiry,
+  .behance-drawer-btn-profile {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+/* ═════════════════════════════════════════════════════════════════════════
+   MOBILE MEDIA SCREEN ONLY: ULTRA HD BRIGHTNESS, CLARITY & SHARPNESS ENGINE
+   Strictly applies to Mobile Screens (max-width: 768px)
+   ═════════════════════════════════════════════════════════════════════════ */
+
+@media (max-width: 768px) {
+
+  /* 1. Page Background & High-Definition Clarity */
+  .coursera-page-bg {
+    background-color: #ffffff !important;
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+    text-rendering: optimizeLegibility !important;
+  }
+
+  /* 2. Ultra Clean Natural HD Image Rendering (no pixelating or color washout) */
+  .behance-work-thumb-img,
+  .behance-drawer-banner-img,
+  .coursera-dev-avatar-img,
+  .behance-reply-mini-avatar {
+    filter: none !important;
+    -webkit-filter: none !important;
+    image-rendering: auto !important;
+    backface-visibility: hidden !important;
+  }
+
+  .behance-avatar-img,
+  .behance-drawer-avatar-img {
+    filter: none !important;
+    -webkit-filter: none !important;
+    image-rendering: auto !important;
+    backface-visibility: hidden !important;
+  }
+
+  /* 3. Ultra Bright & Crisp White Cards */
+  .behance-project-card {
+    background: #ffffff !important;
+    border: 1.5px solid #e2e8f0 !important;
+    box-shadow: 0 6px 24px rgba(15, 23, 42, 0.08), 0 1px 4px rgba(15, 23, 42, 0.04) !important;
+  }
+
+  /* 4. High-Contrast Ultra Sharp Typography */
+  .behance-project-name {
+    color: #090d16 !important;
+    font-weight: 800 !important;
+    letter-spacing: -0.02em !important;
+  }
+
+  .behance-role-text {
+    color: #0057ff !important;
+    font-weight: 650 !important;
+  }
+
+  .behance-location-text {
+    color: #475569 !important;
+    font-weight: 550 !important;
+  }
+
+  .behance-section-title {
+    color: #0f172a !important;
+    font-weight: 800 !important;
+    font-size: 13.5px !important;
+  }
+
+  .behance-exp-line,
+  .behance-edu-line {
+    color: #1e293b !important;
+    font-weight: 500 !important;
+  }
+
+  /* 5. Radiant Luminous Action Buttons & PRO Badges */
+  .behance-btn-primary,
+  .behance-drawer-btn-inquiry {
+    background: linear-gradient(135deg, #0066ff 0%, #0047e0 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 16px rgba(0, 87, 255, 0.42) !important;
+    border: none !important;
+    font-weight: 800 !important;
+  }
+
+  .behance-btn-save,
+  .behance-drawer-btn-profile {
+    background: #ffffff !important;
+    border: 1.5px solid #cbd5e1 !important;
+    color: #090d16 !important;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06) !important;
+    font-weight: 700 !important;
+  }
+
+  .behance-pro-badge,
+  .behance-drawer-pro-badge {
+    background: linear-gradient(135deg, #0062ff 0%, #0044db 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(0, 87, 255, 0.45) !important;
+    font-weight: 800 !important;
+  }
+
+  .behance-reviewer-pro {
+    background: linear-gradient(135deg, #0062ff 0%, #0044db 100%) !important;
+    color: #ffffff !important;
+    box-shadow: 0 2px 6px rgba(0, 87, 255, 0.35) !important;
+    font-weight: 800 !important;
+  }
+
+  /* 6. Clean HD Work Thumbnails */
+  .behance-work-thumb-card {
+    border: 1px solid rgba(15, 23, 42, 0.1) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 3px 12px rgba(15, 23, 42, 0.06) !important;
+    overflow: hidden !important;
+    background: #f8fafc !important;
+  }
+
+  /* 7. Clean Borderless Completed Projects Strip on Mobile (No background box) */
+  .behance-completed-jobs-strip {
+    background: transparent !important;
+    border: none !important;
+    border-top: 1px solid #f1f5f9 !important;
+    box-shadow: none !important;
+    padding: 12px 0 0 0 !important;
+    margin-top: 14px !important;
+  }
+
+  .behance-jobs-pill {
+    background: #0057ff !important;
+    color: #ffffff !important;
+    box-shadow: 0 2px 8px rgba(0, 87, 255, 0.35) !important;
+    font-weight: 800 !important;
+  }
+
+  .behance-reviews-link {
+    color: #0057ff !important;
+    font-weight: 800 !important;
+  }
+
+  /* 8. Ultra HD Reviews Drawer on Mobile */
+  .behance-drawer-panel {
+    background: #ffffff !important;
+    box-shadow: 0 -4px 30px rgba(0, 0, 0, 0.22) !important;
+  }
+
+  .behance-drawer-profile-box {
+    background: #ffffff !important;
+  }
+
+  .behance-drawer-avatar-wrap {
+    border: 4px solid #ffffff !important;
+    box-shadow: 0 4px 18px rgba(0, 87, 255, 0.25), 0 2px 8px rgba(0, 0, 0, 0.1) !important;
+  }
+
+  .behance-drawer-title {
+    color: #090d16 !important;
+    font-weight: 800 !important;
+  }
+
+  .behance-drawer-badge-pill {
+    background: #ffffff !important;
+    border: 1.5px solid #cbd5e1 !important;
+    color: #090d16 !important;
+    font-weight: 750 !important;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05) !important;
+  }
+
+  .behance-review-card {
+    background: #ffffff !important;
+    border: 1.5px solid #e2e8f0 !important;
+    box-shadow: 0 3px 14px rgba(15, 23, 42, 0.06) !important;
+  }
+
+  .star-gold {
+    color: #f59e0b !important;
+    filter: drop-shadow(0 1px 2px rgba(245, 158, 11, 0.45)) !important;
+  }
+
+  .behance-reply-minimal-row {
+    background: #f8fafc !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 10px !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03) !important;
+  }
+
+  /* 9. Tech Trust Chips & Categories on Mobile */
+  .project-trust-chip {
+    background: #ffffff !important;
+    border: 1.5px solid #e2e8f0 !important;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.05) !important;
+  }
+
+  .project-trust-chip.active {
+    border-color: #0057ff !important;
+    box-shadow: 0 3px 12px rgba(0, 87, 255, 0.25) !important;
+  }
+
+  .coursera-mobile-filter-btn {
+    background: linear-gradient(135deg, #eff6ff 0%, #f0f7ff 100%) !important;
+    border: 1.5px solid #bfdbfe !important;
+    color: #0057ff !important;
+    border-radius: 9999px !important;
+    font-weight: 750 !important;
+    box-shadow: 0 2px 10px rgba(0, 87, 255, 0.08) !important;
+  }
+
+  .behance-search-input {
+    background: #f0f7ff !important;
+    border: 1.5px solid #bfdbfe !important;
+    border-radius: 9999px !important;
+    color: #0f172a !important;
+    font-weight: 500 !important;
+    height: 42px !important;
+    box-shadow: 0 2px 8px rgba(0, 87, 255, 0.04) !important;
+  }
+
+  .behance-search-input:focus {
+    background: #ffffff !important;
+    border-color: #0057ff !important;
+    box-shadow: 0 0 0 3.5px rgba(0, 87, 255, 0.15), 0 2px 10px rgba(0, 87, 255, 0.08) !important;
+  }
+
+  .behance-search-icon {
+    color: #0057ff !important;
+    font-size: 14px !important;
+  }
+
+  .behance-sort-select {
+    background: #f0f7ff !important;
+    border: 1.5px solid #bfdbfe !important;
+    border-radius: 9999px !important;
+    color: #0057ff !important;
+    font-weight: 700 !important;
+    height: 42px !important;
+    box-shadow: 0 2px 6px rgba(0, 87, 255, 0.04) !important;
+  }
+
+  .behance-cat-chip {
+    background: #ffffff !important;
+    border: 1.5px solid #e2e8f0 !important;
+    border-radius: 9999px !important;
+    color: #1e293b !important;
+    font-weight: 650 !important;
+    padding: 0 16px !important;
+    height: 38px !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04) !important;
+  }
+
+  .behance-cat-chip.active {
+    background: linear-gradient(135deg, #0066ff 0%, #004fe6 100%) !important;
+    color: #ffffff !important;
+    border-color: #0057ff !important;
+    border-radius: 9999px !important;
+    box-shadow: 0 4px 14px rgba(0, 87, 255, 0.35) !important;
+  }
+
+  .behance-sidebar-pill-btn {
+    background: #ffffff !important;
+    border: 1.5px solid #cbd5e1 !important;
+    color: #090d16 !important;
+    font-weight: 750 !important;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.06) !important;
+  }
+}
+
+/* ==========================================================================
+   BEHANCE HIRE FREELANCERS BROWSE GRID FORMAT (behance.net/hire/browse)
+   ========================================================================== */
+.bhire-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  width: 100%;
+}
+
+.bhire-card {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+  text-align: left;
+}
+
+.bhire-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 14px 32px -8px rgba(15, 23, 42, 0.12);
+  transform: translateY(-3px);
+}
+
+/* Top 3-Shot Portfolio Collage */
+.bhire-collage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.85fr 1fr;
+  gap: 3px;
+  height: 196px;
+  background: #ffffff;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.bhire-collage-main,
+.bhire-collage-sub {
+  position: relative;
+  overflow: hidden;
+  background: #f1f5f9;
+}
+
+.bhire-collage-side {
+  display: grid;
+  grid-template-rows: 1fr 1fr;
+  gap: 3px;
+  height: 100%;
+}
+
+.bhire-collage-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.bhire-collage:hover .bhire-collage-img {
+  transform: scale(1.04);
+}
+
+.bhire-availability-pill {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  background: rgba(15, 23, 42, 0.76);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.bhire-avail-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.3);
+}
+
+.bhire-category-pill {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #0f172a;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14);
+  pointer-events: none;
+}
+
+/* Card Body & Overlapping Avatar */
+.bhire-card-body {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 0 18px 18px 18px;
+  gap: 12px;
+}
+
+.bhire-avatar-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: -26px;
+  position: relative;
+  z-index: 2;
+}
+
+.bhire-avatar-ring {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  background: #ffffff;
+  overflow: hidden;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.12);
+}
+
+.bhire-avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bhire-reviews-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 9999px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #0f172a;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.bhire-reviews-badge:hover {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+  color: #0057ff;
+}
+
+.bhire-star-icon {
+  color: #f59e0b;
+  font-size: 11px;
+}
+
+.bhire-reviews-muted {
+  color: #64748b;
+  font-weight: 600;
+}
+
+.bhire-identity {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.bhire-title-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.bhire-name {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  font-size: 17px;
+  font-weight: 800;
+  color: #191919;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.bhire-pro-badge {
+  background: #0057ff;
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+}
+
+.bhire-ext-link {
+  color: #94a3b8;
+  font-size: 11.5px;
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.15s ease;
+}
+
+.bhire-ext-link:hover {
+  color: #0057ff;
+}
+
+.bhire-role {
+  margin: 0;
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: #334155;
+  line-height: 1.38;
+}
+
+.bhire-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: #64748b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.bhire-loc-icon {
+  font-size: 11px;
+  color: #94a3b8;
+  flex-shrink: 0;
+}
+
+.bhire-desc {
+  margin: 0;
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #475569;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.bhire-tags-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: auto;
+}
+
+.bhire-tag-pill {
+  font-family: 'Inter', sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #334155;
+  background: #f4f6f8;
+  border: 1px solid #e5e7eb;
+  padding: 4px 10px;
+  border-radius: 9999px;
+}
+
+.bhire-tag-more {
+  color: #0057ff;
+  background: #eff6ff;
+  border-color: #dbeafe;
+}
+
+/* Footer Action Row */
+.bhire-card-footer {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding-top: 12px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.bhire-btn-hire {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 38px;
+  border-radius: 9999px;
+  background: #0057ff;
+  color: #ffffff !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background 0.16s ease, transform 0.16s ease;
+}
+
+.bhire-btn-hire:hover {
+  background: #0046d1;
+  transform: translateY(-1px);
+}
+
+.bhire-btn-case {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 38px;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #191919;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  border: 1.5px solid #d1d5db;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+
+.bhire-btn-case:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 1080px) {
+  .bhire-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+@media (max-width: 680px) {
+  .bhire-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .bhire-collage {
+    height: 185px;
+  }
+}
+
+/* ==========================================================================
+   BOTTOM BEHANCE-STYLE CAPABILITIES DIRECTORY & DUAL CLIENT CTA CARDS
+   ========================================================================== */
+.bhire-bottom-directory {
+  margin-top: 36px;
+  padding: 32px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 28px;
+  align-items: start;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+}
+
+.bhire-directory-cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.bhire-dir-heading {
+  margin: 0 0 12px 0;
+  font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  font-size: 13.5px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.01em;
+}
+
+.bhire-dir-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.bhire-dir-list li button {
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 12.8px;
+  font-weight: 500;
+  color: #475569;
+  cursor: pointer;
+  line-height: 1.4;
+  transition: color 0.15s ease;
+}
+
+.bhire-dir-list li button:hover {
+  color: #0057ff;
+  text-decoration: underline;
+}
+
+.bhire-directory-ctas {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bhire-dir-cta-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.bhire-dir-cta-title {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.bhire-dir-cta-desc {
+  margin: 0;
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: #475569;
+}
+
+.bhire-dir-cta-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 4px;
+  height: 36px;
+  padding: 0 18px;
+  border-radius: 9999px;
+  background: #0057ff;
+  color: #ffffff !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 87, 255, 0.22);
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.bhire-dir-cta-btn:hover {
+  background: #0046d1;
+  transform: translateY(-1px);
+}
+
+@media (max-width: 1080px) {
+  .bhire-bottom-directory {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+}
+
+@media (max-width: 680px) {
+  .bhire-bottom-directory {
+    padding: 18px;
+    gap: 20px;
+  }
+
+  .bhire-directory-cols {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .bhire-dir-cta-btn {
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
+   SHORT COMPACT EXECUTIVE SHOWCASE CARDS (DIFFERENT MODERN STYLE)
+   ========================================================================== */
+.compact-cards-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.compact-project-card {
+  display: grid;
+  grid-template-columns: 248px 1fr;
+  gap: 20px;
+  align-items: stretch;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 2px 10px -4px rgba(15, 23, 42, 0.05);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+  box-sizing: border-box;
+  width: 100%;
+  text-align: left;
+}
+
+.compact-project-card:hover {
+  border-color: #bfdbfe;
+  box-shadow: 0 10px 26px -8px rgba(0, 87, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+/* Left Compact Preview Media */
+.compact-card-media {
+  position: relative;
+  width: 100%;
+  min-height: 162px;
+  height: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #0f172a;
+  border: 1px solid #e2e8f0;
+  cursor: pointer;
+}
+
+.compact-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.compact-card-media:hover .compact-card-img {
+  transform: scale(1.04);
+}
+
+.compact-live-badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3.5px 9px;
+  border-radius: 9999px;
+  background: rgba(15, 23, 42, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  pointer-events: none;
+}
+
+.compact-live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 2px rgba(34, 197, 94, 0.32);
+}
+
+.compact-cat-badge {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  padding: 3.5px 9px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.94);
+  color: #0f172a;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 10.5px;
+  font-weight: 750;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.14);
+  pointer-events: none;
+}
+
+/* Right Compact Body */
+.compact-card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  min-width: 0;
+}
+
+.compact-card-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.compact-brand-left {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+  flex: 1;
+}
+
+.compact-avatar {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  object-fit: cover;
+  display: block;
+}
+
+.compact-title-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.compact-name-line {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.compact-name {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+  font-size: 16px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.compact-pro-tag {
+  background: #0057ff;
+  color: #ffffff;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 2px 5.5px;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+  line-height: 1.1;
+}
+
+.compact-region-tag {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 10.5px;
+  font-weight: 700;
+  color: #475569;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  padding: 2px 8px;
+  border-radius: 9999px;
+}
+
+.compact-role {
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #475569;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.compact-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.compact-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 9999px;
+  background: #0057ff;
+  color: #ffffff !important;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.compact-btn-primary:hover {
+  background: #0046d1;
+  transform: translateY(-1px);
+}
+
+.compact-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 13px;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #0f172a;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  border: 1px solid #cbd5e1;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.compact-btn-outline:hover {
+  background: #f8fafc;
+  border-color: #94a3b8;
+  transform: translateY(-1px);
+}
+
+.compact-summary {
+  margin: 0;
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #334155;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.compact-impact-line {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  color: #1e40af;
+  line-height: 1.35;
+}
+
+.compact-impact-icon {
+  color: #0057ff;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.compact-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #f1f5f9;
+  flex-wrap: wrap;
+}
+
+.compact-tech-list {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.compact-tech-chip {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: #334155;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 3px 9px;
+  border-radius: 9999px;
+}
+
+.compact-tech-more {
+  background: #eff6ff;
+  color: #0057ff;
+  border-color: #dbeafe;
+  font-weight: 700;
+}
+
+.compact-reviews-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 11px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  cursor: pointer;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 11.5px;
+  transition: all 0.15s ease;
+}
+
+.compact-reviews-btn:hover {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.compact-star {
+  color: #f59e0b;
+  font-size: 11px;
+}
+
+.compact-score {
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.compact-review-label {
+  font-weight: 650;
+  color: #0057ff;
+}
+
+/* Responsive Compact Cards */
+@media (max-width: 1120px) {
+  .compact-project-card {
+    grid-template-columns: 210px 1fr;
+    gap: 16px;
+  }
+
+  .compact-card-top {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .compact-project-card {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    padding: 14px;
+    border-radius: 14px;
+  }
+
+  .compact-card-media {
+    min-height: 170px;
+    height: 170px;
+  }
+
+  .compact-role {
+    white-space: normal;
+  }
+
+  .compact-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+
+  .compact-btn-primary,
+  .compact-btn-outline {
+    width: 100%;
+    height: 38px;
+  }
+}
+
+/* Full Logo Zoom Lightbox Modal */
+.behance-logo-zoom-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 9999;
+}
+
+.behance-logo-zoom-card {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.32);
+  border: 1px solid #e2e8f0;
+}
+
+.behance-logo-zoom-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  background: rgba(255, 255, 255, 0.92);
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.behance-logo-zoom-close:hover {
+  transform: scale(1.06);
+  background: #ffffff;
+}
+
+.behance-logo-zoom-stage {
+  width: 100%;
+  min-height: 240px;
+  max-height: 320px;
+  padding: 28px 24px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.behance-logo-zoom-img {
+  max-width: 100%;
+  max-height: 240px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.behance-logo-zoom-footer {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.behance-logo-zoom-title {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.behance-logo-zoom-sub {
+  margin: 3px 0 0 0;
+  font-size: 0.82rem;
+  color: #64748b;
+  word-break: break-word;
+}
+
+.behance-logo-zoom-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: #0057ff;
+  color: #ffffff;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.behance-logo-zoom-link:hover {
+  background: #0046d5;
+}
+
+/* Mobile Screens Only (<= 768px): One-by-One Word Gap & Clean Alignment (No Laptop Changes) */
+@media (max-width: 768px) {
+  .coursera-search-hero {
+    padding: 20px 16px 18px 16px;
+  }
+
+  .hero-title-mobile,
+  .coursera-search-hero-title {
+    letter-spacing: 0.012em !important;
+    word-spacing: 0.12em !important;
+    line-height: 1.42 !important;
+    text-align: left !important;
+  }
+
+  .coursera-dev-label,
+  .coursera-dev-name,
+  .coursera-google-plus-badge {
+    letter-spacing: 0.01em;
+    word-spacing: 0.1em;
+  }
+
+  .coursera-search-hero-sub {
+    letter-spacing: 0.012em;
+    word-spacing: 0.12em;
+    line-height: 1.72;
+    text-align: left;
+  }
+
+  .coursera-tags-label,
+  .coursera-tag-pill {
+    letter-spacing: 0.012em;
+    word-spacing: 0.1em;
+  }
+
+  .coursera-mobile-filter-btn {
+    display: none !important;
+  }
+
+  .behance-sticky-toolbar-wrapper {
+    padding: 16px 14px 12px 14px;
+  }
+
+  .behance-toolbar-title {
+    letter-spacing: 0.012em;
+    word-spacing: 0.12em;
+    line-height: 1.4;
+  }
+
+  .behance-sort-wrap {
+    align-items: center;
+    gap: 10px;
+  }
+
+  .behance-sort-label,
+  .behance-sort-select,
+  .behance-cat-pill,
+  .behance-cat-chip {
+    letter-spacing: 0.01em;
+    word-spacing: 0.1em;
+  }
+
+  .coursera-search-layout-wrap,
+  .coursera-results-main {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow-x: hidden;
+  }
+
+  .behance-project-cards-list {
+    gap: 18px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .behance-project-card {
+    padding: 20px 16px !important;
+    border-radius: 16px !important;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .behance-card-header {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding-bottom: 16px;
+    margin-bottom: 2px;
+    border-bottom: 1px solid #f1f5f9;
+    width: 100%;
+  }
+
+  .behance-header-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    width: 100%;
+    min-width: 0;
+  }
+
+  .behance-avatar-wrap {
+    width: 112px;
+    height: 62px;
+    min-width: 112px;
+    margin: 0;
+  }
+
+  .behance-identity {
+    width: 100%;
+    min-width: 0;
+    gap: 6px;
+    text-align: left;
+  }
+
+  .behance-name-row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px 8px;
+    width: 100%;
+  }
+
+  .behance-project-name {
+    font-size: 1.24rem !important;
+    letter-spacing: 0.012em !important;
+    word-spacing: 0.12em !important;
+    line-height: 1.38 !important;
+  }
+
+  .behance-specialty-pill {
+    font-size: 11.5px !important;
+    letter-spacing: 0.015em;
+    word-spacing: 0.08em;
+  }
+
+  .behance-role-text {
+    font-size: 14px !important;
+    letter-spacing: 0.012em;
+    word-spacing: 0.12em;
+    line-height: 1.56;
+    margin-top: 2px;
+    width: 100%;
+  }
+
+  .behance-location-text {
+    font-size: 13.5px !important;
+    letter-spacing: 0.01em;
+    word-spacing: 0.1em;
+    line-height: 1.48;
+    width: 100%;
+  }
+
+  .behance-header-actions {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 10px !important;
+    align-items: center;
+    width: 100%;
+  }
+
+  .behance-header-actions.single-action {
+    grid-template-columns: 1fr !important;
+  }
+
+  .behance-btn-primary,
+  .behance-btn-save,
+  .behance-btn-live,
+  .behance-btn-secondary {
+    width: 100%;
+    height: 42px;
+    font-size: 13.5px !important;
+    letter-spacing: 0.012em;
+    word-spacing: 0.1em;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .behance-section {
+    margin-top: 18px;
+  }
+
+  .behance-section-title {
+    font-size: 15px !important;
+    letter-spacing: 0.012em !important;
+    word-spacing: 0.12em !important;
+    margin: 0 0 10px 0 !important;
+  }
+
+  .behance-experience-list {
+    gap: 10px;
+  }
+
+  .behance-exp-line,
+  .behance-edu-line {
+    font-size: 14.5px !important;
+    letter-spacing: 0.012em;
+    word-spacing: 0.13em;
+    line-height: 1.78;
+    padding-left: 2px;
+  }
+
+  .behance-skills-row {
+    gap: 9px;
+    margin-top: 18px;
+  }
+
+  .behance-skill-pill {
+    font-size: 13px !important;
+    letter-spacing: 0.012em;
+    word-spacing: 0.1em;
+    padding: 6px 13px;
+  }
+
+  .behance-work-section {
+    margin-top: 18px;
+    padding-top: 16px;
+  }
+
+  .behance-work-grid {
+    gap: 12px;
+  }
+
+  .behance-completed-jobs-strip {
+    gap: 10px;
+    align-items: center;
+  }
+
+  .behance-jobs-text {
+    font-size: 14px !important;
+    letter-spacing: 0.01em;
+    word-spacing: 0.1em;
+    line-height: 1.5;
+  }
+
+  .behance-drawer-title,
+  .behance-drawer-role-tag,
+  .behance-drawer-subtitle,
+  .behance-drawer-exp-item,
+  .behance-review-text {
+    letter-spacing: 0.01em;
+    word-spacing: 0.11em;
+    line-height: 1.68;
+  }
+}
+
+/* Project Box Admin Trigger, Active Bar & Card Quick Actions */
+.behance-admin-trigger-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.behance-admin-trigger-btn:hover {
+  border-color: #0057ff;
+  color: #0057ff;
+}
+
+.behance-admin-trigger-btn.active {
+  background: #eff6ff;
+  border-color: #0057ff;
+  color: #0057ff;
+}
+
+.behance-admin-active-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 12px 16px;
+  margin-bottom: 18px;
+  border-radius: 14px;
+  background: #eff6ff;
+  border: 1.5px solid #bfdbfe;
+}
+
+.behance-admin-bar-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.behance-admin-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #0057ff;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.behance-admin-count {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+.behance-admin-bar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.behance-admin-add-btn,
+.behance-admin-manage-btn,
+.behance-admin-logout-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+}
+
+.behance-admin-add-btn {
+  background: #0057ff;
+  color: #ffffff;
+}
+
+.behance-admin-manage-btn {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+}
+
+.behance-admin-logout-btn {
+  background: #ffffff;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+}
+
+.behance-card-admin-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.behance-card-admin-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.15s ease;
+}
+
+.behance-card-admin-btn.edit {
+  color: #0057ff;
+  border-color: #bfdbfe;
+  background: #eff6ff;
+}
+
+.behance-card-admin-btn.delete {
+  color: #dc2626;
+  border-color: #fecaca;
+  background: #fef2f2;
+}
+
+@media (max-width: 768px) {
+  .behance-admin-active-bar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .behance-card-admin-actions {
+    grid-column: span 2;
+    justify-content: flex-end;
+  }
+}
+
+/* HD Work Showcase Lightbox Modal */
+.behance-work-lightbox-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(9, 13, 22, 0.82);
+  backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 99999;
+}
+
+.behance-work-lightbox-card {
+  width: 100%;
+  max-width: 960px;
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.42);
+  display: flex;
+  flex-direction: column;
+}
+
+.behance-work-lightbox-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 14px 20px;
+  border-bottom: 1px solid #e2e8f0;
+  background: #f8fafc;
+}
+
+.behance-work-lightbox-title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  min-width: 0;
+}
+
+.behance-work-lightbox-tag {
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #eff6ff;
+  color: #0057ff;
+  border: 1px solid #bfdbfe;
+  white-space: nowrap;
+}
+
+.behance-work-lightbox-title {
+  margin: 0;
+  font-size: 0.96rem;
+  font-weight: 750;
+  color: #0f172a;
+}
+
+.behance-work-lightbox-close {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.behance-work-lightbox-stage {
+  position: relative;
+  background: #0b1120;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  min-height: 280px;
+  max-height: 70vh;
+}
+
+.behance-work-lightbox-img {
+  max-width: 100%;
+  max-height: 64vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  image-rendering: auto;
+  border-radius: 12px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.42);
+}
+
+.behance-work-lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(15, 23, 42, 0.72);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.behance-work-lightbox-nav:hover {
+  background: #0057ff;
+}
+
+.behance-work-lightbox-nav.prev { left: 16px; }
+.behance-work-lightbox-nav.next { right: 16px; }
+
+.behance-work-lightbox-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 20px;
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+  flex-wrap: wrap;
+}
+
+.behance-work-lightbox-counter {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.behance-work-lightbox-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 640px) {
+  .behance-work-lightbox-backdrop {
+    padding: 10px;
+  }
+
+  .behance-work-lightbox-stage {
+    padding: 10px;
+  }
+
+  .behance-work-lightbox-nav {
+    width: 34px;
+    height: 34px;
+  }
+}
+
+/* ==========================================================================
+   ULTRA-HD PURE BLACK TYPOGRAPHY — PROJECT.JSX PAGE
+   ========================================================================== */
+.coursera-page-bg {
+  color: #000000;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+.coursera-page-bg .coursera-search-hero-title,
+.coursera-page-bg .coursera-search-hero-sub,
+.coursera-page-bg .coursera-dev-label,
+.coursera-page-bg .coursera-dev-name,
+.coursera-page-bg .coursera-breadcrumb,
+.coursera-page-bg .coursera-breadcrumb a,
+.coursera-page-bg .coursera-bc-active,
+.coursera-page-bg .coursera-results-count,
+.coursera-page-bg .coursera-sort-label,
+.coursera-page-bg .coursera-sort-select,
+.coursera-page-bg .behance-sidebar-heading,
+.coursera-page-bg .behance-sidebar-cat-header,
+.coursera-page-bg .behance-cat-radio-label,
+.coursera-page-bg .behance-cat-radio-text,
+.coursera-page-bg .behance-project-name,
+.coursera-page-bg .behance-role-text,
+.coursera-page-bg .behance-location-text,
+.coursera-page-bg .behance-section-title,
+.coursera-page-bg .behance-exp-line,
+.coursera-page-bg .behance-edu-line,
+.coursera-page-bg .behance-muted-paren,
+.coursera-page-bg .behance-skill-pill,
+.coursera-page-bg .behance-reviews-count-text,
+.coursera-page-bg .behance-reviews-link,
+.coursera-page-bg .behance-card-footer-text,
+.coursera-page-bg .coursera-filter-chip:not(.active) {
+  color: #000000 !important;
+}
+
+.coursera-page-bg .behance-project-name,
+.coursera-page-bg .behance-section-title,
+.coursera-page-bg .behance-sidebar-heading {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+.coursera-page-bg .behance-exp-line,
+.coursera-page-bg .behance-edu-line,
+.coursera-page-bg .behance-role-text,
+.coursera-page-bg .behance-location-text,
+.coursera-page-bg .behance-muted-paren,
+.coursera-page-bg .behance-skill-pill {
+  font-weight: 500;
+}

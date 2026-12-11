@@ -1,0 +1,723 @@
+/* ==========================================================================
+   AUTONOMOUS AI & AGENTIC SYSTEMS PAGE STYLES
+   Exact Meta Festive / Insights Centre Layout with Pure Animated White-Box Logo Showcase
+   ========================================================================== */
+
+:root {
+  --ai-primary: #0064e0;
+  --ai-primary-hover: #0052b8;
+  --ai-dark: #0f172a;
+  --ai-text: #1e293b;
+  --ai-muted: #64748b;
+  --ai-border: #e2e8f0;
+  --ai-border-light: #f1f5f9;
+  --ai-radius-sm: 8px;
+  --ai-radius-md: 14px;
+  --ai-radius-lg: 20px;
+  --ai-radius-pill: 9999px;
+  --ai-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --ai-transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ai-page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: var(--ai-text);
+  font-family: var(--ai-font);
+  overflow-x: hidden;
+  padding-top: 80px;
+}
+
+.ai-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.ai-eyebrow {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+/* ==========================================================================
+   1. HERO SECTION (Meta Festive Insights Centre Style)
+   ========================================================================== */
+.ai-hero-section {
+  padding: 40px 0 60px;
+  background: #ffffff;
+}
+
+.ai-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.ai-hero-content {
+  max-width: 540px;
+}
+
+.ai-hero-title {
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.ai-hero-description {
+  font-size: 19.5px;
+  line-height: 1.7;
+  color: #475569;
+  margin-bottom: 28px;
+}
+
+.ai-hero-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ai-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 28px;
+  background-color: var(--ai-primary);
+  color: #ffffff !important;
+  font-size: 14.5px;
+  font-weight: 600;
+  border-radius: var(--ai-radius-pill);
+  text-decoration: none;
+  transition: var(--ai-transition);
+  box-shadow: 0 4px 14px rgba(0, 100, 224, 0.25);
+  border: none;
+  cursor: pointer;
+}
+
+.ai-btn-primary:hover {
+  background-color: var(--ai-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 100, 224, 0.35);
+}
+
+.ai-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 24px;
+  background-color: transparent;
+  color: var(--ai-dark) !important;
+  font-size: 14.5px;
+  font-weight: 600;
+  border-radius: var(--ai-radius-pill);
+  text-decoration: none;
+  transition: var(--ai-transition);
+  border: 1.5px solid var(--ai-border);
+  cursor: pointer;
+}
+
+.ai-btn-outline:hover {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+/* ── Hero Right: Animated Pure White-Box Logo Constellation (NO WORDS, ONLY LOGOS) ── */
+.ai-hero-visual-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  min-height: 330px;
+  background: #ffffff;
+  border-radius: var(--ai-radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.09);
+  border: 1.5px solid #e2e8f0;
+}
+
+.ai-visual-glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(16, 163, 127, 0.12) 0%, rgba(204, 120, 92, 0.09) 40%, rgba(0, 100, 224, 0.08) 70%, transparent 85%);
+  filter: blur(44px);
+  pointer-events: none;
+  animation: aiAuraPulse 6s ease-in-out infinite alternate;
+}
+
+@keyframes aiAuraPulse {
+  0% { transform: scale(0.92) translate(-10px, -10px); opacity: 0.7; }
+  100% { transform: scale(1.15) translate(15px, 15px); opacity: 1; }
+}
+
+.ai-visual-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+}
+
+/* Center Cluster - Pure White Cards for Core AI Models (NO TEXT) */
+.ai-visual-center-cluster {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 32px;
+  z-index: 3;
+}
+
+.ai-core-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 104px;
+  height: 104px;
+  border-radius: 26px;
+  background: #ffffff;
+  border: 1.5px solid #edf2f7;
+  box-shadow: 0 10px 25px -4px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.ai-core-logo:hover {
+  transform: scale(1.14) translateY(-4px);
+}
+
+.ai-core-logo.openai {
+  color: #10a37f;
+  animation: aiFloatSlow 4s ease-in-out infinite;
+}
+.ai-core-logo.openai:hover {
+  border-color: #10a37f;
+  box-shadow: 0 16px 36px rgba(16, 163, 127, 0.3);
+}
+
+.ai-core-logo.claude {
+  color: #cc785c;
+  animation: aiFloatReverse 4.5s ease-in-out infinite;
+}
+.ai-core-logo.claude:hover {
+  border-color: #cc785c;
+  box-shadow: 0 16px 36px rgba(204, 120, 92, 0.3);
+}
+
+.ai-core-logo.langchain {
+  color: #1c3c3c;
+  animation: aiFloatSlow 4.2s ease-in-out infinite 0.5s;
+}
+.ai-core-logo.langchain:hover {
+  border-color: #2b7a78;
+  box-shadow: 0 16px 36px rgba(43, 122, 120, 0.3);
+}
+
+.ai-core-logo svg {
+  font-size: 58px;
+}
+
+/* Orbiting Pure Satellite Logos (Circular White Badges, NO TEXT) */
+.ai-satellite-logo {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid #edf2f7;
+  z-index: 2;
+  box-shadow: 0 8px 20px -4px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.ai-satellite-logo:hover {
+  transform: scale(1.18) translateY(-3px);
+  box-shadow: 0 12px 28px -4px rgba(15, 23, 42, 0.16);
+  border-color: #cbd5e1;
+}
+
+.ai-satellite-logo.python {
+  top: 26px;
+  left: 32px;
+  color: #3776ab;
+  animation: aiFloatOrbit1 5s ease-in-out infinite;
+}
+.ai-satellite-logo.python svg { font-size: 28px; }
+
+.ai-satellite-logo.pinecone {
+  top: 26px;
+  right: 32px;
+  color: #000000;
+  animation: aiFloatOrbit2 5.5s ease-in-out infinite;
+}
+.ai-satellite-logo.pinecone svg { font-size: 26px; }
+
+.ai-satellite-logo.whatsapp {
+  bottom: 26px;
+  left: 32px;
+  color: #25d366;
+  animation: aiFloatOrbit2 5.2s ease-in-out infinite 0.7s;
+}
+.ai-satellite-logo.whatsapp svg { font-size: 26px; }
+
+.ai-satellite-logo.huggingface {
+  bottom: 26px;
+  right: 32px;
+  color: #ffcc4d;
+  animation: aiFloatOrbit1 5.8s ease-in-out infinite 0.3s;
+}
+.ai-satellite-logo.huggingface svg { font-size: 28px; }
+
+.ai-satellite-logo.pytorch {
+  top: 50%;
+  left: 18px;
+  transform: translateY(-50%);
+  color: #ee4c2c;
+  animation: aiFloatSlow 4.6s ease-in-out infinite 0.4s;
+}
+.ai-satellite-logo.pytorch svg { font-size: 26px; }
+
+.ai-satellite-logo.meta {
+  top: 50%;
+  right: 18px;
+  transform: translateY(-50%);
+  color: #0064e0;
+  animation: aiFloatReverse 4.8s ease-in-out infinite 0.6s;
+}
+.ai-satellite-logo.meta svg { font-size: 26px; }
+
+/* Floating Keyframes */
+@keyframes aiFloatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes aiFloatReverse {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(7px); }
+}
+
+@keyframes aiFloatOrbit1 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-6px, -8px); }
+}
+
+@keyframes aiFloatOrbit2 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(8px, -6px); }
+}
+
+/* ==========================================================================
+   2. SECTION 2: 2 CARDS ("Discover the festive reports." -> Discover AI Blueprints)
+   ========================================================================== */
+.ai-two-cards-section {
+  padding: 60px 0 70px;
+  background-color: #ffffff;
+  border-top: 1px solid var(--ai-border-light);
+}
+
+.ai-section-heading {
+  font-size: 23px;
+  line-height: 1.35;
+  font-weight: 750;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+  margin-bottom: 28px;
+}
+
+.ai-two-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.ai-two-card-item {
+  background: #ffffff;
+  border: 1.5px solid var(--ai-border);
+  border-radius: var(--ai-radius-lg);
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: var(--ai-transition);
+  text-decoration: none;
+  color: var(--ai-text);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+}
+
+.ai-two-card-item:hover {
+  transform: translateY(-4px);
+  border-color: #cbd5e1;
+  box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.08);
+}
+
+.ai-card-top-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+
+.ai-card-top-icon.langgraph { color: #2b7a78; background: #e6f7f6; }
+.ai-card-top-icon.rag { color: #0064e0; background: #edf5ff; }
+
+.ai-card-title {
+  font-size: 18px;
+  font-weight: 750;
+  color: #0f172a;
+  line-height: 1.38;
+  margin-bottom: 12px;
+}
+
+.ai-card-desc {
+  font-size: 17px;
+  line-height: 1.7;
+  color: #475569;
+  margin-bottom: 24px;
+  flex-grow: 1;
+}
+
+.ai-card-link-bottom {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14.5px;
+  font-weight: 650;
+  color: var(--ai-primary);
+  transition: color 0.2s ease;
+}
+
+.ai-two-card-item:hover .ai-card-link-bottom {
+  color: var(--ai-primary-hover);
+}
+
+/* ==========================================================================
+   3. SECTION 3: WORKFLOW CANVAS ("Plan for festive season now.")
+   ========================================================================== */
+.ai-workflow-section {
+  padding: 60px 0 70px;
+  background: #f8fafc;
+  border-top: 1px solid var(--ai-border-light);
+  border-bottom: 1px solid var(--ai-border-light);
+}
+
+.ai-workflow-canvas {
+  background: #ffffff;
+  border: 1.5px solid var(--ai-border);
+  border-radius: var(--ai-radius-lg);
+  padding: 40px 32px;
+  box-shadow: 0 12px 32px -8px rgba(0, 0, 0, 0.05);
+}
+
+.ai-pipeline-track {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  position: relative;
+}
+
+.ai-step-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: var(--ai-radius-md);
+  padding: 22px 20px;
+  position: relative;
+  transition: var(--ai-transition);
+}
+
+.ai-step-box:hover {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+
+.ai-step-number {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 750;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ai-primary);
+  margin-bottom: 8px;
+}
+
+.ai-step-title {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.ai-step-desc {
+  font-size: 15px;
+  line-height: 1.62;
+  color: #64748b;
+  margin: 0;
+}
+
+/* ==========================================================================
+   4. SECTION 4: 4 GUIDES CARDS ("Get the Festive Season Guides.")
+   ========================================================================== */
+.ai-guides-section {
+  padding: 70px 0;
+  background-color: #ffffff;
+}
+
+.ai-guides-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.ai-guide-card {
+  background: #ffffff;
+  border: 1px solid var(--ai-border);
+  border-radius: var(--ai-radius-md);
+  padding: 28px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: var(--ai-transition);
+  text-decoration: none;
+  color: var(--ai-text);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+}
+
+.ai-guide-card:hover {
+  transform: translateY(-3px);
+  border-color: #cbd5e1;
+  box-shadow: 0 12px 28px -6px rgba(0, 0, 0, 0.07);
+}
+
+.ai-guide-title {
+  font-size: 16px;
+  font-weight: 750;
+  color: #0f172a;
+  line-height: 1.35;
+  margin-bottom: 10px;
+}
+
+.ai-guide-desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: #475569;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.ai-guide-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14.5px;
+  font-weight: 650;
+  color: var(--ai-primary);
+}
+
+/* ==========================================================================
+   5. SECTION 5: SPLIT BANNER ("Read the report.")
+   ========================================================================== */
+.ai-split-section {
+  padding: 60px 0 70px;
+  background: #ffffff;
+  border-top: 1px solid var(--ai-border-light);
+}
+
+.ai-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.ai-split-content {
+  max-width: 500px;
+}
+
+.ai-split-title {
+  font-size: 24px;
+  line-height: 1.32;
+  font-weight: 750;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+  margin-bottom: 14px;
+}
+
+.ai-split-desc {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #475569;
+  margin-bottom: 24px;
+}
+
+/* Pure White Box Logo Display for Split Right */
+.ai-split-logo-canvas {
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  background: #ffffff;
+  border-radius: var(--ai-radius-lg);
+  border: 1.5px solid var(--ai-border);
+  box-shadow: 0 16px 40px -10px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   6. SECTION 6: RELATED CONTENT (3x2 Grid)
+   ========================================================================== */
+.ai-related-section {
+  padding: 60px 0 90px;
+  background-color: #ffffff;
+  border-top: 1px solid var(--ai-border-light);
+}
+
+.ai-related-grid-3x2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 36px;
+  row-gap: 18px;
+}
+
+.ai-related-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+  border-bottom: 1px solid #e2e8f0;
+  text-decoration: none;
+  color: #0f172a;
+  transition: border-color 0.2s ease;
+}
+
+.ai-related-item:hover {
+  border-color: var(--ai-primary);
+}
+
+.ai-related-item-text {
+  font-size: 16.5px;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.45;
+  transition: color 0.2s ease;
+}
+
+.ai-related-item:hover .ai-related-item-text {
+  color: var(--ai-primary);
+}
+
+.ai-related-item-arrow {
+  color: #64748b;
+  font-size: 13.5px;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.ai-related-item:hover .ai-related-item-arrow {
+  color: var(--ai-primary);
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .ai-hero-grid,
+  .ai-two-cards-grid,
+  .ai-split-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .ai-pipeline-track {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ai-guides-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ai-related-grid-3x2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .ai-page-wrapper {
+    padding-top: 60px;
+  }
+
+  .ai-container {
+    padding: 0 20px;
+  }
+
+  .ai-hero-title {
+    font-size: 23px;
+  }
+
+  .ai-hero-description {
+    font-size: 15.5px;
+  }
+
+  .ai-section-heading {
+    font-size: 20px;
+  }
+
+  .ai-pipeline-track {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-guides-grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-related-grid-3x2 {
+    grid-template-columns: 1fr;
+  }
+
+  .ai-core-logo {
+    width: 76px;
+    height: 76px;
+  }
+
+  .ai-core-logo svg {
+    font-size: 38px;
+  }
+
+  .ai-satellite-logo {
+    width: 46px;
+    height: 46px;
+  }
+
+  .ai-satellite-logo svg {
+    font-size: 22px;
+  }
+}

@@ -1,0 +1,623 @@
+/* ==========================================================================
+   COURSERA 2-PROMO BANNER (PERFECT ALIGNMENT & SYMMETRY)
+   ========================================================================== */
+
+.exact-coursera-dual-section {
+  width: 100%;
+  max-width: 1380px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  font-family: 'Source Sans 3', 'Open Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Dual Banners Grid (Perfect Symmetrical Split) ── */
+.exact-coursera-dual-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  width: 100%;
+  box-sizing: border-box;
+  align-items: stretch;
+}
+
+/* ── Shared Banner Card (Equal Height & Clean Alignment - Light Modern Theme) ── */
+.exact-banner-box {
+  border-radius: 20px;
+  padding: 24px 26px 24px 28px;
+  display: grid;
+  grid-template-columns: 1fr 180px;
+  gap: 16px;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 30px -6px rgba(15, 23, 42, 0.08);
+  box-sizing: border-box;
+  min-height: 180px;
+  height: 100%;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.22s ease, border-color 0.22s ease;
+  border: 1.5px solid #e2e8f0;
+}
+
+.exact-banner-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 36px -6px rgba(15, 23, 42, 0.12);
+}
+
+/* ── Banner 1: Light Sky / Blue Gradient Format ── */
+.banner-fuchsia-magenta,
+.banner-light-blue {
+  background: linear-gradient(135deg, #f0f7ff 0%, #e0f2fe 55%, #f5f3ff 100%);
+  border-color: rgba(56, 189, 248, 0.35);
+}
+
+.wave-fuchsia-top {
+  position: absolute;
+  top: -30px;
+  right: 60px;
+  width: 240px;
+  height: 180px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.25) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.wave-fuchsia-bottom {
+  position: absolute;
+  bottom: -40px;
+  left: 40px;
+  width: 280px;
+  height: 150px;
+  background: radial-gradient(circle, rgba(147, 197, 253, 0.28) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.exact-sparkle {
+  position: absolute;
+  color: #3b82f6;
+  pointer-events: none;
+}
+
+.sp-1 {
+  top: 14px;
+  right: 170px;
+  font-size: 14px;
+  animation: sparkleTwinkle 2.5s infinite ease-in-out;
+}
+
+.sp-2 {
+  bottom: 18px;
+  right: 12px;
+  font-size: 13px;
+  animation: sparkleTwinkle 2.5s infinite ease-in-out 1.2s;
+}
+
+@keyframes sparkleTwinkle {
+
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scale(0.85);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.2) rotate(15deg);
+  }
+}
+
+/* ── Banner 2: Light Lavender / Purple Slate Format ── */
+.banner-navy-blue,
+.banner-light-purple {
+  background: linear-gradient(135deg, #fbfbfe 0%, #f3e8ff 55%, #eff6ff 100%);
+  border-color: rgba(168, 85, 247, 0.3);
+}
+
+.wave-navy-top {
+  position: absolute;
+  top: -40px;
+  right: 30px;
+  width: 260px;
+  height: 190px;
+  background: radial-gradient(circle, rgba(192, 132, 252, 0.22) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.wave-navy-bottom {
+  position: absolute;
+  bottom: -30px;
+  right: 80px;
+  width: 220px;
+  height: 150px;
+  background: radial-gradient(circle, rgba(168, 85, 247, 0.18) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* ── Left Content Pane (Perfect Vertical Flow) ── */
+.exact-banner-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 8px;
+  z-index: 2;
+}
+
+.exact-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  line-height: 1;
+}
+
+.exact-logo-brand {
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.exact-badge-plus {
+  background: #0284c7;
+  color: #ffffff;
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+  font-size: 9.5px;
+  font-weight: 900;
+  padding: 2px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.04em;
+  line-height: 1;
+}
+
+.exact-teams-label {
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #64748b;
+  letter-spacing: -0.01em;
+  margin-left: 2px;
+  line-height: 1;
+}
+
+.exact-banner-title {
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+  font-size: clamp(15px, 1.35vw, 17px);
+  font-weight: 750;
+  color: #0f172a;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+
+.exact-white-btn {
+  background: #0056d2;
+  color: #ffffff !important;
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 7px 15px;
+  border-radius: 7px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  letter-spacing: -0.01em;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 12px rgba(0, 86, 210, 0.22);
+  margin-top: 4px;
+}
+
+.exact-white-btn:hover {
+  background: #0041a8;
+  color: #ffffff !important;
+  transform: translateY(-1.5px);
+  box-shadow: 0 6px 16px rgba(0, 86, 210, 0.32);
+}
+
+.banner-navy-blue .exact-white-btn,
+.banner-light-purple .exact-white-btn {
+  background: #7c3aed;
+  box-shadow: 0 4px 12px rgba(124, 58, 237, 0.22);
+}
+
+.banner-navy-blue .exact-white-btn:hover,
+.banner-light-purple .exact-white-btn:hover {
+  background: #6d28d9;
+  box-shadow: 0 6px 16px rgba(124, 58, 237, 0.32);
+}
+
+.exact-btn-arrow {
+  font-size: 10.5px;
+  transition: transform 0.2s ease;
+}
+
+.exact-white-btn:hover .exact-btn-arrow {
+  transform: translateX(3px);
+}
+
+/* ═════════════════════════════════════════════════════════════════
+   RIGHT 3D VISUAL ART COLUMN (Perfect Center Symmetrical Mockup)
+   ═════════════════════════════════════════════════════════════════ */
+.exact-banner-right {
+  position: relative;
+  width: 100%;
+  height: 125px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ── 1. Back White Browser Window ── */
+.exact-browser-window {
+  position: absolute;
+  right: 2px;
+  top: 2px;
+  width: 116px;
+  height: 104px;
+  background: #ffffff;
+  border-radius: 9px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+  padding: 5px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 1;
+  transition: transform 0.22s ease;
+}
+
+.exact-banner-box:hover .exact-browser-window {
+  transform: translateY(-2px) scale(1.02);
+}
+
+.exact-window-dots {
+  display: flex;
+  align-items: center;
+  gap: 2.5px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.d-dot {
+  width: 3.5px;
+  height: 3.5px;
+  border-radius: 50%;
+}
+
+.d-red {
+  background: #ef4444;
+}
+
+.d-yellow {
+  background: #f59e0b;
+}
+
+.d-green {
+  background: #10b981;
+}
+
+.exact-logos-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 3px;
+  align-items: center;
+  justify-items: center;
+}
+
+.exact-logo-cell {
+  width: 28px;
+  height: 24px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stanford-cell {
+  grid-column: span 2;
+  width: 100%;
+  height: 18px;
+}
+
+.stanford-logo-text {
+  font-family: 'Source Sans 3', sans-serif;
+  font-size: 7.5px;
+  font-weight: 800;
+  color: #0056d2;
+}
+
+/* Photo Mode for Right Banner */
+.window-photo-layout {
+  padding: 4px;
+}
+
+.exact-team-img-holder {
+  width: 100%;
+  height: 74px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.exact-team-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ── 2. Front Tilted Cards ── */
+.exact-tilted-card {
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 96px;
+  height: 90px;
+  border-radius: 9px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.32);
+  padding: 5px 6px;
+  box-sizing: border-box;
+  transform: rotate(-6deg);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  transition: transform 0.22s ease;
+}
+
+.card-blue-tilt {
+  background: #0056d2;
+}
+
+.card-magenta-tilt {
+  background: #d946ef;
+}
+
+.exact-banner-box:hover .exact-tilted-card {
+  transform: rotate(-3deg) translateY(-2px);
+}
+
+.exact-tilted-dots {
+  display: flex;
+  align-items: center;
+  gap: 2.5px;
+  justify-content: flex-end;
+}
+
+.exact-tilted-dots span {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.exact-tilted-core {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-bottom: 2px;
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+}
+
+.exact-strikethrough {
+  font-size: 9.5px;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: line-through;
+  font-weight: 600;
+}
+
+.exact-big-number {
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+  font-size: 19px;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.val-30 {
+  font-size: 22px;
+  font-weight: 850;
+  line-height: 0.95;
+}
+
+.exact-unit-label {
+  font-size: 9.5px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.92);
+  margin-top: 1px;
+}
+
+.label-off {
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.exact-cursor-arrow {
+  position: absolute;
+  right: -5px;
+  bottom: 20px;
+  font-size: 9px;
+  color: #0f172a;
+  transform: rotate(30deg);
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+.arrow-white {
+  color: #ffffff;
+}
+
+/* ── 3. Floating Yellow Speech Bubble ── */
+.exact-yellow-bubble {
+  position: absolute;
+  bottom: 0;
+  right: 2px;
+  background: #facc15;
+  color: #0f172a;
+  border: 1.2px solid #0f172a;
+  border-radius: 7px;
+  padding: 2px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.15;
+  z-index: 3;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+}
+
+.b-line1 {
+  font-size: 7.5px;
+  font-weight: 700;
+}
+
+.b-line2 {
+  font-size: 9px;
+  font-weight: 900;
+}
+
+.bubble-speed-lines {
+  position: absolute;
+  top: -6px;
+  right: -3px;
+  display: flex;
+  gap: 1.5px;
+}
+
+.bubble-speed-lines span {
+  width: 1.2px;
+  height: 5px;
+  background: #0f172a;
+  border-radius: 1px;
+}
+
+/* ── 4. Floating White License Pill ── */
+.exact-white-pill {
+  position: absolute;
+  bottom: 2px;
+  right: 4px;
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+  border-radius: 9999px;
+  padding: 2px 7px;
+  font-size: 8px;
+  font-weight: 700;
+  z-index: 3;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.18);
+  white-space: nowrap;
+  font-family: 'Source Sans 3', 'Open Sans', sans-serif;
+}
+
+/* ── Responsive Queries ── */
+@media (max-width: 1180px) {
+  .exact-coursera-dual-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+/* ==========================================================================
+   MOBILE MEDIA SCREEN ONLY (<= 768px): ULTRA HD CAPABILITIES DUAL BANNER
+   All word/font sizes increased, luxury porcelain styling
+   ========================================================================== */
+@media (max-width: 768px) {
+  .exact-coursera-dual-section {
+    padding: 10px 0 20px 0 !important;
+  }
+
+  .exact-coursera-dual-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px !important;
+  }
+
+  .exact-banner-box {
+    grid-template-columns: 1fr !important;
+    padding: 24px 20px !important;
+    border-radius: 22px !important;
+    gap: 18px !important;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06) !important;
+  }
+
+  .exact-banner-badge {
+    font-size: 12.5px !important;
+    font-weight: 850 !important;
+    padding: 5px 12px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .exact-banner-title {
+    font-size: 22px !important;
+    font-weight: 850 !important;
+    line-height: 1.25 !important;
+    color: #090d16 !important;
+    letter-spacing: -0.025em !important;
+    margin: 0 0 10px 0 !important;
+  }
+
+  .exact-banner-desc {
+    font-size: 15.5px !important;
+    line-height: 1.62 !important;
+    color: #334155 !important;
+    font-weight: 500 !important;
+    margin: 0 0 18px 0 !important;
+  }
+
+  .exact-banner-cta {
+    font-size: 15.5px !important;
+    font-weight: 800 !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+  }
+
+  .exact-banner-right {
+    height: 120px !important;
+    width: 100% !important;
+    display: flex !important;
+    justify-content: center !important;
+  }
+
+  .exact-yellow-bubble {
+    padding: 4px 10px !important;
+  }
+
+  .b-line1 {
+    font-size: 9.5px !important;
+    font-weight: 800 !important;
+  }
+
+  .b-line2 {
+    font-size: 11.5px !important;
+    font-weight: 900 !important;
+  }
+
+  .exact-white-pill {
+    padding: 4px 10px !important;
+    font-size: 10.5px !important;
+    font-weight: 800 !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .exact-banner-title {
+    font-size: 20px !important;
+  }
+
+  .exact-banner-desc {
+    font-size: 14.5px !important;
+  }
+}

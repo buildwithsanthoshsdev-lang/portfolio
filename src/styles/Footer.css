@@ -1,0 +1,904 @@
+/* ==========================================================================
+   COURSERA OFFICIAL ENTERPRISE FOOTER SYSTEM
+   Exact Match to Coursera Clean Typography, Flat Column Alignment & HD Style
+   ========================================================================== */
+
+.calendly-footer {
+  background: #ffffff;
+  width: 100%;
+  position: relative;
+  border-top: 1px solid #e1e6eb;
+  font-family: 'Source Sans 3', 'Open Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #1f1f1f;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* ── 1. Tech Stack Live Marquee Strip ── */
+.coursera-tech-marquee-container {
+  background: #ffffff;
+  border-bottom: 1px solid #eef2f6;
+  padding: 18px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.coursera-tech-marquee-container::before,
+.coursera-tech-marquee-container::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 120px;
+  height: 100%;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.coursera-tech-marquee-container::before {
+  left: 0;
+  background: linear-gradient(to right, #ffffff, rgba(255, 255, 255, 0));
+}
+
+.coursera-tech-marquee-container::after {
+  right: 0;
+  background: linear-gradient(to left, #ffffff, rgba(255, 255, 255, 0));
+}
+
+.coursera-tech-marquee-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: courseraMarqueeScroll 50s linear infinite;
+}
+
+.coursera-tech-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.coursera-tech-pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-right: 14px;
+  padding: 10px 24px;
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 50px;
+  cursor: pointer;
+  text-decoration: none;
+  flex-shrink: 0;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+  transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  letter-spacing: -0.01em;
+}
+
+.coursera-tech-pill-badge:hover {
+  transform: translateY(-2px);
+  border-color: #2563eb;
+  background-color: #ffffff;
+  box-shadow: 0 8px 22px rgba(37, 99, 235, 0.14);
+}
+
+.coursera-tech-pill-badge i,
+.coursera-tech-pill-badge svg {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.25s ease;
+}
+
+.coursera-tech-pill-badge:hover svg,
+.coursera-tech-pill-badge:hover i {
+  transform: scale(1.12);
+}
+
+.coursera-tech-pill-badge span {
+  font-size: 14.5px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.coursera-tech-pill-badge:hover span {
+  color: #0284c7;
+}
+
+@keyframes courseraMarqueeScroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-33.333%);
+  }
+}
+
+/* ── Coursera Inner Layout Container ── */
+.cal-footer-inner-container {
+  max-width: 1340px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 32px;
+}
+
+/* ── 2. Coursera Executive CTA Banner (Compact Format) ── */
+.cal-footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 0 26px;
+  border-bottom: 1px solid #e1e6eb;
+  gap: 32px;
+}
+
+.cal-cta-text {
+  max-width: 760px;
+}
+
+.cal-cta-text h2 {
+  font-family: 'Source Sans 3', 'Open Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: clamp(22px, 2.3vw, 26px);
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin: 0 0 6px 0;
+  line-height: 1.25;
+}
+
+.cal-cta-text p {
+  font-size: 14.5px;
+  color: #475569;
+  font-weight: 500;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  margin: 0;
+}
+
+.cal-cta-buttons {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.cal-btn-solid {
+  background: #0056d2;
+  color: #ffffff !important;
+  padding: 11px 22px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+  border: 1px solid #0056d2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 4px 12px rgba(0, 86, 210, 0.2);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.cal-btn-solid:hover {
+  background: #0041be;
+  border-color: #0041be;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 86, 210, 0.3);
+}
+
+.cal-btn-solid .btn-arrow {
+  font-size: 12px;
+  transition: transform 0.2s ease;
+}
+
+.cal-btn-solid:hover .btn-arrow {
+  transform: translateX(3px);
+}
+
+.cal-btn-outline {
+  background: #ffffff;
+  color: #0056d2 !important;
+  padding: 11px 20px;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+  border: 1.5px solid #0056d2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.cal-btn-outline:hover {
+  background: #f0f7ff;
+  border-color: #0041be;
+  transform: translateY(-2px);
+}
+
+/* ── 3. Exact 5-Column Navigation Matrix ── */
+.cal-footer-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 28px 20px;
+  padding: 40px 0 36px;
+  border-bottom: 1px solid #e1e6eb;
+}
+
+@media (max-width: 1024px) {
+  .cal-footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .cal-footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 16px;
+  }
+}
+
+@media (max-width: 440px) {
+  .cal-footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cal-col {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.cal-col-header {
+  margin-bottom: 16px;
+  position: relative;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+.cal-col-header h4 {
+  font-size: 15.5px;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+
+.cal-col-toggle-icon {
+  display: none;
+}
+
+.cal-nav-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.cal-nav-list li {
+  margin: 0;
+}
+
+/* Hide mobile-only links on laptop / desktop screens */
+.cal-footer-mobile-only {
+  display: none !important;
+}
+
+.cal-nav-link {
+  color: #334155;
+  text-decoration: none;
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  max-width: 100%;
+  padding: 1px 0;
+  box-sizing: border-box;
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cal-nav-text {
+  display: inline-block;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.cal-nav-link:hover {
+  color: #0056d2;
+  text-decoration: none;
+  transform: translateX(4px);
+}
+
+/* ── Tags for Highlighting Content ── */
+.cal-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  font-weight: 800;
+  padding: 1px 5px;
+  border-radius: 4px;
+  letter-spacing: 0.3px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.cal-tag-blue {
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+}
+
+.cal-tag-purple {
+  background: #faf5ff;
+  color: #7e22ce;
+  border: 1px solid #e9d5ff;
+}
+
+.cal-tag-emerald {
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+}
+
+.cal-tag-amber {
+  background: #fffbeb;
+  color: #b45309;
+  border: 1px solid #fde68a;
+}
+
+
+/* ==========================================================================
+   4. HOSTINGER REFERENCE LOOK FORMAT (Matching Image 1 Exactly)
+   ========================================================================== */
+.hostinger-bottom-section {
+  padding: 34px 0 28px;
+  margin-top: 32px;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.hostinger-footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+/* Row 1: Brand & 8 Social Icons */
+.hostinger-brand-row {
+  margin-bottom: 2px;
+}
+
+/* Google Multicolor Circular Avatar & Brand Name */
+.footer-google-avatar-wrapper {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.footer-google-avatar-ring {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  padding: 3px;
+  background: conic-gradient(from 45deg,
+      #4285f4 0deg 90deg,
+      #34a853 90deg 180deg,
+      #fbbc05 180deg 270deg,
+      #ea4335 270deg 360deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 3px 12px rgba(66, 133, 244, 0.3);
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.25s ease;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.footer-google-avatar-wrapper:hover .footer-google-avatar-ring {
+  transform: scale(1.08);
+  box-shadow: 0 5px 18px rgba(66, 133, 244, 0.45);
+}
+
+.footer-google-avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: contain;
+  object-position: center center;
+  background-color: #ffffff;
+  display: block;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+.footer-brand-name {
+  font-size: 16.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #0f172a;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+.footer-google-avatar-wrapper:hover .footer-brand-name {
+  color: #0f62fe;
+}
+
+.hostinger-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.hostinger-social-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: transform 0.22s cubic-bezier(0.16, 1, 0.3, 1), filter 0.22s ease, opacity 0.2s ease;
+  opacity: 1;
+  position: relative;
+  line-height: 1;
+}
+
+.hostinger-social-link:hover {
+  transform: translateY(-3px) scale(1.18);
+}
+
+/* HD Original Brand Colors & Hover Aura */
+.hostinger-social-link.social-github {
+  color: #181717;
+}
+
+.hostinger-social-link.social-github:hover {
+  filter: drop-shadow(0 3px 8px rgba(24, 23, 23, 0.45));
+}
+
+.hostinger-social-link.social-linkedin {
+  color: #0a66c2;
+}
+
+.hostinger-social-link.social-linkedin:hover {
+  filter: drop-shadow(0 3px 10px rgba(10, 102, 194, 0.55));
+}
+
+.hostinger-social-link.social-instagram {
+  color: #e4405f;
+}
+
+.hostinger-social-link.social-instagram svg {
+  fill: url(#hostinger-instagram-gradient) !important;
+}
+
+.hostinger-social-link.social-instagram:hover {
+  filter: drop-shadow(0 3px 10px rgba(228, 64, 95, 0.6));
+}
+
+.hostinger-social-link.social-twitter {
+  color: #000000;
+}
+
+.hostinger-social-link.social-twitter:hover {
+  filter: drop-shadow(0 3px 8px rgba(0, 0, 0, 0.45));
+}
+
+.hostinger-social-link.social-youtube {
+  color: #ff0000;
+}
+
+.hostinger-social-link.social-youtube:hover {
+  filter: drop-shadow(0 3px 10px rgba(255, 0, 0, 0.6));
+}
+
+.hostinger-social-link.social-reddit {
+  color: #ff4500;
+}
+
+.hostinger-social-link.social-reddit:hover {
+  filter: drop-shadow(0 3px 10px rgba(255, 69, 0, 0.6));
+}
+
+.hostinger-social-link.social-whatsapp {
+  color: #25d366;
+}
+
+.hostinger-social-link.social-whatsapp:hover {
+  filter: drop-shadow(0 3px 10px rgba(37, 211, 102, 0.6));
+}
+
+.hostinger-social-link.social-email {
+  color: #ea4335;
+}
+
+.hostinger-social-link.social-email:hover {
+  filter: drop-shadow(0 3px 10px rgba(234, 67, 53, 0.6));
+}
+
+/* Row 2: 6 Payment Cards + and more + 4 Legal Policies */
+.hostinger-payment-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.hostinger-payment-card {
+  width: 66px;
+  height: 40px;
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(15, 23, 42, 0.05), 0 1px 2px rgba(15, 23, 42, 0.03);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 8px;
+  box-sizing: border-box;
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s ease, border-color 0.2s ease;
+  cursor: pointer;
+}
+
+.hostinger-payment-card:hover {
+  transform: translateY(-3px) scale(1.04);
+  border-color: #cbd5e1;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.12);
+}
+
+.hostinger-and-more {
+  color: #673de6;
+  font-size: 15px;
+  font-weight: 700;
+  margin-left: 8px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.hostinger-and-more:hover {
+  color: #4f28c2;
+  text-decoration: underline;
+}
+
+.hostinger-policy-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  flex-wrap: wrap;
+}
+
+.hostinger-policy-links a,
+.hostinger-policy-links button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  color: #4b5563;
+  font-size: 14px;
+  font-weight: 550;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  font-family: inherit;
+  display: inline-flex;
+  align-items: center;
+}
+
+.hostinger-policy-links a:hover,
+.hostinger-policy-links button:hover {
+  color: #0f172a;
+  text-decoration: underline;
+}
+
+/* Row 3: Copyright & VAT Disclaimer */
+.hostinger-copyright-row {
+  padding-top: 10px;
+}
+
+.hostinger-copyright-text {
+  font-size: 13px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.hostinger-vat-text {
+  font-size: 13px;
+  color: #64748b;
+  white-space: nowrap;
+}
+
+/* ── Responsive Media Queries (All Screen Sizes) ── */
+@media (max-width: 1200px) {
+  .cal-footer-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+  }
+}
+
+@media (max-width: 900px) {
+  .cal-footer-top {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+  }
+
+  .cal-cta-buttons {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+  }
+
+  .cal-btn-solid,
+  .cal-btn-outline {
+    flex: 1;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .cal-footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 20px;
+  }
+
+  .hostinger-footer-row {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 16px !important;
+  }
+
+  .hostinger-social-icons {
+    flex-wrap: wrap !important;
+    gap: 14px !important;
+  }
+
+  .hostinger-policy-links {
+    flex-wrap: wrap !important;
+    gap: 16px !important;
+  }
+
+  .hostinger-vat-text {
+    align-self: flex-start !important;
+  }
+}
+
+/* ── Mobile Accordion Layout (Matches Reference Format with Clean Flush Alignment) ── */
+@media (max-width: 820px) {
+  .cal-footer-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 0 !important;
+    width: 100% !important;
+    margin-top: 18px !important;
+    border-top: 1px solid #e5e7eb !important;
+    padding: 0 !important;
+  }
+
+  .cal-col {
+    width: 100% !important;
+    border-bottom: 1px solid #e5e7eb !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: block !important;
+  }
+
+  .cal-col-header {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    padding: 20px 0 !important;
+    margin-bottom: 0 !important;
+    border-bottom: none !important;
+    cursor: pointer !important;
+    user-select: none !important;
+    -webkit-tap-highlight-color: transparent !important;
+    background: transparent !important;
+    outline: none !important;
+    transition: color 0.2s ease !important;
+  }
+
+  .cal-col-header h4 {
+    font-size: 15px !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    color: #0f172a !important;
+    margin: 0 !important;
+    line-height: 1.2 !important;
+    transition: color 0.2s ease !important;
+  }
+
+  .cal-col-toggle-icon {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    font-size: 22px !important;
+    font-weight: 300 !important;
+    color: #0f172a !important;
+    width: 24px !important;
+    height: 24px !important;
+    line-height: 1 !important;
+    transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1), color 0.2s ease !important;
+  }
+
+  .cal-col.open .cal-col-toggle-icon {
+    transform: rotate(45deg) !important;
+    color: #0f62fe !important;
+  }
+
+  .cal-col.open .cal-col-header h4 {
+    color: #0f62fe !important;
+  }
+
+  .cal-col .cal-nav-list {
+    max-height: 0 !important;
+    overflow: hidden !important;
+    opacity: 0 !important;
+    transform: translateY(-4px) !important;
+    transition: max-height 0.35s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease, transform 0.25s ease, padding 0.25s ease !important;
+    padding: 0 !important;
+    gap: 12px !important;
+    margin: 0 !important;
+    pointer-events: none !important;
+  }
+
+  .cal-col.open .cal-nav-list {
+    max-height: 800px !important;
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+    padding: 6px 0 24px 0 !important;
+    pointer-events: auto !important;
+  }
+
+  .cal-nav-list li {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Ultra HD Mobile Nav Links - Enhanced Content Size, Razor-Sharp Definition (Headlines Unchanged) */
+  .cal-nav-link {
+    font-size: 16.5px !important;
+    font-weight: 550 !important;
+    line-height: 1.45 !important;
+    padding: 8px 0 !important;
+    color: #1e293b !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 8px !important;
+    letter-spacing: -0.012em !important;
+    -webkit-font-smoothing: antialiased !important;
+    -moz-osx-font-smoothing: grayscale !important;
+    text-rendering: optimizeLegibility !important;
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
+    -webkit-tap-highlight-color: transparent !important;
+  }
+
+  .cal-nav-text {
+    font-size: inherit !important;
+    font-weight: inherit !important;
+    letter-spacing: inherit !important;
+    color: inherit !important;
+    display: inline-block !important;
+  }
+
+  .cal-nav-link:hover,
+  .cal-nav-link:active {
+    color: #0056d2 !important;
+    font-weight: 600 !important;
+    transform: translateX(6px) !important;
+  }
+
+  .cal-tag {
+    font-size: 11px !important;
+    padding: 2px 7px !important;
+    border-radius: 6px !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.04em !important;
+  }
+}
+
+@media (max-width: 600px) {
+  .cal-footer-inner-container {
+    padding: 0 18px;
+  }
+
+  .coursera-tech-marquee-container::before,
+  .coursera-tech-marquee-container::after {
+    width: 40px;
+  }
+
+  .coursera-tech-pill-badge {
+    padding: 8px 18px;
+    margin-right: 10px;
+    gap: 9px;
+  }
+
+  .coursera-tech-pill-badge span {
+    font-size: 13px;
+  }
+
+  .cal-footer-top {
+    padding: 24px 0 20px;
+    gap: 16px;
+  }
+
+  .cal-cta-text h2 {
+    font-size: 22px;
+    line-height: 1.25;
+  }
+
+  .cal-cta-text p {
+    font-size: 13.5px;
+    line-height: 1.45;
+  }
+
+  .cal-cta-buttons {
+    flex-direction: row;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .cal-btn-solid,
+  .cal-btn-outline {
+    flex: 1;
+    padding: 10px 14px;
+    font-size: 13px;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .hostinger-bottom-section {
+    padding: 24px 0 20px;
+    margin-top: 24px;
+    gap: 18px;
+  }
+
+  .hostinger-social-icons {
+    gap: 12px !important;
+  }
+
+  .hostinger-payment-group {
+    gap: 6px !important;
+  }
+
+  .hostinger-payment-card {
+    width: 54px !important;
+    height: 36px !important;
+    border-radius: 6px !important;
+  }
+
+  .hostinger-policy-links {
+    gap: 12px !important;
+  }
+
+  .hostinger-policy-links a {
+    font-size: 13px !important;
+  }
+
+  .hostinger-copyright-text,
+  .hostinger-vat-text {
+    font-size: 12px !important;
+  }
+}

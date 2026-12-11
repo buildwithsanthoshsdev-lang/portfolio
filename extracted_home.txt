@@ -1,0 +1,729 @@
+Created At: 2026-07-22T08:27:18Z
+Completed At: 2026-07-22T08:27:19Z
+File Path: `file:///c:/portfoliyo/portfolio-app/src/pages/Home.jsx`
+Total Lines: 882
+Total Bytes: 61208
+Showing lines 1 to 800
+The following code has been modified to include a line number before every line, in the format: <line_number>: <original_line>. Please note that any changes targeting the original code should remove the line number, colon, and leading space.
+1: import React, { useEffect, useState, useRef } from 'react';
+2: import { Link } from 'react-router-dom';
+3: import WebnovasReveal from '../components/WebnovasReveal';
+4: import CRMCluster from '../components/CRMCluster';
+5: import '../styles/Home.css';
+6: 
+7: function Counter({ target, suffix = '', pad = 0 }) {
+8:   const [count, setCount] = useState(0);
+9: 
+10:   useEffect(() => {
+11:     let rafId;
+12:     const duration = 1800; // ms
+13:     const start = performance.now();
+14: 
+15:     const easeOutQuad = (t) => t * (2 - t);
+16: 
+17:     const step = (now) => {
+18:       const elapsed = now - start;
+19:       const progress = Math.min(elapsed / duration, 1);
+20:       const current = Math.round(easeOutQuad(progress) * target);
+21:       setCount(current);
+22:       if (progress < 1) {
+23:         rafId = requestAnimationFrame(step);
+24:       }
+25:     };
+26: 
+27:     rafId = requestAnimationFrame(step);
+28:     return () => cancelAnimationFrame(rafId);
+29:   }, [target]);
+30: 
+31:   const formatted = String(count).padStart(pad, '0') + suffix;
+32:   return <>{formatted}</>;
+33: }
+34: 
+35: function HoverSocialLink({ href, color, iconClass, shadowColor }) {
+36:   const [isHovered, setIsHovered] = useState(false);
+37: 
+38:   const style = {
+39:     display: 'flex',
+40:     alignItems: 'center',
+41:     justifyContent: 'center',
+42:     width: '35px',
+43:     height: '35px',
+44:     borderRadius: '50%',
+45:     background: '#ffffff',
+46:     color: color,
+47:     fontSize: '1.0rem',
+48:     textDecoration: 'none',
+49:     boxShadow: isHovered
+50:       ? `0 20px 40px ${shadowColor}`
+51:       : `0 10px 30px ${shadowColor.replace('0.3', '0.1')}`,
+52:     transition: 'all 0.4s ease',
+53:     border: `1px solid ${shadowColor.replace('0.3', '0.1')}`,
+54:     transform: isHovered ? 'translateY(-4px) scale(1.05)' : 'translateY(0) scale(1)'
+55:   };
+56: 
+57:   return (
+58:     <a
+59:       href={href}
+60:       style={style}
+61:       onMouseEnter={() => setIsHovered(true)}
+62:       onMouseLeave={() => setIsHovered(false)}
+63:     >
+64:       <i className={iconClass}></i>
+65:     </a>
+66:   );
+67: }
+68: 
+69: export default function Home() {
+70:   const [isVisible, setIsVisible] = useState(false);
+71:   const statsRef = useRef(null);
+72:   const [typedText, setTypedText] = useState('');
+73:   const [phraseIndex, setPhraseIndex] = useState(0);
+74:   const [isDeleting, setIsDeleting] = useState(false);
+75:   const phrases = [
+76:     "Hi, I am a Systems Architect",
+77:     "Hi, I am a Full-Stack Engineer",
+78:     "Hi, I am a Cloud DevOps Expert",
+79:     "Hi, I am an Enterprise Developer"
+80:   ];
+81: 
+82:   useEffect(() => {
+83:     let timer;
+84:     const currentPhrase = phrases[phraseIndex];
+85: 
+86:     if (isDeleting) {
+87:       timer = setTimeout(() => {
+88:         setTypedText(prev => prev.slice(0, -1));
+89:       }, 50);
+90:     } else {
+91:       timer = setTimeout(() => {
+92:         setTypedText(currentPhrase.slice(0, typedText.length + 1));
+93:       }, 100);
+94:     }
+95: 
+96:     if (!isDeleting && typedText === currentPhrase) {
+97:       timer = setTimeout(() => setIsDeleting(true), 2000);
+98:     } else if (isDeleting && typedText === '') {
+99:       setIsDeleting(false);
+100:       setPhraseIndex(prev => (prev + 1) % phrases.length);
+101:     }
+102: 
+103:     return () => clearTimeout(timer);
+104:   }, [typedText, isDeleting, phraseIndex]);
+105: 
+106:   const [crmTypedText, setCrmTypedText] = useState('');
+107:   const [crmPhraseIndex, setCrmPhraseIndex] = useState(0);
+108:   const [crmIsDeleting, setCrmIsDeleting] = useState(false);
+109:   const crmPhrases = [
+110:     "Salesforce",
+111:     "HubSpot",
+112:     "Zoho CRM",
+113:     "Pipedrive",
+114:     "SaaS Platform"
+115:   ];
+116: 
+117:   useEffect(() => {
+118:     let timer;
+119:     const currentPhrase = crmPhrases[crmPhraseIndex];
+120: 
+121:     if (crmIsDeleting) {
+122:       timer = setTimeout(() => {
+123:         setCrmTypedText(prev => prev.slice(0, -1));
+124:       }, 50);
+125:     } else {
+126:       timer = setTimeout(() => {
+127:         setCrmTypedText(currentPhrase.slice(0, crmTypedText.length + 1));
+128:       }, 100);
+129:     }
+130: 
+131:     if (!crmIsDeleting && crmTypedText === currentPhrase) {
+132:       timer = setTimeout(() => setCrmIsDeleting(true), 2000);
+133:     } else if (crmIsDeleting && crmTypedText === '') {
+134:       setCrmIsDeleting(false);
+135:       setCrmPhraseIndex(prev => (prev + 1) % crmPhrases.length);
+136:     }
+137: 
+138:     return () => clearTimeout(timer);
+139:   }, [crmTypedText, crmIsDeleting, crmPhraseIndex]);
+140: 
+141:   const [serviceTypedText, setServiceTypedText] = useState('');
+142:   const [servicePhraseIndex, setServicePhraseIndex] = useState(0);
+143:   const [serviceIsDeleting, setServiceIsDeleting] = useState(false);
+144:   const servicePhrases = [
+145:     "Premium Web Design",
+146:     "Digital Marketing",
+147:     "Professional Video Editing",
+148:     "Advanced Photo Editing"
+149:   ];
+150: 
+151:   useEffect(() => {
+152:     let timer;
+153:     const currentPhrase = servicePhrases[servicePhraseIndex];
+154: 
+155:     if (serviceIsDeleting) {
+156:       timer = setTimeout(() => {
+157:         setServiceTypedText(prev => prev.slice(0, -1));
+158:       }, 40);
+159:     } else {
+160:       timer = setTimeout(() => {
+161:         setServiceTypedText(currentPhrase.slice(0, serviceTypedText.length + 1));
+162:       }, 80);
+163:     }
+164: 
+165:     if (!serviceIsDeleting && serviceTypedText === currentPhrase) {
+166:       timer = setTimeout(() => setServiceIsDeleting(true), 3000);
+167:     } else if (serviceIsDeleting && serviceTypedText === '') {
+168:       setServiceIsDeleting(false);
+169:       setServicePhraseIndex(prev => (prev + 1) % servicePhrases.length);
+170:     }
+171: 
+172:     return () => clearTimeout(timer);
+173:   }, [serviceTypedText, serviceIsDeleting, servicePhraseIndex]);
+174: 
+175:   useEffect(() => {
+176:     const observer = new IntersectionObserver((entries) => {
+177:       entries.forEach(entry => {
+178:         if (entry.isIntersecting) {
+179:           setIsVisible(true);
+180:         } else {
+181:           setIsVisible(false);
+182:         }
+183:       });
+184:     }, { threshold: 0.3 });
+185: 
+186:     if (statsRef.current) {
+187:       observer.observe(statsRef.current);
+188:     }
+189:     return () => observer.disconnect();
+190:   }, []);
+191: 
+192:   const [aiSlide, setAiSlide] = useState(0);
+193:   useEffect(() => {
+194:     const aiInterval = setInterval(() => {
+195:       setAiSlide(prev => (prev + 1) % 3);
+196:     }, 5000);
+197:     return () => clearInterval(aiInterval);
+198:   }, []);
+199: 
+200:   const [dmSlide, setDmSlide] = useState(0);
+201:   useEffect(() => {
+202:     const dmInterval = setInterval(() => {
+203:       setDmSlide(prev => (prev + 1) % 4);
+204:     }, 5000);
+205:     return () => clearInterval(dmInterval);
+206:   }, []);
+207: 
+208:   return (
+209:     <main>
+210:       <div className="tech-grid-overlay"></div>
+211: 
+212:       <section className="hero">
+213:         <div className="tech-grid-overlay"></div>
+214:         <div className="hero-label reveal">
+215:           Systems Architect / India
+216:         </div>
+217:         <div className="hero-title reveal">
+218:           <div className="title-main">
+219:             Architecting Digital Platforms<span className="accent-emerald">.</span>
+220:           </div>
+221:           <div className="title-meta">
+222:             <span className="meta-tag">Expertise</span>
+223:             <span className="meta-line"></span>
+224:             <span className="meta-tag dark" style={{ minWidth: '180px', display: 'inline-block' }}>
+225:               {serviceTypedText}<span style={{ opacity: serviceIsDeleting ? 0 : 1, transition: 'opacity 0.2s', marginLeft: '2px' }}>|</span>
+226:             </span>
+227:           </div>
+228:         </div>
+229:         <div className="hero-grid">
+230:           <div className="reveal">
+231:             <p className="hero-desc">
+232:               Designing and engineering high-throughput, secure, and responsive full-stack applications.
+233:               Specializing in enterprise-grade React, Node.js, MongoDB database optimization, and high-performance cloud architectures.
+234:             </p>
+235:             <div className="hero-cta">
+236:               <Link to="/project" className="btn-supreme">Explore Projects</Link>
+237:               <a href="mailto:kvssanthosh21@gmail.com" className="editorial-link">Request Consultation</a>
+238:             </div>
+239:             <div className="tech-stack-hero reveal">
+240:               <i className="devicon-react-original colored" title="React.js"></i>
+241:               <i className="devicon-nextjs-original colored" title="Next.js" style={{ color: '#000' }}></i>
+242:               <i className="devicon-nodejs-plain colored" title="Node.js"></i>
+243:               <i className="devicon-mongodb-plain colored" title="MongoDB"></i>
+244:               <i className="devicon-amazonwebservices-plain-wordmark colored" title="AWS"></i>
+245:               <i className="devicon-docker-plain colored" title="Docker"></i>
+246:             </div>
+247:           </div>
+248:           <div className="hero-visual reveal">
+249:             <div className="mock-mobile-device">
+250:               {/* Speaker / Camera Notch */}
+251:               <div className="mock-mobile-notch"></div>
+252: 
+253:               {/* Phone Screen */}
+254:               <div className="mock-mobile-screen">
+255:                 <div className="mock-google-logo">
+256:                   <span className="g-blue">W</span>
+257:                   <span className="g-red">e</span>
+258:                   <span className="g-yellow">b</span>
+259:                   <span className="g-blue">n</span>
+260:                   <span className="g-green">o</span>
+261:                   <span className="g-red">v</span>
+262:                   <span className="g-yellow">a</span>
+263:                   <span className="g-blue">s</span>
+264:                 </div>
+265:               </div>
+266: 
+267:               {/* Overlapping Floating Search Bar */}
+268:               <div className="mock-floating-search-bar">
+269:                 <div className="search-input-area">
+270:                   <span className="search-input-typed-text">{typedText}</span>
+271:                   <span className="search-cursor">|</span>
+272:                 </div>
+273:                 <button className="search-button-blue" aria-label="Search">
+274:                   <i className="fa-solid fa-magnifying-glass"></i>
+275:                 </button>
+276:               </div>
+277:             </div>
+278:           </div>
+279:         </div>
+280:       </section>
+281: 
+282:       <section className="stats-bar reveal" ref={statsRef}>
+283:         <div className="stat-item">
+284:           <div className="stat-num">
+285:             {isVisible ? <Counter target={2} suffix="+" pad={2} /> : "00+"}
+286:           </div>
+287:           <div className="stat-label">Years Systems Engineering</div>
+288:         </div>
+289:         <div className="stat-item">
+290:           <div className="stat-num">
+291:             {isVisible ? <Counter target={15} suffix="+" pad={0} /> : "00+"}
+292:           </div>
+293:           <div className="stat-label">Live Cloud Platforms</div>
+294:         </div>
+295:         <div className="stat-item">
+296:           <div className="stat-num">
+297:             {isVisible ? <Counter target={8} suffix="+" pad={2} /> : "00+"}
+298:           </div>
+299:           <div className="stat-label">Global Corporate Clients</div>
+300:         </div>
+301:         <div className="stat-item">
+302:           <div className="stat-num">
+303:             {isVisible ? <Counter target={99} suffix=".9%" pad={0} /> : "00%"}
+304:           </div>
+305:           <div className="stat-label">System Uptime SLA</div>
+306:         </div>
+307:       </section>
+308: 
+309:       <section className="sol-section reveal">
+310:         <div className="sol-content">
+311:           <h2>Solutions for every<br />industry</h2>
+312:           <p>Architecting tailored digital ecosystems that drive growth and operational excellence across diverse enterprise sectors.</p>
+313:           <Link to="/project" className="sol-link">See all solutions</Link>
+314:         </div>
+315: 
+316:         <div className="sol-mobile-cluster" style={{ transform: 'scale(0.8)', transformOrigin: 'center' }}>
+317:           <CRMCluster />
+318:         </div>
+319:       </section>
+320: 
+321:       <section className="crm-home-section reveal" style={{ padding: '120px 8%' }}>
+322:         <div className="crm-home-container">
+323:           <div className="crm-home-card reverse">
+324:             <video
+325:               autoPlay
+326:               loop
+327:               muted
+328:               playsInline
+329:               style={{ width: '100%', height: 'auto', borderRadius: '12px', mixBlendMode: 'multiply', filter: 'brightness(1.15) contrast(1.1) saturate(1.1)', transform: 'scale(1.35)' }}
+330:               onTimeUpdate={(e) => {
+331:                 if (e.target.currentTime >= 11 && e.target.currentTime < 18) {
+332:                   e.target.currentTime = 18;
+333:                 }
+334:                 if (e.target.duration && e.target.currentTime >= e.target.duration - 5) {
+335:                   e.target.currentTime = 0;
+336:                 }
+337:               }}
+338:             >
+339:               <source src="/crm vedio .mp4" type="video/mp4" />
+340:               Your browser does not support the video tag.
+341:             </video>
+342:             <div className="crm-home-info">
+343: 
+344:               <h2>Enterprise-Grade CRM Solutions<span className="accent-emerald">.</span></h2>
+345:               <p>
+346:                 Architecting scalable, intelligent customer relationship platforms. We deliver modular architectures with uncompromised security, seamless integration, and high-performance infrastructure.
+347:               </p>
+348:               <div className="crm-home-links-list">
+349:                 <Link to="/project" className="crm-home-link-item">
+350:                   Explore Architecture <i className="fa-solid fa-arrow-right"></i>
+351:                 </Link>
+352:                 <a href="mailto:kvssanthosh21@gmail.com" className="crm-home-link-item">
+353:                   Start Global Deployment <i className="fa-solid fa-arrow-right"></i>
+354:                 </a>
+355:               </div>
+356:             </div>
+357:           </div>
+358:         </div>
+359:       </section>
+360: 
+361:       <section className="crm-home-section reveal" style={{ background: '#fcfcfc', borderTop: '1px solid #eee', padding: '10px 8%' }}>
+362:         <div className="crm-home-container">
+363:           <div className="crm-home-card">
+364:             <div className="crm-home-info" style={{ paddingLeft: 0, paddingRight: '20px' }}>
+365: 
+366:               <h2>The Webnovas Architecture<span className="accent-emerald">.</span></h2>
+367:               <p>
+368:                 We architect high-end digital ecosystems. From premium editorial websites to complex web applications and modular enterprise CRMs, Webnovas delivers performance-driven engineering at scale.
+369:               </p>
+370:               <div className="crm-home-links-list">
+371:                 <Link to="/project" className="crm-home-link-item">
+372:                   Explore Web Solutions <i className="fa-solid fa-arrow-right"></i>
+373:                 </Link>
+374:                 <a href="mailto:kvssanthosh21@gmail.com" className="crm-home-link-item">
+375:                   Architect Your Project <i className="fa-solid fa-arrow-right"></i>
+376:                 </a>
+377:               </div>
+378:             </div>
+379:             <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', padding: '10px 0' }}>
+380:               <WebnovasReveal />
+381:             </div>
+382:           </div>
+383:         </div>
+384:       </section>
+385: 
+386:       <section className="ai-vision-section reveal" style={{ padding: '120px 8%', background: '#ffffff', textAlign: 'center', borderTop: '1px solid rgba(0, 0, 0, 0.05)' }}>
+387:         <div className="ai-vision-container" style={{ maxWidth: '1200px', margin: '0 auto' }}>
+388:           {/* Header */}
+389:           <h2 style={{ fontFamily: "'Playfair Display', 'Merriweather', Georgia, serif", fontSize: 'clamp(24px, 3.5vw, 38px)', fontWeight: '800', marginBottom: '80px', letterSpacing: '-1px', color: '#111111', lineHeight: '1.1' }}>
+390:             The Future of <span style={{ color: 'var(--accent-emerald)' }}>AI</span>
+391:           </h2>
+392: 
+393:           {/* Desktop Layout (Hidden on Mobile) */}
+394:           <div className="ai-vision-grid desktop-ai-grid" style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', alignItems: 'center', gap: '50px' }}>
+395:             {/* Left Content Column */}
+396:             <div className="ai-vision-col" style={{ flex: '1 1 300px', textAlign: 'right', display: 'flex', flexDirection: 'column', gap: '40px' }}>
+397:               <div>
+398:                 <h4 style={{ fontFamily: "'Inter', sans-serif", fontSize: '15px', fontWeight: '700', color: '#111', marginBottom: '8px' }}>AI-Powered Visibility</h4>
+399:                 <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '12px', color: '#666', lineHeight: '1.6', margin: 0 }}>Intelligent digital experiences crafted for global resonance.</p>
+400:               </div>
+401:               <div className="ai-vision-badges" style={{ display: 'flex', justifyContent: 'flex-end' }}>
+402:                 <span style={{ padding: '10px 20px', border: '1px solid rgba(0,0,0,0.06)', borderRadius: '24px', background: '#f8f9fa', fontSize: '10px', fontWeight: '700', color: '#111', display: 'inline-flex', alignItems: 'center' }}><i className="fa-solid fa-brain" style={{ color: 'var(--accent-emerald)', marginRight: '8px', fontSize: '12px' }}></i> Smart Automation</span>
+403:               </div>
+404:               <div>
+405:                 <h4 style={{ fontFamily: "'Inter', sans-serif", fontSize: '15px', fontWeight: '700', color: '#111', marginBottom: '8px' }}>Unrivaled Edge</h4>
+406:                 <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '12px', color: '#666', lineHeight: '1.6', margin: 0 }}>Ensuring your brand stands out as an industry leader.</p>
+407:               </div>
+408:             </div>
+409: 
+410:             {/* Center Video (Round - Ultra HD Look) */}
+411:             <div className="ai-video-wrapper" style={{ flex: '0 0 auto', width: '350px', height: '350px', borderRadius: '50%', overflow: 'hidden', boxShadow: '0 0 0 10px rgba(16, 185, 129, 0.05), 0 30px 60px rgba(16, 185, 129, 0.2), 0 15px 25px rgba(0,0,0,0.1)', border: '2px solid rgba(16, 185, 129, 0.3)', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#fff', position: 'relative', transform: 'translateZ(0)' }}>
+412:               <video src="/ai.mp4" autoPlay loop muted playsInline style={{ width: '130%', height: '130%', objectFit: 'cover', filter: 'contrast(1.15) saturate(1.2) brightness(1.05)' }}></video>
+413:             </div>
+414: 
+415:             {/* Right Content Column */}
+416:             <div className="ai-vision-col" style={{ flex: '1 1 300px', textAlign: 'left', display: 'flex', flexDirection: 'column', gap: '40px' }}>
+417:               <div>
+418:                 <h4 style={{ fontFamily: "'Inter', sans-serif", fontSize: '15px', fontWeight: '700', color: '#111', marginBottom: '8px' }}>Enterprise Architecture</h4>
+419:                 <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '12px', color: '#666', lineHeight: '1.6', margin: 0 }}>Designed for premium clients in the US, Europe & India.</p>
+420:               </div>
+421:               <div className="ai-vision-badges" style={{ display: 'flex', justifyContent: 'flex-start', gap: '10px', flexWrap: 'wrap' }}>
+422:                 <span style={{ padding: '10px 20px', border: '1px solid rgba(0,0,0,0.06)', borderRadius: '24px', background: '#f8f9fa', fontSize: '10px', fontWeight: '700', color: '#111', display: 'inline-flex', alignItems: 'center' }}><i className="fa-solid fa-globe" style={{ color: 'var(--accent-emerald)', marginRight: '8px', fontSize: '12px' }}></i> Global Reach</span>
+423:                 <span style={{ padding: '10px 20px', border: '1px solid rgba(0,0,0,0.06)', borderRadius: '24px', background: '#f8f9fa', fontSize: '10px', fontWeight: '700', color: '#111', display: 'inline-flex', alignItems: 'center' }}><i className="fa-solid fa-bolt" style={{ color: 'var(--accent-emerald)', marginRight: '8px', fontSize: '12px' }}></i> Instant Visibility</span>
+424:               </div>
+425:             </div>
+426:           </div>
+427: 
+428:           {/* Mobile Layout Carousel (Hidden on Desktop) */}
+429:           <div className="mobile-ai-carousel" style={{ display: 'none', flexDirection: 'column', alignItems: 'center', gap: '20px' }}>
+430:             {/* Video on top (Ultra HD Look) */}
+431:             <div className="ai-video-wrapper-mobile" style={{ width: '220px', height: '220px', borderRadius: '50%', overflow: 'hidden', boxShadow: '0 0 0 6px rgba(16, 185, 129, 0.05), 0 20px 40px rgba(16, 185, 129, 0.2), 0 10px 15px rgba(0,0,0,0.1)', border: '2px solid rgba(16, 185, 129, 0.3)', display: 'flex', alignItems: 'center', justifyContent: 'center', background: '#fff', margin: '0 auto 15px auto', transform: 'translateZ(0)' }}>
+432:               <video src="/ai.mp4" autoPlay loop muted playsInline style={{ width: '130%', height: '130%', objectFit: 'cover', filter: 'contrast(1.15) saturate(1.2) brightness(1.05)' }}></video>
+433:             </div>
+434: 
+435:             {/* Carousel Container */}
+436:             <div style={{ position: 'relative', width: '100%', maxWidth: '400px', overflow: 'hidden', margin: '0 auto' }}>
+437:               <div style={{ display: 'flex', width: '300%', transform: `translateX(-${aiSlide * 33.333}%)`, transition: 'transform 0.5s ease-in-out' }}>
+438: 
+439:                 {/* Slide 1 */}
+440:                 <div style={{ width: '33.333%', textAlign: 'center', padding: '0 15px', boxSizing: 'border-box' }}>
+441:                   <h4 style={{ fontFamily: "'Inter', sans-serif", fontSize: '16px', fontWeight: '700', color: '#111', marginBottom: '10px' }}>AI-Powered Visibility</h4>
+442:                   <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '13px', color: '#666', lineHeight: '1.6', marginBottom: '20px' }}>Intelligent digital experiences crafted for global resonance.</p>
+443:                   <div style={{ display: 'flex', justifyContent: 'center' }}>
+444:                     <span style={{ padding: '10px 20px', border: '1px solid rgba(0,0,0,0.06)', borderRadius: '24px', background: '#f8f9fa', fontSize: '10px', fontWeight: '700', color: '#111', display: 'inline-flex', alignItems: 'center' }}><i className="fa-solid fa-brain" style={{ color: 'var(--accent-emerald)', marginRight: '8px', fontSize: '12px' }}></i> Smart Automation</span>
+445:                   </div>
+446:                 </div>
+447: 
+448:                 {/* Slide 2 */}
+449:                 <div style={{ width: '33.333%', textAlign: 'center', padding: '0 15px', boxSizing: 'border-box' }}>
+450:                   <h4 style={{ fontFamily: "'Inter', sans-serif", fontSize: '16px', fontWeight: '700', color: '#111', marginBottom: '10px' }}>Enterprise Architecture</h4>
+451:                   <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '13px', color: '#666', lineHeight: '1.6', marginBottom: '20px' }}>Designed for premium clients in the US, Europe & India.</p>
+452:                   <div style={{ display: 'flex', justifyContent: 'center', gap: '10px', flexWrap: 'wrap' }}>
+453:                     <span style={{ padding: '8px 16px', border: '1px solid rgba(0,0,0,0.06)', borderRadius: '24px', background: '#f8f9fa', fontSize: '10px', fontWeight: '700', color: '#111', display: 'inline-flex', alignItems: 'center' }}><i className="fa-solid fa-globe" style={{ color: 'var(--accent-emerald)', marginRight: '6px', fontSize: '12px' }}></i> Global Reach</span>
+454:                     <span style={{ padding: '8px 16px', border: '1px solid rgba(0,0,0,0.06)', borderRadius: '24px', background: '#f8f9fa', fontSize: '10px', fontWeight: '700', color: '#111', display: 'inline-flex', alignItems: 'center' }}><i className="fa-solid fa-bolt" style={{ color: 'var(--accent-emerald)', marginRight: '6px', fontSize: '12px' }}></i> Instant Visibility</span>
+455:                   </div>
+456:                 </div>
+457: 
+458:                 {/* Slide 3 */}
+459:                 <div style={{ width: '33.333%', textAlign: 'center', padding: '0 15px', boxSizing: 'border-box' }}>
+460:                   <h4 style={{ fontFamily: "'Inter', sans-serif", fontSize: '16px', fontWeight: '700', color: '#111', marginBottom: '10px' }}>Unrivaled Edge</h4>
+461:                   <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '13px', color: '#666', lineHeight: '1.6' }}>Ensuring your brand stands out as an industry leader.</p>
+462:                 </div>
+463: 
+464:               </div>
+465:             </div>
+466: 
+467:             {/* Pagination Dots */}
+468:             <div style={{ display: 'flex', justifyContent: 'center', gap: '8px', marginTop: '10px' }}>
+469:               {[0, 1, 2].map(index => (
+470:                 <div key={index} onClick={() => setAiSlide(index)} style={{ width: '8px', height: '8px', borderRadius: '50%', background: aiSlide === index ? 'var(--accent-emerald)' : '#e2e8f0', cursor: 'pointer', transition: 'all 0.3s' }}></div>
+471:               ))}
+472:             </div>
+473:           </div>
+474:         </div>
+475:       </section>
+476: 
+477:       <section className="growth-marketing-section reveal" style={{ padding: '100px 8%', background: '#ffffff', position: 'relative', overflow: 'hidden', borderTop: '1px solid rgba(0, 0, 0, 0.05)' }}>
+478:         <div style={{ maxWidth: '1200px', margin: '0 auto', position: 'relative', zIndex: 1, padding: '20px', display: 'flex', flexDirection: 'column', alignItems: 'flex-start', textAlign: 'left' }}>
+479: 
+480:           <div style={{ position: 'relative', width: '100%' }}>
+481:             <h2 style={{ fontFamily: "'Poppins', 'Segoe UI', sans-serif", fontSize: 'clamp(20px, 2.5vw, 32px)', fontWeight: '900', color: '#111', lineHeight: '1.2', marginBottom: '8px', letterSpacing: '-0.5px' }}>
+482:               Why Some <span style={{ position: 'relative', display: 'inline-block' }}><span style={{ position: 'relative', zIndex: 1 }}>Brands</span><span style={{ position: 'absolute', bottom: '15%', left: '-3%', right: '-3%', height: '40%', background: '#ffe600', zIndex: 0 }}></span></span> Grow<br />
+483:               Fast
+484:             </h2>
+485:             <p style={{ fontFamily: "'Poppins', 'Segoe UI', sans-serif", fontWeight: '400', fontSize: 'clamp(12px, 1.5vw, 18px)', color: '#444', marginTop: '0', marginBottom: '20px' }}>
+486:               (And Others Stay Stuck)
+487:             </p>
+488:           </div>
+489: 
+490:           <div style={{ maxWidth: '600px', marginBottom: '40px', position: 'relative', zIndex: 2 }}>
+491:             <p style={{ fontFamily: "'Poppins', 'Segoe UI', sans-serif", fontSize: '15px', fontWeight: '500', lineHeight: '1.6', color: '#444', borderLeft: '4px solid #ffe600', paddingLeft: '16px' }}>
+492:               True growth requires robust engineering. I architect scalable, high-performance platforms that drive global conversion and long-term brand equity.
+493:             </p>
+494:           </div>
+495: 
+496:           <style>
+497:             {`
+498:               @keyframes geminiGlow {
+499:                 0% { transform: translateX(-50%) scale(1) rotate(0deg); }
+500:                 50% { transform: translateX(-50%) scale(1.05) rotate(180deg); }
+501:                 100% { transform: translateX(-50%) scale(1) rotate(360deg); }
+502:               }
+503:               @keyframes geminiPulse {
+504:                 0% { opacity: 0.7; transform: translateX(-50%) scale(0.95); }
+505:                 50% { opacity: 1; transform: translateX(-50%) scale(1.05); }
+506:                 100% { opacity: 0.7; transform: translateX(-50%) scale(0.95); }
+507:               }
+508:               @keyframes floatCard {
+509:                 0% { transform: translateY(0px); }
+510:                 50% { transform: translateY(-10px); }
+511:                 100% { transform: translateY(0px); }
+512:               }
+513:             `}
+514:           </style>
+515:           <div style={{ width: '100%', display: 'flex', justifyContent: 'center', alignItems: 'center', position: 'relative', marginTop: '30px', paddingBottom: '20px', minHeight: '450px' }}>
+516:             
+517:             {/* Left Side Content Cards */}
+518:             <div style={{ position: 'absolute', left: '5%', top: '15%', display: 'flex', flexDirection: 'column', gap: '80px', zIndex: 3 }}>
+519:               {/* Card 1 */}
+520:               <div style={{ background: 'rgba(255, 255, 255, 0.9)', backdropFilter: 'blur(10px)', borderRadius: '12px', padding: '16px 20px', boxShadow: '0 20px 40px rgba(0,0,0,0.08)', animation: 'floatCard 6s ease-in-out infinite', display: 'flex', alignItems: 'center', gap: '15px', border: '1px solid rgba(255, 255, 255, 0.5)' }}>
+521:                 <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#4285F4', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+522:                    <i className="fa-solid fa-arrow-trend-up" style={{ color: '#fff', fontSize: '18px' }}></i>
+523:                 </div>
+524:                 <div>
+525:                   <h4 style={{ fontFamily: "'Poppins', sans-serif", fontSize: '18px', fontWeight: '800', color: '#111', margin: '0' }}>150%</h4>
+526:                   <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '12px', color: '#666', margin: '0', fontWeight: '500' }}>ROI Increase</p>
+527:                 </div>
+528:               </div>
+529:               {/* Card 2 */}
+530:               <div style={{ background: 'rgba(255, 255, 255, 0.9)', backdropFilter: 'blur(10px)', borderRadius: '12px', padding: '16px 20px', boxShadow: '0 20px 40px rgba(0,0,0,0.08)', animation: 'floatCard 5s ease-in-out infinite', animationDelay: '1s', display: 'flex', alignItems: 'center', gap: '15px', border: '1px solid rgba(255, 255, 255, 0.5)', marginLeft: '30px' }}>
+531:                 <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#34A853', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+532:                    <i className="fa-solid fa-users" style={{ color: '#fff', fontSize: '18px' }}></i>
+533:                 </div>
+534:                 <div>
+535:                   <h4 style={{ fontFamily: "'Poppins', sans-serif", fontSize: '18px', fontWeight: '800', color: '#111', margin: '0' }}>10k+</h4>
+536:                   <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '12px', color: '#666', margin: '0', fontWeight: '500' }}>New Leads</p>
+537:                 </div>
+538:               </div>
+539:             </div>
+540: 
+541:             {/* Right Side Content Cards */}
+542:             <div style={{ position: 'absolute', right: '5%', top: '25%', display: 'flex', flexDirection: 'column', gap: '70px', zIndex: 3 }}>
+543:               {/* Card 3 */}
+544:               <div style={{ background: 'rgba(255, 255, 255, 0.9)', backdropFilter: 'blur(10px)', borderRadius: '12px', padding: '16px 20px', boxShadow: '0 20px 40px rgba(0,0,0,0.08)', animation: 'floatCard 5.5s ease-in-out infinite', animationDelay: '0.5s', display: 'flex', alignItems: 'center', gap: '15px', border: '1px solid rgba(255, 255, 255, 0.5)' }}>
+545:                 <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#FBBC05', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+546:                    <i className="fa-solid fa-globe" style={{ color: '#fff', fontSize: '18px' }}></i>
+547:                 </div>
+548:                 <div>
+549:                   <h4 style={{ fontFamily: "'Poppins', sans-serif", fontSize: '18px', fontWeight: '800', color: '#111', margin: '0' }}>Global</h4>
+550:                   <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '12px', color: '#666', margin: '0', fontWeight: '500' }}>Reach</p>
+551:                 </div>
+552:               </div>
+553:               {/* Card 4 */}
+554:               <div style={{ background: 'rgba(255, 255, 255, 0.9)', backdropFilter: 'blur(10px)', borderRadius: '12px', padding: '16px 20px', boxShadow: '0 20px 40px rgba(0,0,0,0.08)', animation: 'floatCard 6.5s ease-in-out infinite', animationDelay: '1.5s', display: 'flex', alignItems: 'center', gap: '15px', border: '1px solid rgba(255, 255, 255, 0.5)', marginRight: '30px' }}>
+555:                 <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#EA4335', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+556:                    <i className="fa-solid fa-chart-pie" style={{ color: '#fff', fontSize: '18px' }}></i>
+557:                 </div>
+558:                 <div>
+559:                   <h4 style={{ fontFamily: "'Poppins', sans-serif", fontSize: '18px', fontWeight: '800', color: '#111', margin: '0' }}>Data</h4>
+560:                   <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '12px', color: '#666', margin: '0', fontWeight: '500' }}>Driven</p>
+561:                 </div>
+562:               </div>
+563:             </div>
+564: 
+565:             {/* Gemini AI Look - Glowing Light Yellow/White Orbs */}
+566:             <div style={{ position: 'absolute', top: '10%', left: '50%', transform: 'translateX(-50%)', width: 'clamp(250px, 60%, 450px)', height: '80%', background: 'radial-gradient(circle, #fef08a 0%, #fffbeb 60%, transparent 100%)', borderRadius: '50%', filter: 'blur(30px)', opacity: 0.8, animation: 'geminiPulse 4s ease-in-out infinite', zIndex: 1 }}></div>
+567:             <div style={{ position: 'absolute', top: '20%', left: '50%', transform: 'translateX(-50%)', width: 'clamp(300px, 70%, 550px)', height: '70%', background: 'linear-gradient(45deg, #fef08a, #fffbeb, #ffffff)', borderRadius: '40% 60% 70% 30% / 40% 50% 60% 50%', filter: 'blur(40px)', opacity: 0.6, animation: 'geminiGlow 8s linear infinite', zIndex: 1 }}></div>
+568:             
+569:             {/* Floating Image */}
+570:             <img src="/marketting2.png" alt="Marketing Growth Strategy" style={{ maxWidth: '450px', width: '100%', height: 'auto', position: 'relative', zIndex: 2, filter: 'drop-shadow(0 25px 40px rgba(0,0,0,0.15))' }} />
+571:           </div>
+572:         </div>
+573:       </section>
+574: 
+575:       <section className="digital-marketing-section reveal" style={{ padding: '160px 5%', background: '#ffffff', display: 'flex', alignItems: 'center', justifyContent: 'center', minHeight: '100vh', borderTop: '1px solid rgba(0, 0, 0, 0.05)', overflow: 'hidden', position: 'relative' }}>
+576: 
+577:         <div style={{ width: '100%', maxWidth: '1600px', display: 'flex', justifyContent: 'center', alignItems: 'center', zIndex: 2 }}>
+578:           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: "'Arial Black', 'Montserrat', Impact, sans-serif", fontSize: 'clamp(30px, 7vw, 100px)', fontWeight: '900', letterSpacing: '2px', lineHeight: '1.2' }}>
+579: 
+580:             {/* M - Blue */}
+581:             <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+582:               <span style={{ color: '#4285F4', textShadow: '0 1px 0 #3367d6, 0 2px 0 #3367d6, 0 3px 0 #3367d6, 0 4px 0 #2b5ebf, 0 5px 0 #2b5ebf', position: 'relative', zIndex: 5 }}>
+583:                 M
+584:                 {/* Megaphone SVG */}
+585:                 <svg style={{ position: 'absolute', top: '30%', right: '-40%', width: '50%', height: '50%', zIndex: 10, transform: 'rotate(-20deg)' }} viewBox="0 0 100 80">
+586:                   <path d="M20 30 L80 10 A10 40 0 0 1 80 70 L20 50 Z" fill="#FBBC05" />
+587:                   <rect x="10" y="30" width="10" height="20" rx="3" fill="#94a3b8" />
+588:                   <rect x="5" y="35" width="5" height="30" rx="2" fill="#475569" />
+589:                   <path d="M90 20 Q100 40 90 60" fill="none" stroke="#4285F4" strokeWidth="4" strokeLinecap="round" />
+590:                 </svg>
+591:               </span>
+592:               <div style={{ position: 'absolute', bottom: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+593:                 <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginBottom: '12px' }}>MEASURABLE</span>
+594:                 <div style={{ width: '1px', height: 'clamp(40px, 8vw, 90px)', background: '#4285F4', marginBottom: '0' }}></div>
+595:                 <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#4285F4' }}></div>
+596:               </div>
+597:             </div>
+598: 
+599:             {/* A - Red */}
+600:             <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+601:               <span style={{ color: '#EA4335', textShadow: '0 1px 0 #c53427, 0 2px 0 #c53427, 0 3px 0 #c53427, 0 4px 0 #b32c21, 0 5px 0 #b32c21', position: 'relative', zIndex: 5 }}>
+602:                 A
+603:                 {/* Briefcase SVG */}
+604:                 <svg style={{ position: 'absolute', bottom: '0', left: '-20%', width: '50%', height: '40%', zIndex: 10 }} viewBox="0 0 100 80">
+605:                   <rect x="20" y="30" width="60" height="45" rx="5" fill="#1f2937" />
+606:                   <path d="M40 30 V20 Q40 10 50 10 Q60 10 60 20 V30" fill="none" stroke="#1f2937" strokeWidth="6" />
+607:                   <rect x="45" y="45" width="10" height="8" fill="#FBBC05" />
+608:                 </svg>
+609:               </span>
+610:               <div style={{ position: 'absolute', top: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+611:                 <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#EA4335' }}></div>
+612:                 <div style={{ width: '1px', height: 'clamp(35px, 7vw, 70px)', background: '#EA4335', marginTop: '0' }}></div>
+613:                 <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginTop: '12px' }}>ANALYTICS</span>
+614:               </div>
+615:             </div>
+616: 
+617:             {/* R - Yellow */}
+618:             <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+619:               <span style={{ color: '#FBBC05', textShadow: '0 1px 0 #dca404, 0 2px 0 #dca404, 0 3px 0 #dca404, 0 4px 0 #c99300, 0 5px 0 #c99300', position: 'relative', zIndex: 5 }}>
+620:                 R
+621:                 {/* Clock/Watch SVG */}
+622:                 <svg style={{ position: 'absolute', top: '-60%', left: '-50%', width: '60%', height: '60%', zIndex: 10 }} viewBox="0 0 100 100">
+623:                   <circle cx="50" cy="50" r="45" fill="#FBBC05" stroke="#fff" strokeWidth="5" />
+624:                   <circle cx="50" cy="50" r="35" fill="#fff" />
+625:                   <line x1="50" y1="50" x2="50" y2="25" stroke="#1f2937" strokeWidth="4" strokeLinecap="round" />
+626:                   <line x1="50" y1="50" x2="65" y2="50" stroke="#1f2937" strokeWidth="4" strokeLinecap="round" />
+627:                 </svg>
+628:               </span>
+629:               <div style={{ position: 'absolute', bottom: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+630:                 <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginBottom: '12px' }}>RELATABLE</span>
+631:                 <div style={{ width: '1px', height: 'clamp(55px, 10vw, 110px)', background: '#FBBC05', marginBottom: '0' }}></div>
+632:                 <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#FBBC05' }}></div>
+633:               </div>
+634:             </div>
+635: 
+636:             {/* K - Blue */}
+637:             <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+638:               <span style={{ color: '#4285F4', textShadow: '0 1px 0 #3367d6, 0 2px 0 #3367d6, 0 3px 0 #3367d6, 0 4px 0 #2b5ebf, 0 5px 0 #2b5ebf', position: 'relative', zIndex: 5 }}>
+639:                 K
+640:                 {/* Laptop SVG */}
+641:                 <svg style={{ position: 'absolute', bottom: '-10%', left: '-70%', width: '70%', height: '50%', zIndex: 10 }} viewBox="0 0 100 70">
+642:                   <rect x="15" y="10" width="70" height="45" rx="4" fill="#e2e8f0" stroke="#94a3b8" strokeWidth="2" />
+643:                   <rect x="20" y="15" width="60" height="35" fill="#fff" />
+644:                   <path d="M5 55 L95 55 L90 65 L10 65 Z" fill="#94a3b8" />
+645:                 </svg>
+646:               </span>
+647:               <div style={{ position: 'absolute', top: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+648:                 <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#4285F4' }}></div>
+649:                 <div style={{ width: '1px', height: 'clamp(45px, 8vw, 90px)', background: '#4285F4', marginTop: '0' }}></div>
+650:                 <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginTop: '12px' }}>KNOWLEDGE</span>
+651:               </div>
+652:             </div>
+653: 
+654:             {/* E - Green */}
+655:             <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+656:               <span style={{ color: '#34A853', textShadow: '0 1px 0 #288842, 0 2px 0 #288842, 0 3px 0 #288842, 0 4px 0 #217737, 0 5px 0 #217737', position: 'relative', zIndex: 5 }}>
+657:                 E
+658:                 {/* Man sitting with Laptop SVG */}
+659:                 <svg style={{ position: 'absolute', bottom: '15%', left: '15%', width: '50%', height: '70%', zIndex: 10 }} viewBox="0 0 50 80">
+660:                   <circle cx="25" cy="15" r="12" fill="#FBBC05" />
+661:                   <rect x="15" y="30" width="20" height="35" rx="5" fill="#4285F4" />
+662:                   <path d="M5 50 L35 50 L30 55 L10 55 Z" fill="#94a3b8" />
+663:                   <rect x="10" y="40" width="20" height="10" fill="#e2e8f0" />
+664:                 </svg>
+665:               </span>
+666:               <div style={{ position: 'absolute', bottom: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+667:                 <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginBottom: '12px' }}>ENGAGING</span>
+668:                 <div style={{ width: '1px', height: 'clamp(35px, 7vw, 70px)', background: '#9333ea', marginBottom: '0' }}></div>
+669:                 <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#9333ea' }}></div>
+670:               </div>
+671:             </div>
+672: 
+673:             {/* T - Red */}
+674:             <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+675:               <span style={{ color: '#EA4335', textShadow: '0 1px 0 #c53427, 0 2px 0 #c53427, 0 3px 0 #c53427, 0 4px 0 #b32c21, 0 5px 0 #b32c21', position: 'relative', zIndex: 5 }}>
+676:                 T
+677:                 {/* Woman sitting on T SVG */}
+678:                 <svg style={{ position: 'absolute', top: '-50%', left: '30%', width: '40%', height: '60%', zIndex: 10 }} viewBox="0 0 40 70">
+679:                   <circle cx="20" cy="15" r="10" fill="#FBBC05" />
+680:                   <path d="M10 15 Q20 0 30 15 V25 Q20 30 10 25 Z" fill="#1f2937" />
+681:                   <rect x="12" y="27" width="16" height="25" rx="4" fill="#34A853" />
+682:                   <rect x="12" y="50" width="6" height="20" rx="3" fill="#1f2937" />
+683:                   <rect x="22" y="50" width="6" height="20" rx="3" fill="#1f2937" />
+684:                 </svg>
+685:               </span>
+686:               <div style={{ position: 'absolute', top: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+687:                 <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#EA4335' }}></div>
+688:                 <div style={{ width: '1px', height: 'clamp(55px, 10vw, 110px)', background: '#EA4335', marginTop: '0' }}></div>
+689:                 <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginTop: '12px' }}>TARGETED</span>
+690:               </div>
+691:             </div>
+692: 
+693:             {/* I - Yellow */}
+694:             <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+695:               <span style={{ color: '#FBBC05', textShadow: '0 1px 0 #dca404, 0 2px 0 #dca404, 0 3px 0 #dca404, 0 4px 0 #c99300, 0 5px 0 #c99300', position: 'relative', zIndex: 5 }}>
+696:                 I
+697:                 {/* Magnifying Glass SVG */}
+698:                 <svg style={{ position: 'absolute', bottom: '0', left: '-50%', width: '70%', height: '50%', zIndex: 10 }} viewBox="0 0 100 100">
+699:                   <circle cx="40" cy="40" r="25" fill="none" stroke="#FBBC05" strokeWidth="8" />
+700:                   <line x1="60" y1="60" x2="90" y2="90" stroke="#1f2937" strokeWidth="10" strokeLinecap="round" />
+701:                   <circle cx="40" cy="40" r="18" fill="rgba(255,255,255,0.7)" />
+702:                 </svg>
+703:               </span>
+704:               <div style={{ position: 'absolute', bottom: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+705:                 <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b', letterSpacing: '2px', marginBottom: '12px' }}>INNOVATIVE</span>
+706:                 <div style={{ width: '1px', height: 'clamp(50px, 9vw, 100px)', background: '#FBBC05', marginBottom: '0' }}></div>
+707:                 <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#FBBC05' }}></div>
+708:               </div>
+709:             </div>
+710: 
+711:             {/* N - Blue */}
+712:             <div style={{ position: 'relative', display: 'inline-flex', justifyContent: 'center', margin: '0 1.5vw' }}>
+713:               <span style={{ color: '#4285F4', textShadow: '0 1px 0 #3367d6, 0 2px 0 #3367d6, 0 3px 0 #3367d6, 0 4px 0 #2b5ebf, 0 5px 0 #2b5ebf', position: 'relative', zIndex: 5 }}>
+714:                 N
+715:               </span>
+716:               <div style={{ position: 'absolute', top: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', zIndex: 10 }}>
+717:                 <div style={{ width: '5px', height: '5px', borderRadius: '50%', background: '#4285F4' }}></div>
+718:                 <div style={{ width: '1px', height: 'clamp(35px, 7vw, 70px)', background: '#4285F4', marginTop: '0' }}></div>
+719:                 <span style={{ fontFamily: "'Inter', sans-serif", fontSize: 'clamp(10px, 1vw, 12px)', fontWeight: '700', color: '#1e293b',
+<truncated 8685 bytes>
+
+NOTE: The output was truncated because it was too long. Use a more targeted query or a smaller range to get the information you need.

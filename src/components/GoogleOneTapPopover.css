@@ -1,0 +1,435 @@
+/* =========================================================
+   GOOGLE ONE-TAP GMAIL VERIFICATION CARD (NAVBAR POPOVER)
+   ========================================================= */
+
+.nav-user-container {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.google-onetap-popover {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  width: 364px;
+  max-width: calc(100vw - 24px);
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(15, 23, 42, 0.09);
+  border-radius: 18px;
+  padding: 20px 20px 18px;
+  box-shadow:
+    0 20px 44px -12px rgba(15, 23, 42, 0.16),
+    0 4px 14px -4px rgba(15, 23, 42, 0.06);
+  z-index: 1250;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  animation: googleOneTapIn 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-sizing: border-box;
+}
+
+.mobile-onetap-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 2500;
+}
+
+.mobile-onetap-backdrop .google-onetap-popover {
+  position: relative;
+  top: auto;
+  right: auto;
+  width: 100%;
+  max-width: 364px;
+}
+
+.onetap-build-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 14px;
+}
+
+.onetap-build-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 9999px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #0f172a;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.onetap-security-note {
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+.google-onetap-popover * {
+  box-sizing: border-box;
+}
+
+@keyframes googleOneTapIn {
+  from {
+    opacity: 0;
+    transform: translateY(-6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Top Row: [G]  Sign in to ... with Google  [×] */
+.onetap-header-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.onetap-header-left {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+  min-width: 0;
+  flex: 1;
+}
+
+.onetap-g-wrap {
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.onetap-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.38;
+  color: #1f1f1f;
+  letter-spacing: -0.01em;
+  text-align: left;
+}
+
+.onetap-subtitle {
+  margin: 3px 0 0;
+  font-size: 12.5px;
+  color: #5f6368;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.onetap-close-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: #5f6368;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.15s ease, color 0.15s ease;
+  padding: 0;
+  margin-top: -2px;
+  margin-right: -4px;
+}
+
+.onetap-close-btn:hover {
+  background: #f1f3f4;
+  color: #1f1f1f;
+}
+
+/* Google Material 3 Blue Pill Continue Button */
+.onetap-blue-pill-btn {
+  width: 100%;
+  height: 42px;
+  margin-top: 18px;
+  border: none;
+  border-radius: 9999px;
+  background: #0b57d0;
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: background-color 0.18s ease, box-shadow 0.18s ease, transform 0.12s ease;
+}
+
+.onetap-blue-pill-btn:hover:not(:disabled) {
+  background: #0842a0;
+  box-shadow: 0 2px 8px rgba(11, 87, 208, 0.35);
+}
+
+.onetap-blue-pill-btn:active:not(:disabled) {
+  transform: scale(0.985);
+}
+
+.onetap-blue-pill-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Step Body (Gmail Input & OTP) */
+.onetap-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.onetap-input-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 44px;
+  padding: 0 13px;
+  border-radius: 12px;
+  border: 1.5px solid #dadce0;
+  background: #ffffff;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.onetap-input-box:focus-within {
+  border-color: #0b57d0;
+  box-shadow: 0 0 0 3px rgba(11, 87, 208, 0.12);
+}
+
+.onetap-input-box.has-error {
+  border-color: #d93025;
+  box-shadow: 0 0 0 3px rgba(217, 48, 37, 0.1);
+}
+
+.onetap-input-box input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: #1f1f1f;
+}
+
+.onetap-input-box input::placeholder {
+  color: #80868b;
+  font-weight: 400;
+}
+
+.onetap-domain-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: #0b57d0;
+  background: #e8f0fe;
+  padding: 2px 8px;
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+
+.onetap-chip-btn {
+  align-self: flex-start;
+  border: 1px solid #d2e3fc;
+  background: #e8f0fe;
+  color: #1967d2;
+  border-radius: 9999px;
+  padding: 4px 11px;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.onetap-error {
+  background: #fce8e6;
+  color: #c5221f;
+  border-radius: 10px;
+  padding: 8px 11px;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.onetap-info {
+  background: #e8f0fe;
+  color: #1967d2;
+  border-radius: 10px;
+  padding: 8px 11px;
+  font-size: 12.5px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: left;
+}
+
+.onetap-otp-row {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 7px;
+}
+
+.onetap-otp-row.shake {
+  animation: onetapShake 0.4s ease;
+}
+
+@keyframes onetapShake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-5px); }
+  40%, 80% { transform: translateX(5px); }
+}
+
+.onetap-otp-digit {
+  width: 100%;
+  height: 44px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1f1f1f;
+  background: #f8f9fa;
+  border: 1.5px solid #dadce0;
+  border-radius: 10px;
+  outline: none;
+}
+
+.onetap-otp-digit:focus {
+  background: #ffffff;
+  border-color: #0b57d0;
+  box-shadow: 0 0 0 3px rgba(11, 87, 208, 0.14);
+}
+
+.onetap-footer-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px solid #f1f3f4;
+  font-size: 12px;
+}
+
+.onetap-link-btn {
+  border: none;
+  background: transparent;
+  padding: 0;
+  color: #0b57d0;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.onetap-link-btn:hover {
+  text-decoration: underline;
+}
+
+.onetap-link-btn:disabled {
+  color: #9aa0a6;
+  cursor: not-allowed;
+  text-decoration: none;
+}
+
+/* Signed-in Account Card inside Popover */
+.onetap-account-chip {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: #f8f9fa;
+  border: 1px solid #e8eaed;
+  margin-top: 14px;
+}
+
+.onetap-account-initial {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #0b57d0;
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.onetap-account-meta {
+  min-width: 0;
+  flex: 1;
+  text-align: left;
+}
+
+.onetap-account-name {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #1f1f1f;
+  text-transform: capitalize;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.onetap-account-email {
+  font-size: 12px;
+  color: #5f6368;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.onetap-verified-badge {
+  font-size: 11px;
+  font-weight: 600;
+  color: #137333;
+  background: #e6f4ea;
+  padding: 3px 8px;
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+
+.onetap-secondary-pill {
+  width: 100%;
+  height: 38px;
+  margin-top: 8px;
+  border: 1px solid #dadce0;
+  border-radius: 9999px;
+  background: #ffffff;
+  color: #3c4043;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.onetap-secondary-pill:hover {
+  background: #f8f9fa;
+}

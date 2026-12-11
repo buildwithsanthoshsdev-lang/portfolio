@@ -1,0 +1,353 @@
+/* --- GOOGLE ADS / SHOWCASE COMPONENT STYLES --- */
+.gas-section {
+    width: 100%;
+    background: #ffffff;
+    padding: 100px 5%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.gas-container {
+    display: grid;
+    grid-template-columns: 240px 1fr 380px;
+    gap: 48px;
+    align-items: center;
+    max-width: 1240px;
+    width: 100%;
+}
+
+/* Left Column: Pill List */
+.gas-pills-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    align-items: flex-start;
+}
+
+.gas-pill-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 24px;
+    border-radius: 9999px;
+    border: 1px solid #e5e7eb;
+    background: #ffffff;
+    color: #374151;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 14.5px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+    outline: none;
+    width: auto;
+    text-align: left;
+}
+
+.gas-pill-btn:hover {
+    border-color: #9ca3af;
+    background: #f9fafb;
+}
+
+.gas-pill-btn.active {
+    background: #1e1e1e;
+    color: #ffffff;
+    border-color: #1e1e1e;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+}
+
+.gas-pill-icon {
+    font-size: 14px;
+    width: 16px;
+    text-align: center;
+}
+
+.gas-pill-btn.active .gas-pill-icon {
+    color: #ffffff;
+}
+
+.gas-pill-btn:not(.active) .gas-pill-icon {
+    color: #4b5563;
+}
+
+/* Center Column: Phone Mockup */
+.gas-mockup-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0;
+    min-height: 480px;
+}
+
+.gas-phone-frame {
+    width: 240px;
+    height: 450px;
+    background: #fafafa;
+    border: 2.5px solid #e5e7eb;
+    border-radius: 38px;
+    position: relative;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.04);
+    box-sizing: border-box;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gas-phone-notch {
+    width: 64px;
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 5px;
+    margin-bottom: 24px;
+}
+
+.gas-phone-screen-content {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    opacity: 0.5;
+}
+
+.gas-skeleton-bar {
+    height: 10px;
+    background: #e2e8f0;
+    border-radius: 5px;
+}
+
+.gas-skeleton-bar.wide {
+    width: 100%;
+}
+
+.gas-skeleton-bar.medium {
+    width: 70%;
+}
+
+.gas-skeleton-bar.short {
+    width: 40%;
+}
+
+.gas-skeleton-box {
+    width: 100%;
+    height: 220px;
+    background: #edf2f7;
+    border-radius: 12px;
+}
+
+/* Overlapping Floating Cards */
+.gas-floating-cards-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 14px;
+    z-index: 10;
+    width: 330px;
+    justify-content: center;
+}
+
+.gas-card-item {
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.09);
+    overflow: hidden;
+    width: 155px;
+    border: 1px solid #f1f5f9;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+    animation: gasCardFadeIn 0.4s ease-out;
+}
+
+.gas-card-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 36px rgba(0, 0, 0, 0.13);
+}
+
+@keyframes gasCardFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.96) translateY(6px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.gas-card-img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    display: block;
+}
+
+.gas-card-body {
+    padding: 10px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: #ffffff;
+}
+
+.gas-card-brand-row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.gas-brand-badge {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    font-weight: 800;
+    font-size: 8.5px;
+    color: #ffffff;
+    padding: 2px 5px;
+    border-radius: 4px;
+    letter-spacing: 0.5px;
+}
+
+.gas-card-title {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #1f2937;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.gas-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 2px;
+}
+
+.gas-card-sub-tag {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 9.5px;
+    font-weight: 700;
+    color: #059669;
+    letter-spacing: 0.3px;
+}
+
+.gas-card-arrow-circle {
+    width: 20px;
+    height: 20px;
+    background: #eff6ff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #2563eb;
+    font-size: 8px;
+}
+
+/* Right Column: Info & Links */
+.gas-info-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.gas-title {
+    font-family: 'Plus Jakarta Sans', 'Inter', 'Open Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: clamp(28px, 2.8vw, 38px);
+    font-weight: 800;
+    color: #18181b;
+    line-height: 1.15;
+    letter-spacing: -0.035em;
+    margin-bottom: 14px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+}
+
+.gas-subtext {
+    font-family: 'Inter', 'Open Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 16px;
+    color: #4b5563;
+    line-height: 1.6;
+    max-width: 420px;
+    margin: 0 0 24px 0;
+    letter-spacing: -0.015em;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Links List */
+.gas-links-list {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    border-top: 1px solid #f1f5f9;
+}
+
+.gas-link-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 0;
+    border-bottom: 1px solid #f1f5f9;
+    text-decoration: none;
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+.gas-link-text {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #0f172a;
+    transition: color 0.25s ease;
+    letter-spacing: -0.2px;
+}
+
+.gas-arrow {
+    font-size: 14px;
+    color: #334155;
+    transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), color 0.25s ease;
+    flex-shrink: 0;
+    margin-left: 16px;
+}
+
+.gas-link-item:hover .gas-link-text {
+    color: #059669;
+}
+
+.gas-link-item:hover .gas-arrow {
+    transform: translateX(6px);
+    color: #059669;
+}
+
+/* Mobile Responsive */
+@media (max-width: 1024px) {
+    .gas-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .gas-pills-list {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: 100%;
+    }
+
+    .gas-info-column {
+        align-items: center;
+        text-align: center;
+    }
+
+    .gas-subtext {
+        max-width: 500px;
+    }
+
+    .gas-links-list {
+        max-width: 450px;
+    }
+}

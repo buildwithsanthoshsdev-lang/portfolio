@@ -1,0 +1,352 @@
+/* AIShortsCard.css - Authentic YouTube Shorts Look & Experience */
+
+.ai-shorts-container {
+  position: relative;
+  width: 290px;
+  height: 515px;
+  border-radius: 26px;
+  overflow: hidden;
+  background: #000000;
+  box-shadow:
+    0 25px 50px -10px rgba(0, 0, 0, 0.25),
+    0 0 0 1px rgba(255, 255, 255, 0.1),
+    0 0 30px rgba(26, 115, 232, 0.15);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  user-select: none;
+  margin: 0 auto;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.ai-shorts-container:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow:
+    0 30px 60px -10px rgba(0, 0, 0, 0.35),
+    0 0 0 1px rgba(255, 255, 255, 0.2),
+    0 0 40px rgba(26, 115, 232, 0.25);
+}
+
+/* Video Player */
+.ai-shorts-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: contrast(1.1) saturate(1.15) brightness(1.02);
+}
+
+/* Gradient Overlays */
+.ai-shorts-top-gradient {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 100px;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0) 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.ai-shorts-bottom-gradient {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 220px;
+  background: linear-gradient(0deg, rgba(0, 0, 0, 0.88) 0%, rgba(0, 0, 0, 0.4) 60%, rgba(0, 0, 0, 0) 100%);
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Top Bar: Shorts Logo & Controls */
+.ai-shorts-top-bar {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 5;
+}
+
+.ai-shorts-badge {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(8px);
+  padding: 4px 10px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.ai-shorts-icon-svg {
+  display: flex;
+  align-items: center;
+}
+
+.ai-shorts-text {
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: -0.2px;
+}
+
+.ai-shorts-hd-tag {
+  background: #ff0000;
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 800;
+  padding: 2px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.ai-shorts-top-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.ai-shorts-icon-btn {
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.ai-shorts-icon-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Right Vertical Actions Sidebar */
+.ai-shorts-right-actions {
+  position: absolute;
+  right: 12px;
+  bottom: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  z-index: 5;
+}
+
+.ai-shorts-action-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+  color: #ffffff;
+  transition: transform 0.2s ease;
+}
+
+.ai-shorts-action-item:hover {
+  transform: scale(1.12);
+}
+
+.ai-shorts-action-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 17px;
+  color: #ffffff;
+  transition: background 0.2s, color 0.2s;
+}
+
+.ai-shorts-action-item.liked .ai-shorts-action-btn {
+  background: #ff0000;
+  color: #ffffff;
+  border-color: #ff0000;
+}
+
+.ai-shorts-action-label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+}
+
+/* Spinning Disc / Sound Item */
+.ai-shorts-disc-wrap {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  overflow: hidden;
+  animation: spinDisc 4s linear infinite;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  margin-top: 4px;
+}
+
+@keyframes spinDisc {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ai-shorts-disc-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Bottom Left Details Section */
+.ai-shorts-bottom-details {
+  position: absolute;
+  left: 14px;
+  bottom: 24px;
+  right: 70px;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 8px;
+}
+
+/* Creator Profile Row */
+.ai-shorts-creator-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ai-shorts-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1.5px solid #ffffff;
+  object-fit: cover;
+}
+
+.ai-shorts-handle {
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ai-shorts-check-icon {
+  color: #38bdf8;
+  font-size: 11px;
+}
+
+.ai-shorts-sub-btn {
+  background: #ff0000;
+  color: #ffffff;
+  border: none;
+  border-radius: 16px;
+  padding: 4px 10px;
+  font-size: 10.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.ai-shorts-sub-btn.subscribed {
+  background: rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  backdrop-filter: blur(4px);
+}
+
+/* Caption */
+.ai-shorts-caption {
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #f1f5f9;
+  line-height: 1.35;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin: 0;
+}
+
+.ai-shorts-hashtag {
+  font-weight: 700;
+  color: #38bdf8;
+}
+
+/* Sound Track Row */
+.ai-shorts-sound-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 10px;
+  color: #e2e8f0;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 100%;
+}
+
+.ai-shorts-sound-text {
+  font-weight: 600;
+  animation: marquee 8s linear infinite;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-30%);
+  }
+}
+
+/* Bottom Progress Line */
+.ai-shorts-progress-bar {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3.5px;
+  background: rgba(255, 255, 255, 0.3);
+  z-index: 6;
+}
+
+.ai-shorts-progress-fill {
+  height: 100%;
+  background: #ff0000;
+  width: 0%;
+  animation: progressLoop 10s linear infinite;
+}
+
+@keyframes progressLoop {
+  0% {
+    width: 0%;
+  }
+
+  100% {
+    width: 100%;
+  }
+}

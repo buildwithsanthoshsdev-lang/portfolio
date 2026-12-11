@@ -1,0 +1,722 @@
+/* ==========================================================================
+   WHATSAPP & EMAIL AUTOMATION STYLES
+   Exact Meta Messenger for Business Layout with Pure Animated White-Box Logo Showcases
+   ========================================================================== */
+
+:root {
+  --wa-primary: #0064e0;
+  --wa-primary-hover: #0052b8;
+  --wa-green: #25d366;
+  --wa-dark: #0f172a;
+  --wa-text: #1e293b;
+  --wa-muted: #475569;
+  --wa-border: #e2e8f0;
+  --wa-border-light: #f1f5f9;
+  --wa-radius-sm: 8px;
+  --wa-radius-md: 14px;
+  --wa-radius-lg: 20px;
+  --wa-radius-pill: 9999px;
+  --wa-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --wa-transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.wa-page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: var(--wa-text);
+  font-family: var(--wa-font);
+  overflow-x: hidden;
+  padding-top: 80px;
+}
+
+.wa-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.wa-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+/* ==========================================================================
+   1. HERO SECTION (Messenger for Business Style Header)
+   ========================================================================== */
+.wa-hero-section {
+  padding: 50px 0 70px;
+  background: linear-gradient(135deg, #f0fdf4 0%, #edf5ff 50%, #f8fafc 100%);
+  border-bottom: 1px solid var(--wa-border-light);
+}
+
+.wa-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.wa-hero-content {
+  max-width: 520px;
+}
+
+.wa-hero-title {
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.wa-hero-description {
+  font-size: 19.5px;
+  line-height: 1.7;
+  color: #334155;
+  margin-bottom: 28px;
+}
+
+.wa-hero-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.wa-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 28px;
+  background-color: var(--wa-primary);
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--wa-radius-pill);
+  text-decoration: none;
+  transition: var(--wa-transition);
+  box-shadow: 0 4px 14px rgba(0, 100, 224, 0.25);
+  border: none;
+  cursor: pointer;
+}
+
+.wa-btn-primary:hover {
+  background-color: var(--wa-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 100, 224, 0.35);
+}
+
+.wa-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 24px;
+  background-color: #ffffff;
+  color: var(--wa-dark) !important;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--wa-radius-pill);
+  text-decoration: none;
+  transition: var(--wa-transition);
+  border: 1.5px solid var(--wa-border);
+  cursor: pointer;
+}
+
+.wa-btn-outline:hover {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+/* ── Hero White-Box Logo Showcase (NO WORDS, ONLY LOGOS) ── */
+.wa-white-logo-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  min-height: 330px;
+  background: #ffffff;
+  border-radius: var(--wa-radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.12);
+  border: 1.5px solid rgba(255, 255, 255, 0.9);
+}
+
+.wa-visual-glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(circle, rgba(37, 211, 102, 0.16) 0%, rgba(0, 100, 224, 0.12) 45%, transparent 75%);
+  filter: blur(44px);
+  pointer-events: none;
+  animation: waAuraPulse 6s ease-in-out infinite alternate;
+}
+
+@keyframes waAuraPulse {
+  0% { transform: scale(0.92) translate(-10px, -10px); opacity: 0.7; }
+  100% { transform: scale(1.15) translate(15px, 15px); opacity: 1; }
+}
+
+.wa-visual-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+}
+
+.wa-center-duo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  z-index: 3;
+}
+
+.wa-center-connector {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, rgba(37, 211, 102, 0.4) 0%, rgba(234, 67, 53, 0.4) 100%);
+  border-radius: 99px;
+  z-index: 1;
+}
+
+.wa-core-logo {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 126px;
+  height: 126px;
+  border-radius: 30px;
+  background: #ffffff;
+  border: 2px solid #edf2f7;
+  box-shadow: 0 14px 35px -8px rgba(15, 23, 42, 0.1);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+  cursor: pointer;
+}
+
+.wa-core-logo:hover {
+  transform: scale(1.12) translateY(-6px);
+}
+
+.wa-core-logo.whatsapp {
+  color: #25d366;
+  animation: waFloatSlow 4s ease-in-out infinite;
+}
+.wa-core-logo.whatsapp:hover {
+  border-color: #25d366;
+  box-shadow: 0 20px 45px rgba(37, 211, 102, 0.35);
+}
+
+.wa-core-logo.gmail {
+  animation: waFloatReverse 4.5s ease-in-out infinite;
+}
+.wa-core-logo.gmail:hover {
+  border-color: #ea4335;
+  box-shadow: 0 20px 45px rgba(234, 67, 53, 0.35);
+}
+
+.wa-core-logo svg {
+  display: block;
+}
+
+.wa-satellite-logo {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid #edf2f7;
+  z-index: 2;
+  box-shadow: 0 8px 20px -4px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.wa-satellite-logo:hover {
+  transform: scale(1.18) translateY(-3px);
+  box-shadow: 0 12px 28px -4px rgba(15, 23, 42, 0.16);
+  border-color: #cbd5e1;
+}
+
+.wa-satellite-logo.node {
+  top: 26px;
+  left: 32px;
+  color: #339933;
+  animation: waFloatOrbit1 5s ease-in-out infinite;
+}
+.wa-satellite-logo.node svg { font-size: 32px; }
+
+.wa-satellite-logo.openai {
+  top: 26px;
+  right: 32px;
+  color: #10a37f;
+  animation: waFloatOrbit2 5.5s ease-in-out infinite;
+}
+.wa-satellite-logo.openai svg { font-size: 30px; }
+
+.wa-satellite-logo.stripe {
+  bottom: 26px;
+  left: 32px;
+  color: #635bff;
+  animation: waFloatOrbit2 5.2s ease-in-out infinite 0.7s;
+}
+.wa-satellite-logo.stripe svg { font-size: 28px; }
+
+.wa-satellite-logo.redis {
+  bottom: 26px;
+  right: 32px;
+  color: #dc382d;
+  animation: waFloatOrbit1 5.8s ease-in-out infinite 0.3s;
+}
+.wa-satellite-logo.redis svg { font-size: 30px; }
+
+@keyframes waFloatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes waFloatReverse {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(7px); }
+}
+
+@keyframes waFloatOrbit1 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-6px, -8px); }
+}
+
+@keyframes waFloatOrbit2 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(8px, -6px); }
+}
+
+/* ==========================================================================
+   2. SECTION 2: STATEMENT + VERTICAL CAPABILITIES LIST
+   ========================================================================== */
+.wa-statement-section {
+  padding: 60px 0 70px;
+  background-color: #ffffff;
+}
+
+.wa-statement-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 56px;
+  align-items: flex-start;
+}
+
+.wa-statement-title {
+  font-size: 25px;
+  line-height: 1.35;
+  font-weight: 750;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+  margin-bottom: 14px;
+}
+
+.wa-statement-desc {
+  font-size: 18px;
+  line-height: 1.7;
+  color: var(--wa-muted);
+}
+
+.wa-capabilities-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.wa-cap-item {
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--wa-border-light);
+}
+
+.wa-cap-title {
+  font-size: 17.5px;
+  font-weight: 750;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.wa-cap-desc {
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--wa-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   3. SECTION 3: DARK STAT CALLOUT BANNER (Matching Image 2)
+   ========================================================================== */
+.wa-stat-banner-section {
+  padding: 20px 0 60px;
+  background: #ffffff;
+}
+
+.wa-stat-banner-box {
+  background: #0f172a;
+  border-radius: var(--wa-radius-lg);
+  padding: 44px 36px;
+  color: #ffffff;
+  box-shadow: 0 20px 45px -10px rgba(15, 23, 42, 0.25);
+}
+
+.wa-stat-banner-label {
+  font-size: 17.5px;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.wa-stat-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  text-align: center;
+}
+
+.wa-stat-item-number {
+  font-size: 38px;
+  font-weight: 800;
+  color: #38bdf8;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.wa-stat-item-desc {
+  font-size: 14.5px;
+  line-height: 1.55;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+/* ==========================================================================
+   4. SECTION 4: SPLIT FEATURE WITH WHITE-BOX LOGO GRAPHIC
+   ========================================================================== */
+.wa-split-section {
+  padding: 60px 0;
+  background-color: #ffffff;
+  border-top: 1px solid var(--wa-border-light);
+}
+
+.wa-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.wa-split-title {
+  font-size: 24px;
+  line-height: 1.32;
+  font-weight: 750;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+  margin-bottom: 22px;
+}
+
+.wa-split-subpoint {
+  margin-bottom: 20px;
+}
+
+.wa-split-subtitle {
+  font-size: 17.5px;
+  font-weight: 750;
+  color: #0f172a;
+  margin-bottom: 6px;
+}
+
+.wa-split-subdesc {
+  font-size: 15.5px;
+  line-height: 1.65;
+  color: var(--wa-muted);
+  margin: 0;
+}
+
+.wa-split-logo-box {
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  background: #ffffff;
+  border-radius: var(--wa-radius-lg);
+  border: 1.5px solid var(--wa-border);
+  box-shadow: 0 16px 40px -10px rgba(15, 23, 42, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ==========================================================================
+   5. SECTION 5: FAQ ACCORDION LIST
+   ========================================================================== */
+.wa-faq-section {
+  padding: 60px 0 70px;
+  background: #f8fafc;
+  border-top: 1px solid var(--wa-border-light);
+  border-bottom: 1px solid var(--wa-border-light);
+}
+
+.wa-faq-header {
+  margin-bottom: 32px;
+}
+
+.wa-section-heading {
+  font-size: 23px;
+  line-height: 1.35;
+  font-weight: 750;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+  margin-bottom: 8px;
+}
+
+.wa-faq-list {
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border: 1.5px solid var(--wa-border);
+  border-radius: var(--wa-radius-md);
+  overflow: hidden;
+}
+
+.wa-faq-item {
+  border-bottom: 1px solid var(--wa-border);
+}
+.wa-faq-item:last-child {
+  border-bottom: none;
+}
+
+.wa-faq-btn {
+  width: 100%;
+  padding: 22px 24px;
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.2s ease;
+}
+
+.wa-faq-btn:hover {
+  background: #f8fafc;
+}
+
+.wa-faq-question {
+  font-size: 16.5px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.wa-faq-arrow {
+  color: #64748b;
+  font-size: 14px;
+  transition: transform 0.25s ease;
+}
+
+.wa-faq-drawer {
+  padding: 0 24px 22px;
+  background: #ffffff;
+  font-size: 15.5px;
+  line-height: 1.68;
+  color: var(--wa-muted);
+}
+
+/* ==========================================================================
+   6. SECTION 6: USE CASE CARDS (3 Columns)
+   ========================================================================== */
+.wa-usecases-section {
+  padding: 70px 0;
+  background-color: #ffffff;
+}
+
+.wa-usecases-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.wa-usecase-card {
+  background: #ffffff;
+  border: 1.5px solid var(--wa-border);
+  border-radius: var(--wa-radius-md);
+  padding: 30px 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: var(--wa-transition);
+  text-decoration: none;
+  color: var(--wa-text);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.02);
+}
+
+.wa-usecase-card:hover {
+  transform: translateY(-4px);
+  border-color: #cbd5e1;
+  box-shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.08);
+}
+
+.wa-usecase-title {
+  font-size: 17.5px;
+  font-weight: 750;
+  color: #0f172a;
+  line-height: 1.38;
+  margin-bottom: 10px;
+}
+
+.wa-usecase-desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--wa-muted);
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.wa-usecase-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 650;
+  color: var(--wa-primary);
+}
+
+/* ==========================================================================
+   7. SECTION 7: RELATED CONTENT (3x2 Grid)
+   ========================================================================== */
+.wa-related-section {
+  padding: 60px 0 90px;
+  background-color: #ffffff;
+  border-top: 1px solid var(--wa-border-light);
+}
+
+.wa-related-grid-3x2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 36px;
+  row-gap: 18px;
+}
+
+.wa-related-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+  border-bottom: 1px solid #e2e8f0;
+  text-decoration: none;
+  color: #0f172a;
+  transition: border-color 0.2s ease;
+}
+
+.wa-related-item:hover {
+  border-color: var(--wa-primary);
+}
+
+.wa-related-item-text {
+  font-size: 16.5px;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.45;
+  transition: color 0.2s ease;
+}
+
+.wa-related-item:hover .wa-related-item-text {
+  color: var(--wa-primary);
+}
+
+.wa-related-item-arrow {
+  color: #64748b;
+  font-size: 13.5px;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.wa-related-item:hover .wa-related-item-arrow {
+  color: var(--wa-primary);
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .wa-hero-grid,
+  .wa-statement-grid,
+  .wa-split-grid,
+  .wa-stat-grid-4,
+  .wa-usecases-grid-3,
+  .wa-related-grid-3x2 {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 768px) {
+  .wa-page-wrapper {
+    padding-top: 60px;
+  }
+
+  .wa-container {
+    padding: 0 20px;
+  }
+
+  .wa-hero-title {
+    font-size: 23px;
+  }
+
+  .wa-hero-description {
+    font-size: 17px;
+  }
+
+  .wa-statement-title {
+    font-size: 22px;
+  }
+
+  .wa-statement-desc {
+    font-size: 16px;
+  }
+
+  .wa-split-title {
+    font-size: 21px;
+  }
+
+  .wa-core-logo {
+    width: 92px;
+    height: 92px;
+    border-radius: 22px;
+  }
+
+  .wa-core-logo svg {
+    width: 50px !important;
+    height: 50px !important;
+  }
+
+  .wa-center-duo {
+    gap: 32px;
+  }
+}

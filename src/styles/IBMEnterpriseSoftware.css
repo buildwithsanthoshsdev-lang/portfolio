@@ -1,0 +1,670 @@
+/* ==========================================================================
+   IBM ENTERPRISE SOFTWARE PAGE STYLES
+   Exact layout fidelity to the LangGraph Workflows reference format:
+   1. Hero with Left Content/Buttons + Right White-Box Pure Animated Logo Stage
+   2. Alternating Split 1 (White Box Left, Text Right)
+   3. Alternating Split 2 (Text Left, White Box Right)
+   4. Innovations Section (2 Preview Cards with Pure Logo Boxes)
+   5. Statement Banner Strip (Centered CTA)
+   6. 2x2 Resource Matrix Grid
+   7. 3 News / Ecosystem Cards
+   ========================================================================== */
+
+:root {
+  --ibm-primary: #0f62fe;
+  --ibm-primary-hover: #0043ce;
+  --ibm-dark: #0f172a;
+  --ibm-text: #1e293b;
+  --ibm-muted: #475569;
+  --ibm-border: #e2e8f0;
+  --ibm-border-light: #f1f5f9;
+  --ibm-radius-sm: 8px;
+  --ibm-radius-md: 14px;
+  --ibm-radius-lg: 20px;
+  --ibm-radius-pill: 9999px;
+  --ibm-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --ibm-transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ibm-page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: var(--ibm-text);
+  font-family: var(--ibm-font);
+  overflow-x: hidden;
+  padding-top: 80px;
+}
+
+.ibm-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.ibm-eyebrow {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   1. HERO SECTION (LangGraph Reference Format)
+   ───────────────────────────────────────────────────────────────────────── */
+.ibm-hero-section {
+  padding: 40px 0 60px;
+  background: #ffffff;
+}
+
+.ibm-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.ibm-hero-content {
+  max-width: 520px;
+}
+
+.ibm-hero-title {
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.ibm-hero-description {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ibm-muted);
+  margin-bottom: 28px;
+}
+
+.ibm-hero-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ibm-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 28px;
+  background-color: var(--ibm-primary);
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--ibm-radius-pill);
+  text-decoration: none;
+  transition: var(--ibm-transition);
+  box-shadow: 0 4px 14px rgba(15, 98, 254, 0.25);
+  border: none;
+  cursor: pointer;
+}
+
+.ibm-btn-primary:hover {
+  background-color: var(--ibm-primary-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(15, 98, 254, 0.35);
+}
+
+.ibm-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 24px;
+  background-color: transparent;
+  color: var(--ibm-dark) !important;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--ibm-radius-pill);
+  text-decoration: none;
+  transition: var(--ibm-transition);
+  border: 1.5px solid var(--ibm-border);
+  cursor: pointer;
+}
+
+.ibm-btn-outline:hover {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+/* ── Hero White-Box Logo Visual (NO WORDS, ONLY LOGOS) ── */
+.ibm-white-logo-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  min-height: 330px;
+  background: #ffffff;
+  border-radius: var(--ibm-radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.09);
+  border: 1.5px solid #e2e8f0;
+}
+
+.ibm-visual-glow {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(15, 98, 254, 0.12) 0%, rgba(238, 0, 0, 0.08) 45%, transparent 75%);
+  filter: blur(44px);
+  pointer-events: none;
+  animation: ibmAuraPulse 6s ease-in-out infinite alternate;
+}
+
+@keyframes ibmAuraPulse {
+  0% { transform: scale(0.92) translate(-10px, -10px); opacity: 0.7; }
+  100% { transform: scale(1.15) translate(15px, 15px); opacity: 1; }
+}
+
+.ibm-visual-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+}
+
+.ibm-center-trio {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  z-index: 3;
+}
+
+.ibm-core-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 104px;
+  height: 104px;
+  border-radius: 26px;
+  background: #ffffff;
+  border: 1.5px solid #edf2f7;
+  box-shadow: 0 10px 25px -4px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.ibm-core-logo:hover {
+  transform: scale(1.14) translateY(-4px);
+}
+
+.ibm-core-logo.ibm-mark {
+  color: #0f62fe;
+  animation: ibmFloatSlow 4s ease-in-out infinite;
+}
+.ibm-core-logo.ibm-mark:hover {
+  border-color: #0f62fe;
+  box-shadow: 0 16px 36px rgba(15, 98, 254, 0.3);
+}
+
+.ibm-core-logo.openshift {
+  color: #ee0000;
+  animation: ibmFloatReverse 4.5s ease-in-out infinite;
+}
+.ibm-core-logo.openshift:hover {
+  border-color: #ee0000;
+  box-shadow: 0 16px 36px rgba(238, 0, 0, 0.3);
+}
+
+.ibm-core-logo.watsonx {
+  animation: ibmFloatSlow 4.2s ease-in-out infinite 0.5s;
+}
+.ibm-core-logo.watsonx:hover {
+  border-color: #11d3f3;
+  box-shadow: 0 16px 36px rgba(17, 211, 243, 0.35);
+}
+
+@keyframes ibmFloatSlow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes ibmFloatReverse {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}
+
+.ibm-satellite-logo {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid #edf2f7;
+  z-index: 2;
+  box-shadow: 0 8px 20px -4px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.ibm-satellite-logo:hover {
+  transform: scale(1.18) translateY(-3px);
+  box-shadow: 0 12px 28px -4px rgba(15, 23, 42, 0.16);
+  border-color: #cbd5e1;
+}
+
+.ibm-satellite-logo.mq {
+  top: 26px;
+  left: 32px;
+  color: #0f62fe;
+}
+.ibm-satellite-logo.k8s {
+  top: 26px;
+  right: 32px;
+  color: #326ce5;
+}
+.ibm-satellite-logo.kafka {
+  bottom: 26px;
+  left: 32px;
+  color: #231f20;
+}
+.ibm-satellite-logo.linux {
+  bottom: 26px;
+  right: 32px;
+  color: #fcc624;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   2. ALTERNATING SPLIT SECTIONS (LangGraph Reference Format)
+   ───────────────────────────────────────────────────────────────────────── */
+.ibm-split-section {
+  padding: 60px 0;
+  background: #ffffff;
+}
+
+.ibm-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 64px;
+}
+
+.ibm-split-grid.reverse {
+  direction: rtl;
+}
+
+.ibm-split-grid.reverse > * {
+  direction: ltr;
+}
+
+.ibm-split-content {
+  max-width: 500px;
+}
+
+.ibm-split-title {
+  font-size: 24px;
+  line-height: 1.35;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.ibm-split-desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ibm-muted);
+  margin-bottom: 28px;
+}
+
+.ibm-feature-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  min-height: 280px;
+  background: #ffffff;
+  border-radius: var(--ibm-radius-lg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 16px 40px -12px rgba(15, 23, 42, 0.08);
+  border: 1.5px solid #e2e8f0;
+  overflow: hidden;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   3. INNOVATIONS SECTION (2 Preview Cards)
+   ───────────────────────────────────────────────────────────────────────── */
+.ibm-innovations-section {
+  padding: 60px 0 80px;
+  background: #ffffff;
+}
+
+.ibm-section-heading {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 36px;
+}
+
+.ibm-innovations-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+}
+
+.ibm-innovation-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.ibm-innovation-preview {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #ffffff;
+  border-radius: var(--ibm-radius-lg);
+  border: 1.5px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 30px -8px rgba(15, 23, 42, 0.06);
+  margin-bottom: 16px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.ibm-innovation-preview:hover {
+  transform: translateY(-3px);
+  border-color: #cbd5e1;
+  box-shadow: 0 20px 40px -10px rgba(15, 23, 42, 0.1);
+}
+
+.ibm-preview-logos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+}
+
+.ibm-preview-logo-item {
+  width: 68px;
+  height: 68px;
+  border-radius: 18px;
+  background: #ffffff;
+  border: 1.5px solid #edf2f7;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px -4px rgba(15, 23, 42, 0.08);
+  font-size: 36px;
+  transition: transform 0.25s ease;
+}
+
+.ibm-innovation-preview:hover .ibm-preview-logo-item {
+  transform: scale(1.08);
+}
+
+.ibm-innovation-caption {
+  font-size: 14.5px;
+  line-height: 1.6;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   4. STATEMENT BANNER STRIP (LangGraph Reference Format)
+   ───────────────────────────────────────────────────────────────────────── */
+.ibm-banner-strip-section {
+  padding: 60px 0;
+  background: #f8fafc;
+  border-top: 1px solid var(--ibm-border);
+  border-bottom: 1px solid var(--ibm-border);
+  text-align: center;
+}
+
+.ibm-banner-strip-inner {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.ibm-strip-title {
+  font-size: 24px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+
+.ibm-strip-desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ibm-muted);
+  margin-bottom: 24px;
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   5. 2x2 RESOURCE MATRIX ("Here's everything...")
+   ───────────────────────────────────────────────────────────────────────── */
+.ibm-matrix-section {
+  padding: 80px 0;
+  background: #ffffff;
+}
+
+.ibm-matrix-grid-2x2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.ibm-matrix-card {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: var(--ibm-radius-lg);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 6px 20px -4px rgba(15, 23, 42, 0.04);
+  transition: var(--ibm-transition);
+}
+
+.ibm-matrix-card:hover {
+  transform: translateY(-4px);
+  border-color: #0f62fe;
+  box-shadow: 0 16px 36px -8px rgba(15, 98, 254, 0.12);
+}
+
+.ibm-matrix-icon-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #edf5ff;
+  color: #0f62fe;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  margin-bottom: 18px;
+}
+
+.ibm-matrix-card-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.ibm-matrix-card-desc {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--ibm-muted);
+  margin-bottom: 24px;
+}
+
+.ibm-matrix-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0f62fe;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.2s ease;
+  text-decoration: none;
+}
+
+.ibm-matrix-card:hover .ibm-matrix-card-link {
+  color: #0043ce;
+  transform: translateX(3px);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   6. 3 NEWS / ECOSYSTEM CARDS ("Stay updated...")
+   ───────────────────────────────────────────────────────────────────────── */
+.ibm-news-section {
+  padding: 40px 0 90px;
+  background: #ffffff;
+}
+
+.ibm-news-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.ibm-news-card {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: var(--ibm-radius-lg);
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 4px 16px -4px rgba(15, 23, 42, 0.04);
+  transition: var(--ibm-transition);
+}
+
+.ibm-news-card:hover {
+  transform: translateY(-4px);
+  border-color: #cbd5e1;
+  box-shadow: 0 16px 36px -8px rgba(15, 23, 42, 0.09);
+}
+
+.ibm-news-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.ibm-news-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ibm-muted);
+  margin-bottom: 20px;
+}
+
+.ibm-news-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0f62fe;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  text-decoration: none;
+}
+
+.ibm-news-card:hover .ibm-news-link {
+  transform: translateX(3px);
+}
+
+/* ─────────────────────────────────────────────────────────────────────────
+   7. RESPONSIVE MEDIA QUERIES
+   ───────────────────────────────────────────────────────────────────────── */
+@media (max-width: 1024px) {
+  .ibm-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .ibm-hero-content {
+    max-width: 100%;
+  }
+
+  .ibm-white-logo-box {
+    max-width: 540px;
+    margin: 0 auto;
+  }
+
+  .ibm-split-grid,
+  .ibm-split-grid.reverse {
+    grid-template-columns: 1fr;
+    direction: ltr;
+    gap: 40px;
+  }
+
+  .ibm-feature-box {
+    max-width: 540px;
+    margin: 0 auto;
+  }
+
+  .ibm-matrix-grid-2x2 {
+    grid-template-columns: 1fr;
+  }
+
+  .ibm-news-grid-3 {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .ibm-page-wrapper {
+    padding-top: 70px;
+  }
+
+  .ibm-hero-section {
+    padding: 24px 0 40px;
+  }
+
+  .ibm-hero-title {
+    font-size: 22px;
+  }
+
+  .ibm-split-title,
+  .ibm-strip-title,
+  .ibm-section-heading {
+    font-size: 20px;
+  }
+
+  .ibm-innovations-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ibm-core-logo {
+    width: 78px;
+    height: 78px;
+    border-radius: 20px;
+  }
+
+  .ibm-satellite-logo {
+    width: 48px;
+    height: 48px;
+  }
+}

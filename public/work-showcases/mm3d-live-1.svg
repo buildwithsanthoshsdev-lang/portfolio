@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="0%" r="90%">
+      <stop offset="0%" stop-color="#0e1a33"/><stop offset="100%" stop-color="#04060d"/></radialGradient>
+    <linearGradient id="m" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f3f6fb"/><stop offset="50%" stop-color="#9aa6bb"/><stop offset="100%" stop-color="#f3f6fb"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g stroke="#1e90ff" stroke-width="1" opacity=".22" fill="none">
+    <circle cx="600" cy="315" r="120"/><circle cx="600" cy="315" r="220"/><circle cx="600" cy="315" r="330"/>
+    <path d="M600 315 600 -20M600 315 940 60M600 315 1060 315M600 315 940 570M600 315 600 650M600 315 260 570M600 315 140 315M600 315 260 60"/>
+  </g>
+  <text x="600" y="300" text-anchor="middle" font-family="Orbitron,Arial Black,sans-serif" font-weight="900" font-size="76" fill="url(#m)">MM 3D PRINTING</text>
+  <text x="600" y="360" text-anchor="middle" font-family="Inter,sans-serif" font-size="28" letter-spacing="10" fill="#1e90ff">IMAGINE • DESIGN • PRINT</text>
+  <text x="600" y="420" text-anchor="middle" font-family="Inter,sans-serif" font-size="21" fill="#9aa6bb">Premium 3D Printed Creations Made for You</text>
+</svg>

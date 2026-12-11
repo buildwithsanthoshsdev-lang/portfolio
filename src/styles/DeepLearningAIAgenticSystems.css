@@ -1,0 +1,563 @@
+/* ==========================================================================
+   DEEPLEARNING.AI AGENTIC SYSTEMS PAGE STYLES
+   Exact layout fidelity to Reference Image 2 (Edge CDN Clean White-Box Format):
+   1. Clean White Hero with Left Content/Buttons + Right White-Box Trio Logos & Bridge
+   2. Floating Status Telemetry Strip
+   3. Tabbed Discovery Showcase with Big Stat & Left White-Box Animated Logo Stage
+   4. Split Feature 1 (Text Left, White Box Right)
+   5. Split Feature 2 (Reversed - White Box Left, Text Right)
+   6. 3 Core Architectural Takeaways
+   7. 3x2 Related Specializations Grid
+   ========================================================================== */
+
+:root {
+  --agent-primary: #ef4444;
+  --agent-primary-hover: #dc2626;
+  --agent-blue: #0064e0;
+  --agent-dark: #0f172a;
+  --agent-text: #1e293b;
+  --agent-muted: #475569;
+  --agent-border: #e2e8f0;
+  --agent-border-light: #f1f5f9;
+  --agent-radius-sm: 8px;
+  --agent-radius-md: 14px;
+  --agent-radius-lg: 20px;
+  --agent-radius-pill: 9999px;
+  --agent-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --agent-transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.agent-page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: var(--agent-text);
+  font-family: var(--agent-font);
+  overflow-x: hidden;
+  padding-top: 80px;
+}
+
+.agent-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.agent-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--agent-primary);
+  margin-bottom: 12px;
+}
+
+/* ==========================================================================
+   1. HERO SECTION (Clean White Background Header)
+   ========================================================================== */
+.agent-hero-section {
+  padding: 50px 0 70px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--agent-border-light);
+  position: relative;
+  overflow: hidden;
+}
+
+.agent-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.agent-hero-content {
+  max-width: 530px;
+}
+
+.agent-hero-title {
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.agent-hero-description {
+  font-size: 19.5px;
+  line-height: 1.7;
+  color: #334155;
+  margin-bottom: 28px;
+}
+
+.agent-hero-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.agent-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 28px;
+  background: linear-gradient(90deg, #ef4444 0%, #dc2626 100%);
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--agent-radius-pill);
+  text-decoration: none;
+  transition: var(--agent-transition);
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.25);
+  border: none;
+  cursor: pointer;
+}
+
+.agent-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(239, 68, 68, 0.35);
+}
+
+.agent-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 24px;
+  background-color: #ffffff;
+  color: var(--agent-dark) !important;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--agent-radius-pill);
+  text-decoration: none;
+  transition: var(--agent-transition);
+  border: 1.5px solid var(--agent-border);
+  cursor: pointer;
+}
+
+.agent-btn-outline:hover {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+/* ── Pure Animated White-Box Logo Showcase (NO WORDS, ONLY LOGOS) ── */
+.agent-white-logo-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  min-height: 330px;
+  background: #ffffff;
+  border-radius: var(--agent-radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.09);
+  border: 1.5px solid #e2e8f0;
+}
+
+.agent-visual-glow {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(239, 68, 68, 0.12) 0%, rgba(0, 100, 224, 0.1) 45%, transparent 75%);
+  filter: blur(44px);
+  pointer-events: none;
+  animation: agentAuraPulse 6s ease-in-out infinite alternate;
+}
+
+@keyframes agentAuraPulse {
+  0% { transform: scale(0.92) translate(-10px, -10px); opacity: 0.7; }
+  100% { transform: scale(1.15) translate(15px, 15px); opacity: 1; }
+}
+
+.agent-visual-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+}
+
+/* Connecting Bridge Line between the 3 logos */
+.agent-center-connector {
+  position: absolute;
+  width: 280px;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(239, 68, 68, 0.4), rgba(0, 100, 224, 0.4), transparent);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.agent-center-trio {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  z-index: 3;
+}
+
+.agent-core-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 104px;
+  height: 104px;
+  border-radius: 26px;
+  background: #ffffff;
+  border: 1.5px solid #edf2f7;
+  box-shadow: 0 10px 25px -4px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.agent-core-logo:hover {
+  transform: scale(1.14) translateY(-4px);
+}
+
+.agent-core-logo.langgraph {
+  color: #1c3c3c;
+  animation: agentFloatSlow 4s ease-in-out infinite;
+}
+.agent-core-logo.langgraph:hover {
+  border-color: #2b7a78;
+  box-shadow: 0 16px 36px rgba(43, 122, 120, 0.3);
+}
+
+.agent-core-logo.deeplearning {
+  color: #ef4444;
+  animation: agentFloatReverse 4.5s ease-in-out infinite;
+}
+.agent-core-logo.deeplearning:hover {
+  border-color: #ef4444;
+  box-shadow: 0 16px 36px rgba(239, 68, 68, 0.3);
+}
+
+.agent-core-logo.claude {
+  color: #cc785c;
+  animation: agentFloatSlow 4.2s ease-in-out infinite 0.5s;
+}
+.agent-core-logo.claude:hover {
+  border-color: #cc785c;
+  box-shadow: 0 16px 36px rgba(204, 120, 92, 0.3);
+}
+
+@keyframes agentFloatSlow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes agentFloatReverse {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(6px); }
+}
+
+/* ==========================================================================
+   2. FLOATING STATUS STRIP
+   ========================================================================== */
+.agent-status-strip {
+  background: #f8fafc;
+  border-top: 1px solid var(--agent-border);
+  border-bottom: 1px solid var(--agent-border);
+  padding: 16px 0;
+}
+
+.agent-status-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.agent-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.agent-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #10a37f;
+  box-shadow: 0 0 0 3px rgba(16, 163, 127, 0.2);
+  animation: agentPulse 2s infinite;
+}
+
+@keyframes agentPulse {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 163, 127, 0.4); }
+  70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(16, 163, 127, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(16, 163, 127, 0); }
+}
+
+/* ==========================================================================
+   3. TABBED DISCOVERY SHOWCASE (Section 3)
+   ========================================================================== */
+.agent-tabs-section {
+  padding: 60px 0 80px;
+  background: #ffffff;
+}
+
+.agent-section-heading {
+  font-size: 22px;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 30px;
+}
+
+.agent-tabs-track {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 44px;
+  flex-wrap: wrap;
+}
+
+.agent-tab-btn {
+  padding: 9px 20px;
+  border-radius: var(--agent-radius-pill);
+  font-size: 13.5px;
+  font-weight: 600;
+  border: 1.5px solid var(--agent-border);
+  background: #ffffff;
+  color: #64748b;
+  cursor: pointer;
+  transition: var(--agent-transition);
+}
+
+.agent-tab-btn:hover {
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+
+.agent-tab-btn.active {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.18);
+}
+
+.agent-discovery-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.agent-stat-number {
+  font-size: 32px;
+  font-weight: 800;
+  color: #ef4444;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.agent-stat-desc {
+  font-size: 13.5px;
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+/* ==========================================================================
+   4 & 5. SPLIT SECTIONS (Sections 4 & 5)
+   ========================================================================== */
+.agent-split-section {
+  padding: 60px 0;
+  background: #ffffff;
+}
+
+.agent-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 64px;
+}
+
+.agent-split-grid.reverse {
+  direction: rtl;
+}
+
+.agent-split-grid.reverse > * {
+  direction: ltr;
+}
+
+.agent-split-title {
+  font-size: 24px;
+  line-height: 1.35;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.agent-split-desc {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--agent-muted);
+  margin-bottom: 28px;
+}
+
+/* ==========================================================================
+   6. 3-FEATURE HEROIC TAKEAWAYS
+   ========================================================================== */
+.agent-takeaways-section {
+  padding: 70px 0 80px;
+  background: #ffffff;
+  border-top: 1px solid var(--agent-border-light);
+}
+
+.agent-takeaways-list {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+}
+
+.agent-takeaway-item {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--agent-border);
+}
+
+.agent-takeaway-item:last-child {
+  border-bottom: none;
+}
+
+.agent-takeaway-title {
+  font-size: 16px;
+  font-weight: 750;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.agent-takeaway-desc {
+  font-size: 14.5px;
+  line-height: 1.65;
+  color: var(--agent-muted);
+}
+
+/* ==========================================================================
+   7. RELATED PLATFORMS (3x2 Grid)
+   ========================================================================== */
+.agent-related-section {
+  padding: 50px 0 90px;
+  background: #ffffff;
+  border-top: 1px solid var(--agent-border-light);
+}
+
+.agent-related-grid-3x2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.agent-related-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-radius: var(--agent-radius-md);
+  border: 1px solid var(--agent-border);
+  background: #ffffff;
+  text-decoration: none;
+  color: #0f172a;
+  font-weight: 600;
+  font-size: 14px;
+  transition: var(--agent-transition);
+}
+
+.agent-related-item:hover {
+  border-color: var(--agent-primary);
+  color: var(--agent-primary);
+  transform: translateX(4px);
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.1);
+}
+
+.agent-related-item-arrow {
+  color: var(--agent-primary);
+  font-size: 12px;
+  transition: transform 0.2s ease;
+}
+
+.agent-related-item:hover .agent-related-item-arrow {
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   8. RESPONSIVE BREAKPOINTS
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .agent-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .agent-hero-content {
+    max-width: 100%;
+  }
+
+  .agent-white-logo-box {
+    max-width: 540px;
+    margin: 0 auto;
+  }
+
+  .agent-discovery-grid,
+  .agent-split-grid,
+  .agent-split-grid.reverse {
+    grid-template-columns: 1fr;
+    direction: ltr;
+    gap: 40px;
+  }
+
+  .agent-related-grid-3x2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .agent-page-wrapper {
+    padding-top: 70px;
+  }
+
+  .agent-hero-section {
+    padding: 24px 0 40px;
+  }
+
+  .agent-hero-title {
+    font-size: 22px;
+  }
+
+  .agent-split-title,
+  .agent-section-heading {
+    font-size: 20px;
+  }
+
+  .agent-related-grid-3x2 {
+    grid-template-columns: 1fr;
+  }
+
+  .agent-core-logo {
+    width: 82px;
+    height: 82px;
+    border-radius: 20px;
+  }
+
+  .agent-center-connector {
+    width: 220px;
+  }
+}

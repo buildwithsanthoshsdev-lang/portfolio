@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" width="520" height="140" role="img" aria-label="MM 3D PRINTING">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f3f6fb"/><stop offset="30%" stop-color="#9aa6bb"/>
+      <stop offset="55%" stop-color="#ffffff"/><stop offset="78%" stop-color="#6f7c93"/>
+      <stop offset="100%" stop-color="#dfe6f1"/>
+    </linearGradient>
+    <linearGradient id="ebr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2e9bff"/><stop offset="100%" stop-color="#e8192c"/>
+    </linearGradient>
+    <filter id="gl" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <g filter="url(#gl)">
+    <path d="M70 12 122 42 122 98 70 128 18 98 18 42Z" fill="none" stroke="url(#ebr)" stroke-width="3"/>
+    <path d="M70 30 105 51 105 89 70 110 35 89 35 51Z" fill="none" stroke="#1e90ff" stroke-width="1" opacity=".55"/>
+    <path d="M70 12V128M18 42l104 56M122 42L18 98" stroke="#1e90ff" stroke-width=".8" opacity=".3"/>
+  </g>
+  <text x="70" y="88" font-family="Orbitron,Arial Black,sans-serif" font-weight="900" font-size="42" fill="url(#metal)" text-anchor="middle">MM</text>
+  <text x="150" y="72" font-family="Orbitron,Arial Black,sans-serif" font-weight="900" font-size="38" fill="url(#metal)" letter-spacing="2">MM 3D</text>
+  <text x="152" y="104" font-family="Inter,Segoe UI,sans-serif" font-weight="600" font-size="19" fill="#1e90ff" letter-spacing="7.5">PRINTING</text>
+</svg>

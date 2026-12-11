@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="studioBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#0f172a" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="1280" height="720" fill="url(#studioBg)"/>
+  <g filter="url(#shadow)">
+    <rect x="96" y="64" width="1088" height="592" rx="22" fill="#f8fafc" stroke="#e2e8f0" stroke-width="2"/>
+    <rect x="96" y="64" width="1088" height="52" rx="22" fill="#ffffff"/>
+    <rect x="96" y="96" width="1088" height="20" fill="#ffffff"/>
+    <circle cx="130" cy="90" r="6" fill="#ef4444"/>
+    <circle cx="152" cy="90" r="6" fill="#f59e0b"/>
+    <circle cx="174" cy="90" r="6" fill="#10b981"/>
+    <rect x="340" y="75" width="600" height="30" rx="15" fill="#f8fafc" stroke="#e2e8f0"/>
+    <text x="640" y="95" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#64748b">VertexScale UK — B2B SaaS Revenue CRM</text>
+    <text x="140" y="156" font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="24" font-weight="800" fill="#0f172a">VertexScale UK — Multi-Tenant Pipeline & RBAC CRM</text>
+    <text x="140" y="186" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="500" fill="#64748b">Enterprise Kanban Deal Stages, Stripe Subscriptions & Audit Telemetry</text>
+    <rect x="996" y="138" width="144" height="38" rx="19" fill="#0057ff"/>
+    <text x="1068" y="162" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Production Live</text>
+    
+      <g transform="translate(140, 212)">
+        <rect width="235" height="92" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+        <text x="20" y="34" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600" fill="#64748b">Annual Pipeline</text>
+        <text x="20" y="68" font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="28" font-weight="800" fill="#0f172a">£4.8M</text>
+        <rect x="165" y="22" width="52" height="24" rx="12" fill="#dbeafe"/>
+        <text x="191" y="38" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" fill="#0057ff">UK Enterprise</text>
+      </g>
+      <g transform="translate(395, 212)">
+        <rect width="235" height="92" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+        <text x="20" y="34" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600" fill="#64748b">Revenue Velocity</text>
+        <text x="20" y="68" font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="28" font-weight="800" fill="#0f172a">+38%</text>
+        <rect x="165" y="22" width="52" height="24" rx="12" fill="#dbeafe"/>
+        <text x="191" y="38" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" fill="#0057ff">Q4 Lift</text>
+      </g>
+      <g transform="translate(650, 212)">
+        <rect width="235" height="92" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+        <text x="20" y="34" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600" fill="#64748b">RBAC Tenants</text>
+        <text x="20" y="68" font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="28" font-weight="800" fill="#0f172a">120+</text>
+        <rect x="165" y="22" width="52" height="24" rx="12" fill="#dbeafe"/>
+        <text x="191" y="38" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" fill="#0057ff">PostgreSQL</text>
+      </g>
+      <g transform="translate(905, 212)">
+        <rect width="235" height="92" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+        <text x="20" y="34" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600" fill="#64748b">Billing Sync</text>
+        <text x="20" y="68" font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="28" font-weight="800" fill="#0f172a">Real-Time</text>
+        <rect x="165" y="22" width="52" height="24" rx="12" fill="#dbeafe"/>
+        <text x="191" y="38" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="700" fill="#0057ff">Stripe API</text>
+      </g>
+    
+      <g transform="translate(140, 328)">
+        <rect width="320" height="248" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+        <rect x="14" y="14" width="292" height="122" rx="10" fill="#f8fafc"/>
+        <rect x="28" y="30" width="90" height="10" rx="5" fill="#0057ff" opacity="0.85"/>
+        <rect x="28" y="52" width="220" height="8" rx="4" fill="#64748b" opacity="0.3"/>
+        <rect x="28" y="70" width="180" height="8" rx="4" fill="#64748b" opacity="0.22"/>
+        <rect x="28" y="96" width="120" height="24" rx="6" fill="#dbeafe"/>
+        <text x="18" y="166" font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#0f172a">Executive Kanban Board</text>
+        <text x="18" y="192" font-family="Inter,Arial,sans-serif" font-size="13.5" fill="#64748b">Drag-and-drop stages with forecast weights</text>
+        <rect x="18" y="210" width="108" height="26" rx="8" fill="#0057ff"/>
+        <text x="72" y="227" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">Open Pipeline</text>
+      </g>
+      <g transform="translate(480, 328)">
+        <rect width="320" height="248" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+        <rect x="14" y="14" width="292" height="122" rx="10" fill="#f8fafc"/>
+        <rect x="28" y="30" width="90" height="10" rx="5" fill="#0057ff" opacity="0.85"/>
+        <rect x="28" y="52" width="220" height="8" rx="4" fill="#64748b" opacity="0.3"/>
+        <rect x="28" y="70" width="180" height="8" rx="4" fill="#64748b" opacity="0.22"/>
+        <rect x="28" y="96" width="120" height="24" rx="6" fill="#dbeafe"/>
+        <text x="18" y="166" font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#0f172a">Stripe Subscription Hub</text>
+        <text x="18" y="192" font-family="Inter,Arial,sans-serif" font-size="13.5" fill="#64748b">Automated MRR invoicing & dunning alerts</text>
+        <rect x="18" y="210" width="108" height="26" rx="8" fill="#0057ff"/>
+        <text x="72" y="227" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">View Billing</text>
+      </g>
+      <g transform="translate(820, 328)">
+        <rect width="320" height="248" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+        <rect x="14" y="14" width="292" height="122" rx="10" fill="#f8fafc"/>
+        <rect x="28" y="30" width="90" height="10" rx="5" fill="#0057ff" opacity="0.85"/>
+        <rect x="28" y="52" width="220" height="8" rx="4" fill="#64748b" opacity="0.3"/>
+        <rect x="28" y="70" width="180" height="8" rx="4" fill="#64748b" opacity="0.22"/>
+        <rect x="28" y="96" width="120" height="24" rx="6" fill="#dbeafe"/>
+        <text x="18" y="166" font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="17" font-weight="700" fill="#0f172a">GDPR Audit Trail Ledger</text>
+        <text x="18" y="192" font-family="Inter,Arial,sans-serif" font-size="13.5" fill="#64748b">Immutable role permissions & activity logs</text>
+        <rect x="18" y="210" width="108" height="26" rx="8" fill="#0057ff"/>
+        <text x="72" y="227" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12.5" font-weight="700" fill="#ffffff">Audit Logs</text>
+      </g>
+  </g>
+</svg>

@@ -1,0 +1,542 @@
+/* Email Verification Page Styles — Ultra HD Pure White Format */
+.evp-wrapper {
+  min-height: 100vh;
+  background: #ffffff;
+  color: #334155;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  position: relative;
+  overflow-x: hidden;
+  padding-bottom: 80px;
+}
+
+.evp-wrapper * {
+  box-sizing: border-box;
+}
+
+.evp-ambient-glow {
+  display: none;
+}
+
+.evp-hero {
+  position: relative;
+  z-index: 1;
+  padding: 120px 24px 30px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.evp-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  padding: 6px 16px;
+  border-radius: 9999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: #047857;
+  margin-bottom: 20px;
+}
+
+.evp-title {
+  font-size: clamp(2.2rem, 4vw, 3.2rem);
+  font-weight: 800;
+  line-height: 1.18;
+  color: #0f172a;
+  margin: 0 0 16px;
+  letter-spacing: -0.02em;
+}
+
+.evp-title span {
+  background: linear-gradient(135deg, #059669 0%, #2563eb 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.evp-desc {
+  font-size: 1.05rem;
+  line-height: 1.65;
+  color: #475569;
+  max-width: 680px;
+  margin: 0 auto 30px;
+}
+
+/* Main Interactive Card */
+.evp-tool-container {
+  position: relative;
+  z-index: 1;
+  max-width: 820px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.evp-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 32px;
+  box-shadow: 0 18px 44px -15px rgba(15, 23, 42, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+@media (max-width: 640px) {
+  .evp-card {
+    padding: 22px 18px;
+  }
+}
+
+.evp-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.evp-input-label {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.evp-input-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 6px 10px 6px 16px;
+  transition: all 0.2s ease;
+}
+
+.evp-input-bar:focus-within {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+  background: #ffffff;
+}
+
+.evp-input-bar svg {
+  color: #64748b;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+}
+
+.evp-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  color: #0f172a;
+  padding: 8px 0;
+}
+
+.evp-input::placeholder {
+  color: #94a3b8;
+}
+
+.evp-btn-audit {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 9px;
+  padding: 10px 20px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.evp-btn-audit:hover {
+  background: #1d4ed8;
+}
+
+/* Quick Examples Pills */
+.evp-quick-pills {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+  color: #64748b;
+}
+
+.evp-pill-btn {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #334155;
+  padding: 3px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.78rem;
+  transition: all 0.15s ease;
+}
+
+.evp-pill-btn:hover {
+  color: #1d4ed8;
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+/* Diagnostic Score Banner */
+.evp-score-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.evp-score-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.evp-score-ring {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: #ecfdf5;
+  border: 3px solid #10b981;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #047857;
+}
+
+.evp-score-ring.warning {
+  border-color: #f59e0b;
+  color: #b45309;
+  background: #fffbeb;
+}
+
+.evp-score-ring.danger {
+  border-color: #ef4444;
+  color: #b91c1c;
+  background: #fef2f2;
+}
+
+.evp-score-meta h4 {
+  font-size: 1.1rem;
+  color: #0f172a;
+  margin: 0 0 4px;
+}
+
+.evp-score-meta p {
+  font-size: 0.85rem;
+  color: #475569;
+  margin: 0;
+}
+
+/* Checks Grid */
+.evp-checks-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.evp-check-item {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 0.85rem;
+  color: #334155;
+}
+
+.evp-check-val {
+  font-weight: 700;
+  font-size: 0.78rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.evp-check-val.pass {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.evp-check-val.warn {
+  background: #fffbeb;
+  color: #b45309;
+}
+
+.evp-check-val.fail {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+/* OTP Verification Area in Page */
+.evp-otp-pane {
+  background: #f8faff;
+  border: 1px solid #bfdbfe;
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.evp-otp-pane-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.evp-otp-pane-header h3 {
+  font-size: 1.05rem;
+  color: #0f172a;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ── 6-Digit Individual Input Boxes for Page ── */
+.evp-otp-digits-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 12px 0 6px;
+}
+
+.evp-otp-digits-row.shake {
+  animation: otpShake 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+.evp-otp-digit-box {
+  width: 50px;
+  height: 58px;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  color: #0f172a;
+  font-size: 1.5rem;
+  font-weight: 750;
+  text-align: center;
+  outline: none;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.evp-otp-digit-box:focus {
+  border-color: #2563eb;
+  background: #eff6ff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);
+  transform: translateY(-2px);
+}
+
+.evp-otp-digit-box.filled {
+  border-color: #3b82f6;
+  background: #ffffff;
+}
+
+.evp-otp-digit-box.error {
+  border-color: #ef4444 !important;
+  background: #fef2f2 !important;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.2) !important;
+}
+
+/* Warning alert */
+.evp-otp-warning-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  padding: 12px 16px;
+  color: #b91c1c;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.evp-otp-warning-alert svg {
+  color: #ef4444;
+  font-size: 1.1rem;
+  margin-top: 1px;
+  flex-shrink: 0;
+}
+
+/* Success Modal Overlay */
+.evp-success-popup-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: otpFadeIn 0.2s ease forwards;
+}
+
+.evp-success-popup-card {
+  background: #ffffff;
+  border: 1px solid #dadce0;
+  border-radius: 24px;
+  padding: 36px 30px;
+  max-width: 460px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 24px 64px -12px rgba(60, 64, 67, 0.32), 0 0 1px rgba(60, 64, 67, 0.2);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  color: #202124;
+}
+
+.evp-success-icon-wrap {
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: #e6f4ea;
+  border: 2px solid #34a853;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #137333;
+  font-size: 2rem;
+  box-shadow: 0 2px 10px rgba(52, 168, 83, 0.25);
+}
+
+.evp-success-popup-card h3 {
+  font-size: 1.4rem;
+  font-weight: 750;
+  color: #202124;
+  margin: 0;
+}
+
+.evp-success-popup-card p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: #5f6368;
+  margin: 0;
+}
+
+.evp-success-popup-card p strong {
+  color: #202124;
+}
+
+.evp-verified-success-card {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  border-radius: 14px;
+  padding: 22px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.evp-verified-icon {
+  font-size: 2.4rem;
+  color: #10b981;
+}
+
+.evp-verified-success-card h3 {
+  font-size: 1.25rem;
+  color: #065f46;
+  margin: 0;
+}
+
+.evp-verified-success-card p {
+  font-size: 0.9rem;
+  color: #047857;
+  max-width: 480px;
+  margin: 0;
+}
+
+.evp-btn-next-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #10b981;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 700;
+  padding: 10px 24px;
+  border-radius: 10px;
+  font-size: 0.92rem;
+  transition: all 0.2s ease;
+  margin-top: 6px;
+}
+
+.evp-btn-next-action:hover {
+  background: #059669;
+  transform: translateY(-1px);
+}
+
+/* Google 1-Tap & 2-Step verification additions */
+.evp-btn-google-1tap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  color: #202124;
+  border: 1px solid #dadce0;
+  border-radius: 10px;
+  padding: 8px 16px;
+  font-size: 0.86rem;
+  font-weight: 650;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(60, 64, 67, 0.2);
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.evp-btn-google-1tap:hover:not(:disabled) {
+  background: #f8fafd;
+  box-shadow: 0 3px 10px rgba(66, 133, 244, 0.3);
+  transform: translateY(-1px);
+}
+
+.evp-btn-google-1tap:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+
+.evp-gauth-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 14px 10px;
+  border-radius: 12px;
+  margin: 6px 0;
+}
+
+.evp-gauth-prefix {
+  font-size: 1.2rem;
+  font-weight: 750;
+  color: #2563eb;
+  letter-spacing: 1px;
+  user-select: none;
+}
+

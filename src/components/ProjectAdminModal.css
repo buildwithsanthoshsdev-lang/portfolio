@@ -1,0 +1,944 @@
+/* ══════════════════════════════════════════════════════════════════════════════════
+   PROJECT BOX STUDIO — CLEAN EXECUTIVE FULL-PAGE ADMIN CONSOLE
+   Matches EnquiryAdminModal Executive Material / Cloud Console Aesthetic
+   ══════════════════════════════════════════════════════════════════════════════════ */
+
+.padmin-full-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  background: #f8fafc;
+  z-index: 9999999;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.padmin-console-shell {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: #f8fafc;
+  color: #0f172a;
+  overflow: hidden;
+}
+
+.padmin-top-stripe {
+  height: 3px;
+  width: 100%;
+  flex-shrink: 0;
+  background: linear-gradient(90deg, #059669 0%, #0284c7 35%, #4f46e5 75%, #d97706 100%);
+}
+
+/* 58px Clean App Bar */
+.padmin-appbar {
+  height: 58px;
+  min-height: 58px;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-shrink: 0;
+}
+
+.padmin-appbar-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.padmin-owner-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, #059669 0%, #1e40af 100%);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.88rem;
+  position: relative;
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(5, 150, 105, 0.25);
+}
+
+.padmin-online-dot {
+  position: absolute;
+  bottom: -2px;
+  right: -2px;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #10b981;
+  border: 2px solid #ffffff;
+}
+
+.padmin-brand-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  min-width: 0;
+}
+
+.padmin-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.padmin-brand-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: #0f172a;
+  letter-spacing: -0.01em;
+}
+
+.padmin-console-tag {
+  font-size: 0.62rem;
+  font-weight: 800;
+  background: #eef2ff;
+  color: #4f46e5;
+  border: 1px solid #c7d2fe;
+  padding: 2px 6px;
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+}
+
+.padmin-brand-sub {
+  font-size: 0.74rem;
+  color: #64748b;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.padmin-appbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.padmin-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #ecfdf5;
+  color: #047857;
+  border: 1px solid #a7f3d0;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.padmin-top-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 34px;
+  padding: 0 14px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  transition: all 0.15s ease;
+}
+
+.padmin-top-btn:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.padmin-top-btn.back {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+.padmin-top-btn.back:hover {
+  background: #1e293b;
+}
+
+/* Centered Executive Auth Stage */
+.padmin-auth-stage {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  overflow-y: auto;
+}
+
+.padmin-auth-card {
+  width: 100%;
+  max-width: 430px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.padmin-auth-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #eff6ff;
+  color: #0057ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+}
+
+.padmin-auth-heading {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.padmin-auth-desc {
+  margin: 0;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: #475569;
+}
+
+.padmin-pass-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.padmin-pass-wrap input {
+  padding-right: 38px;
+}
+
+.padmin-pass-toggle {
+  position: absolute;
+  right: 10px;
+  background: transparent;
+  border: none;
+  color: #64748b;
+  cursor: pointer;
+}
+
+.padmin-auth-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+/* Workspace Stage */
+.padmin-workspace {
+  flex: 1;
+  overflow-y: auto;
+  padding: 22px 24px 36px 24px;
+}
+
+.padmin-workspace-inner {
+  max-width: 1220px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Executive KPI Grid */
+.padmin-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+
+.padmin-kpi-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.padmin-kpi-card.accent {
+  border-color: #bfdbfe;
+  background: #f0f7ff;
+}
+
+.padmin-kpi-label {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.padmin-kpi-value {
+  font-size: 1.45rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+/* Nav Tabs Row */
+.padmin-nav-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.padmin-tabs-group,
+.padmin-nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.padmin-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 36px;
+  padding: 0 16px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.padmin-tab-btn.active {
+  background: #0057ff;
+  border-color: #0057ff;
+  color: #ffffff;
+}
+
+.padmin-confirm-reset {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 10px;
+  border-radius: 8px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Directory Table Card */
+.padmin-directory-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
+}
+
+.padmin-directory-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid #e2e8f0;
+  background: #f8fafc;
+  flex-wrap: wrap;
+}
+
+.padmin-search-wrap {
+  flex: 1;
+  min-width: 240px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #64748b;
+}
+
+.padmin-search-wrap input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 0.85rem;
+  color: #0f172a;
+  background: transparent;
+}
+
+.padmin-cat-select {
+  height: 38px;
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.padmin-table-wrap {
+  overflow-x: auto;
+}
+
+.padmin-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.padmin-table th {
+  padding: 11px 16px;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #64748b;
+  border-bottom: 1px solid #e2e8f0;
+  background: #ffffff;
+}
+
+.padmin-table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #f1f5f9;
+  vertical-align: middle;
+}
+
+.padmin-table tr:last-child td {
+  border-bottom: none;
+}
+
+.padmin-table tr:hover td {
+  background: #f8fafc;
+}
+
+.padmin-table th.align-right,
+.padmin-table td.align-right {
+  text-align: right;
+}
+
+.padmin-table-logo {
+  width: 84px;
+  height: 48px;
+  border-radius: 9px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  padding: 3px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.padmin-table-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.padmin-table-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.padmin-table-sub {
+  font-size: 0.8rem;
+  color: #64748b;
+  max-width: 440px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-top: 2px;
+}
+
+.padmin-pill-cat,
+.padmin-pill-region {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #334155;
+  white-space: nowrap;
+}
+
+.padmin-row-controls {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Split Editor Grid */
+.padmin-editor-grid {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.padmin-live-preview-aside {
+  position: sticky;
+  top: 0;
+}
+
+.padmin-preview-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.padmin-preview-top-label {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: #64748b;
+}
+
+.padmin-preview-logo-stage {
+  width: 100%;
+  height: 92px;
+  border-radius: 12px;
+  border: 1.5px solid #cbd5e1;
+  overflow: hidden;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.padmin-preview-logo-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.padmin-preview-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding-top: 6px;
+  border-top: 1px solid #f1f5f9;
+}
+
+.padmin-preview-name-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.96rem;
+  color: #0f172a;
+}
+
+.padmin-pro-mini {
+  background: #0057ff;
+  color: #ffffff;
+  font-size: 9px;
+  font-weight: 800;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+.padmin-preview-role {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: #334155;
+}
+
+.padmin-preview-loc {
+  font-size: 0.75rem;
+  color: #64748b;
+  word-break: break-word;
+}
+
+.padmin-preview-ext {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 4px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #0057ff;
+  text-decoration: none;
+}
+
+.padmin-form-column {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.padmin-form-section {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.padmin-sec-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.padmin-sec-heading {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.padmin-field {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.padmin-field label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #334155;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.padmin-field input[type="text"],
+.padmin-field input[type="url"],
+.padmin-field input[type="password"],
+.padmin-field select,
+.padmin-field textarea {
+  width: 100%;
+  padding: 9px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  font-size: 0.85rem;
+  color: #0f172a;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.padmin-field input:focus,
+.padmin-field select:focus,
+.padmin-field textarea:focus {
+  outline: none;
+  border-color: #0057ff;
+  box-shadow: 0 0 0 3px rgba(0, 87, 255, 0.1);
+}
+
+.padmin-color-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.padmin-color-row input[type="color"] {
+  width: 34px;
+  height: 30px;
+  padding: 2px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  cursor: pointer;
+}
+
+.padmin-swatch-btn {
+  padding: 5px 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+}
+
+.padmin-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.padmin-three-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+}
+
+.padmin-checkbox-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #334155;
+  cursor: pointer;
+}
+
+.padmin-work-url-adder {
+  display: grid;
+  grid-template-columns: 1fr 180px auto;
+  gap: 8px;
+}
+
+.padmin-work-url-adder input {
+  padding: 8px 11px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.84rem;
+}
+
+.padmin-work-thumbs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 10px;
+}
+
+.padmin-work-thumb-item {
+  position: relative;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.padmin-work-thumb-item img {
+  width: 100%;
+  height: 82px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.padmin-work-thumb-item input {
+  padding: 4px 7px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.76rem;
+  background: #ffffff;
+}
+
+.padmin-remove-thumb {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(15, 23, 42, 0.8);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.padmin-form-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  padding-top: 6px;
+}
+
+.padmin-error-banner {
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+/* Action Buttons */
+.padmin-btn-primary,
+.padmin-btn-secondary,
+.padmin-upload-btn,
+.padmin-btn-edit,
+.padmin-btn-delete,
+.padmin-icon-btn,
+.padmin-btn-danger-sm,
+.padmin-btn-ghost-sm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: all 0.15s ease;
+}
+
+.padmin-btn-primary {
+  height: 38px;
+  padding: 0 18px;
+  border: none;
+  background: #0057ff;
+  color: #ffffff;
+  font-size: 0.84rem;
+}
+
+.padmin-btn-primary:hover {
+  background: #0046d1;
+}
+
+.padmin-btn-secondary {
+  height: 38px;
+  padding: 0 15px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.82rem;
+}
+
+.padmin-btn-secondary:hover {
+  background: #f8fafc;
+}
+
+.padmin-upload-btn {
+  height: 36px;
+  padding: 0 14px;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 0.8rem;
+  border: none;
+}
+
+.padmin-upload-btn.full {
+  width: 100%;
+}
+
+.padmin-upload-btn.sm {
+  height: 32px;
+  padding: 0 12px;
+  font-size: 0.76rem;
+}
+
+.padmin-icon-btn {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #e2e8f0;
+  background: #ffffff;
+  color: #475569;
+  font-size: 0.75rem;
+}
+
+.padmin-icon-btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.padmin-btn-edit {
+  height: 30px;
+  padding: 0 12px;
+  border: 1px solid #bfdbfe;
+  background: #eff6ff;
+  color: #0057ff;
+  font-size: 0.78rem;
+}
+
+.padmin-btn-delete {
+  width: 30px;
+  height: 30px;
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #dc2626;
+  font-size: 0.78rem;
+}
+
+.padmin-btn-danger-sm {
+  height: 28px;
+  padding: 0 10px;
+  border: none;
+  background: #dc2626;
+  color: #ffffff;
+  font-size: 0.75rem;
+}
+
+.padmin-btn-ghost-sm {
+  height: 28px;
+  padding: 0 10px;
+  border: 1px solid #cbd5e1;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.75rem;
+}
+
+@media (max-width: 960px) {
+  .padmin-kpi-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .padmin-editor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .padmin-live-preview-aside {
+    position: static;
+  }
+}
+
+@media (max-width: 680px) {
+  .padmin-appbar {
+    padding: 0 14px;
+  }
+
+  .padmin-brand-sub {
+    display: none;
+  }
+
+  .padmin-workspace {
+    padding: 14px;
+  }
+
+  .padmin-two-col,
+  .padmin-three-col,
+  .padmin-work-url-adder {
+    grid-template-columns: 1fr;
+  }
+
+  .padmin-table-sub {
+    max-width: 180px;
+  }
+}

@@ -1,0 +1,273 @@
+/* --- CONVERSATIONS SHOWCASE STYLES (Exact Match to Image) --- */
+
+.conversations-section {
+  padding: 80px 5%;
+  background: #ffffff;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.conversations-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  background: transparent;
+  border-radius: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  overflow: visible;
+  box-shadow: none;
+  box-sizing: border-box;
+}
+
+@media (max-width: 992px) {
+  .conversations-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Left Column */
+.conversations-left {
+  padding: 40px 20px 40px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  box-sizing: border-box;
+}
+
+@media (max-width: 768px) {
+  .conversations-section {
+    padding: 48px 18px;
+  }
+  .conversations-left {
+    padding: 10px 0;
+    width: 100%;
+  }
+}
+
+.conversations-title {
+  font-family: 'Outfit', 'Inter', sans-serif;
+  font-size: clamp(1.5rem, 2.2vw, 2.1rem);
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.25;
+  letter-spacing: -0.025em;
+  margin-bottom: 20px;
+}
+
+.conversations-desc {
+  font-size: 1.1rem;
+  color: #475569;
+  line-height: 1.65;
+  max-width: 480px;
+  margin-bottom: 36px;
+  font-weight: 450;
+}
+
+.conversations-ctas {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.btn-green-pill {
+  background: #25d366;
+  color: #052219;
+  padding: 16px 36px;
+  border-radius: 50px;
+  font-family: 'Outfit', 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.3);
+}
+
+.btn-green-pill:hover {
+  background: #22c55e;
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(37, 211, 102, 0.4);
+}
+
+.btn-white-pill {
+  background: #ffffff;
+  color: #052219;
+  padding: 16px 36px;
+  border-radius: 50px;
+  font-family: 'Outfit', 'Inter', sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  text-decoration: none;
+  transition: transform 0.25s ease, background 0.25s ease;
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.15);
+}
+
+.btn-white-pill:hover {
+  background: #f8fafc;
+  transform: translateY(-3px);
+}
+
+/* Right Visual AI Chat Column */
+.conversations-right {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 560px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  box-sizing: border-box;
+}
+
+.conversations-card-frame {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  height: 500px;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.conversations-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.conversations-overlay-dark {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+}
+
+/* Inner Phone Outline Frame */
+.conversations-inner-outline {
+  position: absolute;
+  top: 40px;
+  bottom: 40px;
+  left: 60px;
+  right: 60px;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+  border-radius: 28px;
+  pointer-events: none;
+}
+
+/* Top Right AI Sparkle Star Badge */
+.ai-sparkle-badge {
+  position: absolute;
+  top: 30px;
+  right: 45px;
+  z-index: 10;
+  width: 48px;
+  height: 48px;
+  background: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #052219;
+  font-size: 24px;
+  box-shadow: 0 0 24px rgba(37, 211, 102, 0.6);
+  animation: pulseSparkle 2.5s infinite alternate;
+}
+
+@keyframes pulseSparkle {
+  0% {
+    transform: scale(0.95);
+    box-shadow: 0 0 16px rgba(37, 211, 102, 0.4);
+  }
+
+  100% {
+    transform: scale(1.1);
+    box-shadow: 0 0 32px rgba(37, 211, 102, 0.8);
+  }
+}
+
+.sparkle-star {
+  font-size: 26px;
+  font-weight: 900;
+}
+
+/* Chat Bubbles Stack */
+.conversations-chat-stack {
+  position: absolute;
+  inset: 0;
+  padding: 45px 35px;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.chat-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 90%;
+}
+
+.user-row {
+  align-self: flex-start;
+}
+
+.ai-row {
+  align-self: flex-end;
+  justify-content: flex-end;
+}
+
+.chat-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.chat-bubble {
+  padding: 9px 14px;
+  border-radius: 18px;
+  font-size: 12.5px;
+  font-weight: 550;
+  line-height: 1.35;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.user-bubble {
+  background: #ffffff;
+  color: #0f172a;
+  border-bottom-left-radius: 4px;
+}
+
+.ai-bubble {
+  background: #dcf8c6;
+  color: #052219;
+  border-bottom-right-radius: 4px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 600;
+}
+
+.ai-tag {
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #15803d;
+  background: rgba(21, 128, 61, 0.12);
+  padding: 2px 6px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.ai-leaf-badge {
+  font-size: 24px;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+}

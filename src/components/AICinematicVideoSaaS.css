@@ -1,0 +1,455 @@
+/* ── COURSERA STYLE 3D OFFER & LAUNCH SHOWCASE (IMAGE 2 EXACT FORMAT) ── */
+
+.coursera-offer-section {
+  position: relative;
+  padding: 90px 6%;
+  background: linear-gradient(135deg, #0a3d8f 0%, #0056d2 50%, #072a66 100%);
+  color: #ffffff;
+  overflow: hidden;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.coursera-offer-section::before {
+  content: '';
+  position: absolute;
+  top: -100px;
+  right: -100px;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.3) 0%, transparent 70%);
+  filter: blur(60px);
+  pointer-events: none;
+}
+
+.coursera-offer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: clamp(36px, 5vw, 70px);
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+/* ── Left Column: 3D Multi-Layered Visual Stack (Image 2 Exact Format) ── */
+.coursera-visual-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.coursera-card-stack {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  height: 380px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Background White Card */
+.bg-white-browser-card {
+  position: absolute;
+  top: 15px;
+  right: 0;
+  width: 370px;
+  height: 320px;
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 16px 20px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.browser-dots-row {
+  display: flex;
+  justify-content: flex-end;
+  gap: 7px;
+  margin-bottom: 18px;
+}
+
+.b-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.dot-r { background: #ef4444; }
+.dot-y { background: #f59e0b; }
+.dot-g { background: #10b981; }
+
+.browser-logos-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  flex: 1;
+}
+
+.brand-logo-box {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 62px;
+  padding: 8px;
+}
+
+.brand-logo-box.wide-span {
+  grid-column: 1 / -1;
+}
+
+.brand-google-svg {
+  display: block;
+}
+
+.brand-ibm-text {
+  font-family: 'Courier New', monospace, serif;
+  font-size: 22px;
+  font-weight: 900;
+  color: #0033a0;
+  letter-spacing: 2px;
+}
+
+.brand-stanford-text {
+  font-family: 'Georgia', serif;
+  font-size: 16px;
+  color: #8c1515;
+  letter-spacing: 0.5px;
+}
+
+.brand-stanford-text strong {
+  font-weight: 900;
+}
+
+.brand-placeholder-empty {
+  width: 50px;
+  height: 10px;
+  background: #f1f5f9;
+  border-radius: 6px;
+}
+
+/* Foreground Floating Hot-Pink 3D Pricing Card (Image 2 Match) */
+.floating-pink-offer-card {
+  position: absolute;
+  top: 25px;
+  left: 0;
+  width: 250px;
+  height: 270px;
+  background: linear-gradient(135deg, #e11d48 0%, #db2777 50%, #c026d3 100%);
+  border-radius: 24px;
+  padding: 18px 20px;
+  box-shadow: 0 20px 45px rgba(225, 29, 72, 0.45), 0 6px 15px rgba(0, 0, 0, 0.2);
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transform: rotate(-3deg);
+  transition: transform 0.3s ease;
+  z-index: 2;
+}
+
+.floating-pink-offer-card:hover {
+  transform: rotate(-1deg) translateY(-4px);
+}
+
+.pink-card-dots {
+  display: flex;
+  justify-content: flex-end;
+  gap: 5px;
+}
+
+.pink-card-dots span {
+  width: 6px;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.8);
+  border-radius: 50%;
+}
+
+.pink-card-price-body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: auto 0;
+}
+
+.strikethrough-old-price {
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: line-through;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+.main-offer-price-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  line-height: 1;
+}
+
+.price-currency {
+  font-size: 28px;
+  font-weight: 900;
+  color: #ffffff;
+  margin-right: 2px;
+  margin-top: 4px;
+}
+
+.price-big-number {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(38px, 4.5vw, 48px);
+  font-weight: 900;
+  color: #ffffff;
+  letter-spacing: -1px;
+}
+
+.price-duration-label {
+  font-size: 14px;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 4px;
+}
+
+.pink-card-cursor {
+  position: absolute;
+  bottom: 25px;
+  right: -10px;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.4));
+  animation: cursor-bounce 2s infinite ease-in-out;
+}
+
+@keyframes cursor-bounce {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(3px, -4px); }
+}
+
+/* Bottom-Right Floating Yellow Badge with Sparkles (Image 2 Match) */
+.floating-yellow-badge {
+  position: absolute;
+  bottom: 10px;
+  right: -10px;
+  background: #fbbf24;
+  border: 2px solid #0f172a;
+  border-radius: 14px;
+  padding: 8px 14px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  transform: rotate(2deg);
+}
+
+.yellow-sparkle-rays {
+  position: absolute;
+  top: -12px;
+  right: 4px;
+  font-size: 11px;
+  font-weight: 900;
+  color: #0f172a;
+  display: flex;
+  gap: 1px;
+  letter-spacing: -1px;
+}
+
+.yellow-badge-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.yellow-sub-tag {
+  font-size: 10.5px;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1;
+}
+
+.yellow-main-val {
+  font-size: 14px;
+  font-weight: 900;
+  color: #0f172a;
+  letter-spacing: -0.2px;
+}
+
+/* ── Right Content Column ── */
+.coursera-content-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.offer-tag-pill-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  background: rgba(0, 0, 0, 0.25);
+  padding: 5px;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.pill-toggle-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  border-radius: 25px;
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.pill-toggle-btn.active {
+  background: #ffffff;
+  color: #0056d2;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.coursera-offer-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(28px, 3.8vw, 42px);
+  font-weight: 850;
+  line-height: 1.15;
+  color: #ffffff;
+  margin-bottom: 14px;
+  letter-spacing: -0.02em;
+}
+
+.coursera-offer-title .highlight-text {
+  background: linear-gradient(135deg, #60a5fa 0%, #f472b6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.coursera-offer-desc {
+  font-size: 15px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.88);
+  margin-bottom: 22px;
+  max-width: 580px;
+}
+
+.coursera-features-simple-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 26px;
+  width: 100%;
+}
+
+.cf-simple-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: #f1f5f9;
+}
+
+.cf-check-icon {
+  color: #34d399;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+.coursera-cta-buttons-row {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.coursera-claim-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  color: #0056d2;
+  padding: 13px 26px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 850;
+  text-decoration: none;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+}
+
+.coursera-claim-btn:hover {
+  background: #f8fafc;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.coursera-waitlist-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 800;
+  text-decoration: none;
+  border: 1.5px solid rgba(255, 255, 255, 0.3);
+  transition: all 0.3s ease;
+}
+
+.coursera-waitlist-btn:hover {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: #ffffff;
+}
+
+.coursera-note-guarantee {
+  font-size: 11.5px;
+  color: rgba(255, 255, 255, 0.7);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.coursera-note-guarantee i {
+  color: #34d399;
+}
+
+/* ── Responsive Mobile Adjustments ── */
+@media (max-width: 900px) {
+  .coursera-offer-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .coursera-visual-wrapper {
+    margin-bottom: 20px;
+  }
+
+  .coursera-card-stack {
+    transform: scale(0.92);
+  }
+
+  .coursera-cta-buttons-row {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .coursera-claim-btn,
+  .coursera-waitlist-btn {
+    justify-content: center;
+  }
+}

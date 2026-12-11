@@ -1,0 +1,125 @@
+/* --- GOOGLE ADS TOOLS SHOWCASE COMPONENT STYLES --- */
+.gats-section {
+    width: 100%;
+    background: #ffffff;
+    padding: 90px 8%;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    box-sizing: border-box;
+}
+
+.gats-container {
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.gats-header {
+    text-align: center;
+    margin-bottom: 54px;
+}
+
+.gats-title {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: clamp(26px, 3vw, 38px);
+    font-weight: 700;
+    color: #202124;
+    letter-spacing: -0.5px;
+    margin: 0 0 14px 0;
+}
+
+.gats-subtitle {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 15.5px;
+    color: #5f6368;
+    max-width: 760px;
+    margin: 0 auto;
+    line-height: 1.6;
+}
+
+.gats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 36px;
+}
+
+.gats-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background: #ffffff;
+}
+
+.gats-img-wrapper {
+    width: 100%;
+    height: 210px;
+    border-radius: 24px;
+    overflow: hidden;
+    margin-bottom: 22px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+    position: relative;
+    background: #f8fafc;
+}
+
+.gats-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gats-card:hover .gats-img {
+    transform: scale(1.04);
+}
+
+.gats-card-title {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 21px;
+    font-weight: 600;
+    color: #202124;
+    margin: 0 0 10px 0;
+    text-align: center;
+}
+
+.gats-card-desc {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 14px;
+    color: #5f6368;
+    line-height: 1.55;
+    text-align: center;
+    max-width: 320px;
+    margin: 0 auto 20px auto;
+}
+
+.gats-learn-link {
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+    font-size: 14.5px;
+    font-weight: 600;
+    color: #1a73e8;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: auto;
+    padding: 4px 0;
+    transition: color 0.2s ease;
+}
+
+.gats-learn-link:hover {
+    color: #1557b0;
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .gats-section {
+        padding: 60px 6%;
+    }
+
+    .gats-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .gats-img-wrapper {
+        height: 190px;
+    }
+}

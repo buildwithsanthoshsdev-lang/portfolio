@@ -1,0 +1,611 @@
+/* ==========================================================================
+   CUSTOM WEB DEVELOPMENT STYLES
+   Exact Hostinger / Hostinger AI Style Layout with Pure Animated White-Box Logo Showcases
+   ========================================================================== */
+
+:root {
+  --cwd-primary: #6366f1;
+  --cwd-primary-hover: #4f46e5;
+  --cwd-dark: #0f172a;
+  --cwd-text: #1e293b;
+  --cwd-muted: #475569;
+  --cwd-border: #e2e8f0;
+  --cwd-border-light: #f1f5f9;
+  --cwd-radius-sm: 8px;
+  --cwd-radius-md: 14px;
+  --cwd-radius-lg: 20px;
+  --cwd-radius-pill: 9999px;
+  --cwd-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --cwd-transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.cwd-page-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  background-color: #ffffff;
+  color: var(--cwd-text);
+  font-family: var(--cwd-font);
+  overflow-x: hidden;
+  padding-top: 80px;
+}
+
+.cwd-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 28px;
+}
+
+.cwd-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--cwd-primary);
+  margin-bottom: 12px;
+}
+
+/* ==========================================================================
+   1. HERO SECTION (Hostinger Style Clean White Centered Header)
+   ========================================================================== */
+.cwd-hero-section {
+  padding: 50px 0 70px;
+  background: #ffffff;
+  border-bottom: 1px solid var(--cwd-border-light);
+  position: relative;
+  overflow: hidden;
+}
+
+.cwd-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.cwd-hero-content {
+  max-width: 530px;
+}
+
+.cwd-hero-title {
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 16px;
+}
+
+.cwd-gradient-text {
+  background: linear-gradient(90deg, #6366f1 0%, #a855f7 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.cwd-hero-description {
+  font-size: 19.5px;
+  line-height: 1.7;
+  color: #334155;
+  margin-bottom: 28px;
+}
+
+.cwd-hero-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.cwd-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 28px;
+  background: linear-gradient(90deg, #6366f1 0%, #8b5cf6 100%);
+  color: #ffffff !important;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--cwd-radius-pill);
+  text-decoration: none;
+  transition: var(--cwd-transition);
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.25);
+  border: none;
+  cursor: pointer;
+}
+
+.cwd-btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(99, 102, 241, 0.35);
+}
+
+.cwd-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 24px;
+  background-color: #ffffff;
+  color: var(--cwd-dark) !important;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: var(--cwd-radius-pill);
+  text-decoration: none;
+  transition: var(--cwd-transition);
+  border: 1.5px solid var(--cwd-border);
+  cursor: pointer;
+}
+
+.cwd-btn-outline:hover {
+  background-color: #f8fafc;
+  border-color: #cbd5e1;
+  transform: translateY(-2px);
+}
+
+/* ── Pure Animated White-Box Logo Showcase (NO WORDS, ONLY LOGOS) ── */
+.cwd-white-logo-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 11;
+  min-height: 330px;
+  background: #ffffff;
+  border-radius: var(--cwd-radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 20px 45px -12px rgba(15, 23, 42, 0.1);
+  border: 1.5px solid rgba(226, 232, 240, 0.95);
+}
+
+.cwd-visual-glow {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.15) 0%, rgba(168, 85, 247, 0.1) 45%, transparent 75%);
+  filter: blur(48px);
+  pointer-events: none;
+  animation: cwdAuraPulse 6s ease-in-out infinite alternate;
+}
+
+@keyframes cwdAuraPulse {
+  0% { transform: scale(0.92) translate(-10px, -10px); opacity: 0.7; }
+  100% { transform: scale(1.15) translate(15px, 15px); opacity: 1; }
+}
+
+.cwd-visual-grid-bg {
+  position: absolute;
+  inset: 0;
+  background-image: 
+    linear-gradient(rgba(15, 23, 42, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 23, 42, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+  pointer-events: none;
+}
+
+.cwd-center-duo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  z-index: 3;
+}
+
+.cwd-center-connector {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(90deg, rgba(97, 218, 251, 0.5) 0%, rgba(0, 0, 0, 0.4) 100%);
+  border-radius: 99px;
+  z-index: 1;
+}
+
+.cwd-core-logo {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 126px;
+  height: 126px;
+  border-radius: 30px;
+  background: #ffffff;
+  border: 2px solid #edf2f7;
+  box-shadow: 0 14px 35px -8px rgba(15, 23, 42, 0.1);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+  cursor: pointer;
+}
+
+.cwd-core-logo:hover {
+  transform: scale(1.12) translateY(-6px);
+}
+
+.cwd-core-logo.react {
+  color: #61dafb;
+  animation: cwdFloatSlow 4s ease-in-out infinite;
+}
+.cwd-core-logo.react:hover {
+  border-color: #61dafb;
+  box-shadow: 0 20px 45px rgba(97, 218, 251, 0.35);
+}
+
+.cwd-core-logo.next {
+  color: #000000;
+  animation: cwdFloatReverse 4.5s ease-in-out infinite;
+}
+.cwd-core-logo.next:hover {
+  border-color: #000000;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.25);
+}
+
+.cwd-satellite-logo {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 1.5px solid #edf2f7;
+  z-index: 2;
+  box-shadow: 0 8px 20px -4px rgba(15, 23, 42, 0.08);
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+  cursor: pointer;
+}
+
+.cwd-satellite-logo:hover {
+  transform: scale(1.18) translateY(-3px);
+  box-shadow: 0 12px 28px -4px rgba(15, 23, 42, 0.16);
+  border-color: #cbd5e1;
+}
+
+.cwd-satellite-logo.ts {
+  top: 24px;
+  left: 32px;
+  color: #3178c6;
+  animation: cwdOrbit1 5.2s ease-in-out infinite;
+}
+.cwd-satellite-logo.ts svg { font-size: 30px; }
+
+.cwd-satellite-logo.node {
+  top: 24px;
+  right: 32px;
+  color: #339933;
+  animation: cwdOrbit2 5.6s ease-in-out infinite;
+}
+.cwd-satellite-logo.node svg { font-size: 32px; }
+
+.cwd-satellite-logo.tailwind {
+  bottom: 24px;
+  left: 32px;
+  color: #06b6d4;
+  animation: cwdOrbit2 5.4s ease-in-out infinite 0.5s;
+}
+.cwd-satellite-logo.tailwind svg { font-size: 30px; }
+
+.cwd-satellite-logo.vite {
+  bottom: 24px;
+  right: 32px;
+  color: #646cff;
+  animation: cwdOrbit1 5.8s ease-in-out infinite 0.7s;
+}
+.cwd-satellite-logo.vite svg { font-size: 28px; }
+
+@keyframes cwdFloatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-7px); }
+}
+
+@keyframes cwdFloatReverse {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(7px); }
+}
+
+@keyframes cwdOrbit1 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-6px, -8px); }
+}
+
+@keyframes cwdOrbit2 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(8px, -6px); }
+}
+
+/* ==========================================================================
+   2. SECTION 2: INTERACTIVE VISION PROMPT BAR (Hostinger "Share your idea")
+   ========================================================================== */
+.cwd-prompt-section {
+  padding: 40px 0 60px;
+  background-color: #ffffff;
+}
+
+.cwd-prompt-box {
+  background: #f8fafc;
+  border: 1.5px solid var(--cwd-border);
+  border-radius: var(--cwd-radius-lg);
+  padding: 32px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.04);
+}
+
+.cwd-prompt-input-mock {
+  flex-grow: 1;
+  font-size: 17px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+/* ==========================================================================
+   3. SECTION 3: TOOLS FOR EVERY PROJECT (Hostinger Style Tabs + Showcase)
+   ========================================================================== */
+.cwd-tools-section {
+  padding: 60px 0 75px;
+  background-color: #ffffff;
+  border-top: 1px solid var(--cwd-border-light);
+}
+
+.cwd-section-header {
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.cwd-section-heading {
+  font-size: 25px;
+  line-height: 1.35;
+  font-weight: 750;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+  margin-bottom: 8px;
+}
+
+.cwd-section-subheading {
+  font-size: 17.5px;
+  line-height: 1.65;
+  color: var(--cwd-muted);
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+.cwd-tabs-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 36px;
+}
+
+.cwd-tab-btn {
+  padding: 9px 22px;
+  border-radius: var(--cwd-radius-pill);
+  font-size: 14.5px;
+  font-weight: 650;
+  border: 1.5px solid var(--cwd-border);
+  background: #ffffff;
+  color: var(--cwd-muted);
+  cursor: pointer;
+  transition: var(--cwd-transition);
+}
+
+.cwd-tab-btn.active,
+.cwd-tab-btn:hover {
+  background: #0f172a;
+  color: #ffffff;
+  border-color: #0f172a;
+}
+
+/* ==========================================================================
+   4. SECTION 4: 4 ESSENTIALS TO GO ONLINE (Hostinger Style 4 Cards)
+   ========================================================================== */
+.cwd-essentials-section {
+  padding: 65px 0 75px;
+  background-color: #f8fafc;
+  border-top: 1px solid var(--cwd-border-light);
+  border-bottom: 1px solid var(--cwd-border-light);
+}
+
+.cwd-essentials-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.cwd-essential-card {
+  background: #ffffff;
+  border: 1.5px solid var(--cwd-border);
+  border-radius: var(--cwd-radius-md);
+  padding: 28px 22px;
+  transition: var(--cwd-transition);
+}
+
+.cwd-essential-card:hover {
+  transform: translateY(-4px);
+  border-color: #cbd5e1;
+  box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.08);
+}
+
+.cwd-essential-title {
+  font-size: 17px;
+  font-weight: 750;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.cwd-essential-desc {
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--cwd-muted);
+  margin: 0;
+}
+
+/* ==========================================================================
+   5. SECTION 5: ALTERNATING SPLIT FEATURES
+   ========================================================================== */
+.cwd-split-section {
+  padding: 70px 0;
+  background-color: #ffffff;
+}
+
+.cwd-split-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.cwd-split-grid.reverse {
+  direction: rtl;
+}
+.cwd-split-grid.reverse > * {
+  direction: ltr;
+}
+
+.cwd-split-title {
+  font-size: 24px;
+  line-height: 1.32;
+  font-weight: 750;
+  color: #0f172a;
+  letter-spacing: -0.015em;
+  margin-bottom: 16px;
+}
+
+.cwd-split-desc {
+  font-size: 17px;
+  line-height: 1.7;
+  color: var(--cwd-muted);
+  margin-bottom: 24px;
+}
+
+/* ==========================================================================
+   6. SECTION 6: FULL-CYCLE ROADMAP & RELATED CONTENT
+   ========================================================================== */
+.cwd-related-section {
+  padding: 60px 0 90px;
+  background-color: #ffffff;
+  border-top: 1px solid var(--cwd-border-light);
+}
+
+.cwd-related-grid-3x2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  column-gap: 36px;
+  row-gap: 18px;
+}
+
+.cwd-related-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 0;
+  border-bottom: 1px solid #e2e8f0;
+  text-decoration: none;
+  color: #0f172a;
+  transition: border-color 0.2s ease;
+}
+
+.cwd-related-item:hover {
+  border-color: var(--cwd-primary);
+}
+
+.cwd-related-item-text {
+  font-size: 16.5px;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.45;
+  transition: color 0.2s ease;
+}
+
+.cwd-related-item:hover .cwd-related-item-text {
+  color: var(--cwd-primary);
+}
+
+.cwd-related-item-arrow {
+  color: #64748b;
+  font-size: 13.5px;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.cwd-related-item:hover .cwd-related-item-arrow {
+  color: var(--cwd-primary);
+  transform: translateX(4px);
+}
+
+/* ==========================================================================
+   RESPONSIVE MEDIA QUERIES
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .cwd-hero-grid,
+  .cwd-split-grid,
+  .cwd-essentials-grid-4,
+  .cwd-related-grid-3x2 {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .cwd-essentials-grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .cwd-page-wrapper {
+    padding-top: 60px;
+  }
+
+  .cwd-container {
+    padding: 0 20px;
+  }
+
+  .cwd-hero-title {
+    font-size: 23px;
+  }
+
+  .cwd-hero-description {
+    font-size: 17px;
+  }
+
+  .cwd-section-heading {
+    font-size: 22px;
+  }
+
+  .cwd-split-title {
+    font-size: 21px;
+  }
+
+  .cwd-core-logo {
+    width: 92px;
+    height: 92px;
+    border-radius: 22px;
+  }
+
+  .cwd-core-logo svg {
+    width: 48px !important;
+    height: 48px !important;
+  }
+
+  .cwd-satellite-logo {
+    width: 46px;
+    height: 46px;
+  }
+
+  .cwd-satellite-logo svg {
+    font-size: 22px;
+  }
+
+  .cwd-essentials-grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .cwd-prompt-box {
+    flex-direction: column;
+    text-align: center;
+  }
+}

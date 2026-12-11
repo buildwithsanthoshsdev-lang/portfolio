@@ -1,0 +1,907 @@
+/* ==========================================================================
+   YOU DIRECT. AI BUILDS YOUR WEBSITE & CHATBOT LIVE.
+   Webnovas AI Studio - HD Ultra-Professional Showcase Section
+   High-Definition Typography, Crisp Alignment, Dynamic 3D Stack & Console
+   ========================================================================== */
+
+.yd-section-wrapper {
+  position: relative;
+  width: 100%;
+  background: radial-gradient(circle at 20% 28%, rgba(103, 61, 230, 0.045) 0%, transparent 60%), #ffffff;
+  padding: 85px 7% 105px;
+  box-sizing: border-box;
+  overflow: hidden;
+  font-family: 'DM Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #0f172a;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.yd-container {
+  max-width: 1240px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+}
+
+.yd-layout-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 52px;
+  align-items: center;
+}
+
+@media (min-width: 992px) {
+  .yd-layout-grid {
+    grid-template-columns: 1.15fr 1fr;
+    gap: 72px;
+    align-items: center;
+  }
+}
+
+/* ==========================================================================
+   LEFT COLUMN: 3D STACKED PREVIEW CARDS & FLOATING PROMPT CONSOLE
+   ========================================================================== */
+.yd-left-col {
+  position: relative;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.yd-stage-area {
+  position: relative;
+  width: 100%;
+  max-width: 550px;
+  padding-top: 32px;
+  padding-bottom: 30px;
+}
+
+/* Card Stack Container */
+.yd-cards-stack {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10.4;
+  min-height: 330px;
+}
+
+/* Base Card Style */
+.yd-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #ffffff;
+  box-shadow: 0 20px 48px rgba(15, 23, 42, 0.12);
+  border: 1.5px solid rgba(226, 232, 240, 0.9);
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  outline: none;
+  transition: transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+    filter 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity;
+}
+
+/* Card Stack Depth Transitions */
+.yd-card-active {
+  transform: translateY(0) scale(1);
+  z-index: 10;
+  opacity: 1;
+  box-shadow: 0 28px 65px -12px rgba(15, 23, 42, 0.22), 0 0 1px 1.5px rgba(103, 61, 230, 0.1);
+  pointer-events: auto;
+}
+
+.yd-card-second {
+  transform: translateY(-18px) scale(0.95);
+  z-index: 5;
+  opacity: 0.88;
+  filter: brightness(0.92);
+  pointer-events: auto;
+}
+
+.yd-card-second:hover {
+  transform: translateY(-24px) scale(0.96);
+  filter: brightness(1);
+  opacity: 0.98;
+  box-shadow: 0 30px 68px rgba(15, 23, 42, 0.2);
+}
+
+.yd-card-third {
+  transform: translateY(-34px) scale(0.90);
+  z-index: 2;
+  opacity: 0.68;
+  filter: brightness(0.85);
+  pointer-events: auto;
+}
+
+.yd-card-third:hover {
+  transform: translateY(-40px) scale(0.92);
+  filter: brightness(0.96);
+  opacity: 0.88;
+  box-shadow: 0 30px 68px rgba(15, 23, 42, 0.2);
+}
+
+/* Card Internal Navbar */
+.yd-card-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 13px 22px;
+  background: #ffffff;
+  border-bottom: 1px solid #f1f5f9;
+  z-index: 2;
+}
+
+.yd-card-theme-dark-ln .yd-card-navbar {
+  background: #0f172a;
+  border-bottom-color: #1e293b;
+  color: #ffffff;
+}
+
+.yd-card-nav-brand {
+  font-size: 16px;
+  font-weight: 850;
+  letter-spacing: -0.015em;
+  color: #0f172a;
+  text-transform: lowercase;
+}
+
+.yd-card-theme-dark-ln .yd-card-nav-brand {
+  color: #ffffff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.yd-card-theme-warm-atelier .yd-card-nav-brand {
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-size: 14px;
+}
+
+.yd-card-nav-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.yd-nav-link-item {
+  font-size: 13.5px;
+  font-weight: 650;
+  color: #475569;
+}
+
+.yd-card-theme-dark-ln .yd-nav-link-item {
+  color: #94a3b8;
+}
+
+.yd-nav-cart-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #ede9fe;
+  color: #673de6;
+  font-size: 12.5px;
+  font-weight: 750;
+  padding: 4px 11px;
+  border-radius: 999px;
+}
+
+.yd-card-theme-dark-ln .yd-nav-cart-badge {
+  background: #ccff00;
+  color: #0f172a;
+}
+
+/* Card Hero Visual Canvas */
+.yd-card-hero {
+  position: relative;
+  width: 100%;
+  flex: 1;
+  overflow: hidden;
+  background: #60a5fa;
+  display: flex;
+  align-items: flex-end;
+}
+
+.yd-card-bg-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  transition: transform 0.6s ease;
+}
+
+.yd-card-active:hover .yd-card-bg-img {
+  transform: scale(1.03);
+}
+
+.yd-card-gradient-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.05) 0%, rgba(0, 0, 0, 0.32) 100%);
+  pointer-events: none;
+}
+
+.yd-card-theme-dark-ln .yd-card-gradient-overlay {
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.4) 0%, rgba(15, 23, 42, 0.88) 100%);
+}
+
+.yd-card-content-overlay {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  padding: 22px 24px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 16px;
+}
+
+.yd-card-title-split {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.yd-title-main {
+  font-size: 54px;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+}
+
+.yd-title-accent {
+  font-size: 54px;
+  font-weight: 900;
+  color: #ffffff;
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.3);
+}
+
+.yd-card-theme-dark-ln .yd-title-accent {
+  color: #ccff00;
+}
+
+@media (max-width: 640px) {
+  .yd-title-main,
+  .yd-title-accent {
+    font-size: 36px;
+  }
+}
+
+.yd-card-footer-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.yd-card-specs {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.yd-spec-title {
+  font-size: 14.5px;
+  font-weight: 750;
+  color: #ffffff;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.yd-spec-subtitle {
+  font-size: 12.5px;
+  font-weight: 550;
+  color: rgba(255, 255, 255, 0.9);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.yd-card-action-btn {
+  background: #f472b6;
+  color: #ffffff;
+  border: none;
+  font-size: 12.5px;
+  font-weight: 800;
+  padding: 7px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(244, 114, 182, 0.45);
+  transition: all 0.2s ease;
+}
+
+.yd-card-theme-dark-ln .yd-card-action-btn {
+  background: #ccff00;
+  color: #0f172a;
+  box-shadow: 0 4px 14px rgba(204, 255, 0, 0.35);
+}
+
+.yd-card-theme-warm-atelier .yd-card-action-btn {
+  background: #ffffff;
+  color: #0f172a;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+.yd-card-action-btn:hover {
+  transform: translateY(-1px) scale(1.04);
+}
+
+/* ==========================================================================
+   FLOATING AI PROMPT PILL BAR (HD CONSOLE OVERLAY)
+   ========================================================================== */
+.yd-floating-prompt-bar {
+  position: absolute;
+  bottom: -24px;
+  left: 14px;
+  right: 14px;
+  z-index: 25;
+  background: rgba(255, 255, 255, 0.96);
+  border: 1.8px solid #c084fc;
+  border-radius: 20px;
+  padding: 14px 18px 14px 20px;
+  box-shadow: 0 22px 50px -10px rgba(103, 61, 230, 0.22), 0 6px 18px rgba(15, 23, 42, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.yd-floating-prompt-bar:hover {
+  border-color: #9333ea;
+  box-shadow: 0 26px 60px -8px rgba(103, 61, 230, 0.3), 0 8px 22px rgba(15, 23, 42, 0.08);
+  transform: translateY(-2px);
+}
+
+.yd-prompt-lead-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: #f5f3ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(124, 58, 237, 0.12);
+}
+
+.yd-prompt-text-container {
+  flex: 1;
+  min-width: 0;
+}
+
+.yd-prompt-text {
+  font-size: 15.5px;
+  line-height: 1.45;
+  font-weight: 650;
+  color: #0f172a;
+  margin: 0;
+  letter-spacing: -0.015em;
+}
+
+.yd-prompt-cursor {
+  display: inline-block;
+  color: #9333ea;
+  font-weight: 400;
+  margin-left: 2px;
+  animation: ydCursorBlink 0.9s infinite;
+}
+
+@keyframes ydCursorBlink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.yd-prompt-submit-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7c3aed 0%, #6366f1 100%);
+  color: #ffffff;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 14px rgba(124, 58, 237, 0.45);
+}
+
+.yd-prompt-submit-btn:hover {
+  background: linear-gradient(135deg, #6d28d9 0%, #4f46e5 100%);
+  transform: translateX(2px) scale(1.06);
+  box-shadow: 0 6px 20px rgba(124, 58, 237, 0.6);
+}
+
+/* Controls (Step indicators + Pause/Play) Row */
+.yd-controls-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 48px;
+  position: relative;
+  z-index: 10;
+}
+
+.yd-step-indicators {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #f8fafc;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid #e2e8f0;
+}
+
+.yd-step-dot {
+  width: 22px;
+  height: 6px;
+  border-radius: 999px;
+  background: #cbd5e1;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.yd-step-dot.active {
+  width: 38px;
+  background: linear-gradient(90deg, #673de6, #8b5cf6);
+  box-shadow: 0 2px 8px rgba(103, 61, 230, 0.4);
+}
+
+.yd-pause-toggle-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #64748b;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  padding: 0;
+}
+
+.yd-pause-toggle-btn:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+  transform: scale(1.08);
+}
+
+/* ==========================================================================
+   RIGHT COLUMN: HD TYPOGRAPHY, CTA LINK & CREATORS SOCIAL PROOF
+   ========================================================================== */
+.yd-right-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  justify-content: center;
+}
+
+/* HD Executive Studio Badge */
+.yd-studio-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 16px 7px 9px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+  margin-bottom: 20px;
+  transition: all 0.25s ease;
+}
+
+.yd-studio-badge:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+}
+
+.yd-badge-icon-box {
+  width: 28px;
+  height: 28px;
+  background: #ffffff;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+}
+
+.yd-badge-text {
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.07em;
+  color: #475569;
+  text-transform: uppercase;
+}
+
+.yd-badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10b981;
+  box-shadow: 0 0 8px #10b981;
+}
+
+/* HD Headline with decreased, balanced size & 2-phrase distinct format */
+.yd-headline {
+  font-family: 'DM Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: clamp(28px, 2.6vw, 34px);
+  font-weight: 800;
+  line-height: 1.24;
+  letter-spacing: -0.025em;
+  margin: 0 0 16px 0;
+  max-width: 520px;
+}
+
+.yd-headline-p1 {
+  color: #0b0f19;
+  display: block;
+}
+
+.yd-headline-p2 {
+  display: block;
+  margin-top: 3px;
+  background: linear-gradient(135deg, #673de6 0%, #7c3aed 55%, #4f46e5 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 850;
+}
+
+/* HD Description Text */
+.yd-description {
+  font-size: 17.5px;
+  line-height: 1.68;
+  color: #334155;
+  margin: 0 0 32px 0;
+  max-width: 510px;
+  letter-spacing: -0.015em;
+  font-weight: 450;
+}
+
+/* CTA Container with clean line */
+.yd-cta-container {
+  width: 100%;
+  max-width: 510px;
+  margin-bottom: 32px;
+}
+
+.yd-create-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  text-decoration: none;
+  color: #0f172a;
+  padding: 10px 0 16px;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.yd-create-text {
+  font-size: 18.5px;
+  font-weight: 850;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  transition: color 0.2s ease;
+}
+
+.yd-create-arrow {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  color: #0f172a;
+  flex-shrink: 0;
+}
+
+.yd-create-link:hover .yd-create-arrow {
+  transform: translateX(6px);
+  background: #673de6;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(103, 61, 230, 0.4);
+}
+
+.yd-create-link:hover .yd-create-text {
+  color: #673de6;
+}
+
+.yd-link-divider {
+  width: 100%;
+  height: 1.5px;
+  background: linear-gradient(90deg, #e2e8f0 0%, #cbd5e1 50%, #f1f5f9 100%);
+}
+
+/* Creators Social Proof */
+.yd-creators-bar {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.yd-avatar-stack {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.yd-tech-logo-badge {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2.5px solid #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: -8px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
+  flex-shrink: 0;
+  box-sizing: border-box;
+  transition: transform 0.2s ease, z-index 0.2s ease;
+  position: relative;
+  cursor: default;
+}
+
+.yd-tech-logo-badge:first-child {
+  margin-left: 0;
+}
+
+.yd-tech-logo-badge:hover {
+  transform: translateY(-3px) scale(1.14);
+  z-index: 10;
+}
+
+.yd-logo-react {
+  background: #0f172a;
+}
+
+.yd-logo-next {
+  background: #000000;
+}
+
+.yd-logo-openai {
+  background: #10a37f;
+  color: #ffffff;
+}
+
+.yd-logo-cloud {
+  background: #2563eb;
+  color: #ffffff;
+}
+
+.yd-avatar-badge {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 6px;
+  border-radius: 999px;
+  border: 2.5px solid #ffffff;
+  background: linear-gradient(135deg, #673de6 0%, #5427d6 100%);
+  color: #ffffff;
+  font-size: 11.5px;
+  font-weight: 850;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: -8px;
+  box-shadow: 0 3px 10px rgba(84, 39, 214, 0.45);
+  flex-shrink: 0;
+  z-index: 5;
+  box-sizing: border-box;
+}
+
+.yd-creators-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  line-height: 1.25;
+}
+
+.yd-creators-line1 {
+  font-size: 13.5px;
+  color: #64748b;
+  font-weight: 600;
+}
+
+.yd-creators-line2 {
+  font-size: 16px;
+  color: #0f172a;
+  font-weight: 850;
+  letter-spacing: -0.015em;
+}
+
+/* ==========================================================================
+   MOBILE & TABLET RESPONSIVE SCREEN RULES
+   ========================================================================== */
+@media (max-width: 991px) {
+  .yd-section-wrapper {
+    padding: 60px 5% 75px;
+  }
+
+  .yd-layout-grid {
+    gap: 48px;
+  }
+
+  .yd-headline {
+    font-size: 29px;
+  }
+
+  .yd-description {
+    font-size: 18px;
+    line-height: 1.75;
+  }
+}
+
+@media (max-width: 768px) {
+  .yd-section-wrapper {
+    padding: 50px 18px 65px;
+  }
+
+  .yd-layout-grid {
+    gap: 42px;
+  }
+
+  .yd-stage-area {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    max-width: 100%;
+  }
+
+  .yd-cards-stack {
+    min-height: 250px;
+    aspect-ratio: 16 / 11;
+  }
+
+  .yd-card-content-overlay {
+    padding: 18px 18px;
+    gap: 12px;
+  }
+
+  .yd-title-main,
+  .yd-title-accent {
+    font-size: clamp(28px, 7.5vw, 36px);
+    line-height: 1;
+    font-weight: 900;
+  }
+
+  .yd-spec-title {
+    font-size: 14.5px;
+  }
+
+  .yd-spec-subtitle {
+    font-size: 12.5px;
+  }
+
+  .yd-card-action-btn {
+    font-size: 12px;
+    font-weight: 750;
+    padding: 7px 15px;
+  }
+
+  .yd-floating-prompt-bar {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    right: auto;
+    margin-top: 18px;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    border-radius: 18px;
+    background: #ffffff;
+    border: 1.6px solid #d8b4fe;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08), 0 0 16px rgba(168, 85, 247, 0.14);
+  }
+
+  .yd-prompt-text {
+    font-size: 15px;
+    line-height: 1.45;
+    font-weight: 650;
+  }
+
+  .yd-controls-row {
+    margin-top: 18px;
+  }
+
+  .yd-headline {
+    font-size: clamp(23px, 5.5vw, 26px);
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+  }
+
+  .yd-description {
+    font-size: 18.5px;
+    line-height: 1.75;
+    font-weight: 480;
+    color: #334155;
+    letter-spacing: -0.01em;
+    margin-bottom: 28px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .yd-create-link {
+    padding: 8px 0 14px;
+  }
+
+  .yd-create-text {
+    font-size: 17px;
+    font-weight: 850;
+  }
+
+  .yd-creators-bar {
+    margin-top: 8px;
+    gap: 14px;
+  }
+
+  .yd-creators-line1 {
+    font-size: 13px;
+  }
+
+  .yd-creators-line2 {
+    font-size: 15px;
+    font-weight: 850;
+  }
+}
+
+@media (max-width: 480px) {
+  .yd-section-wrapper {
+    padding: 40px 14px 50px;
+  }
+
+  .yd-cards-stack {
+    min-height: 220px;
+  }
+
+  .yd-title-main,
+  .yd-title-accent {
+    font-size: 28px;
+  }
+
+  .yd-headline {
+    font-size: 22px;
+  }
+
+  .yd-description {
+    font-size: 17.5px;
+    line-height: 1.72;
+    font-weight: 480;
+  }
+
+  .yd-prompt-text {
+    font-size: 14px;
+  }
+
+  .yd-prompt-submit-btn {
+    width: 36px;
+    height: 36px;
+  }
+}

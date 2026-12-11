@@ -1,0 +1,797 @@
+/* ==========================================================================
+   CHOOSE THE PLAN THAT MATCHES WHAT YOU NEED
+   Compact & Decreased Size Clean Format
+   ========================================================================== */
+
+.hpp-section-wrapper {
+  position: relative;
+  width: 100%;
+  background: #ffffff;
+  padding: 50px 7% 70px;
+  box-sizing: border-box;
+  font-family: 'DM Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  color: #0f172a;
+  overflow: hidden;
+}
+
+.hpp-container {
+  max-width: 1120px;
+  width: 100%;
+  margin: 0 auto;
+  position: relative;
+}
+
+/* ── HEADER (DECREASED SIZE & BALANCED ALIGNMENT) ── */
+.hpp-header-center {
+  text-align: center;
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hpp-title {
+  font-family: 'DM Sans', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: clamp(22px, 2.4vw, 30px);
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.025em;
+  line-height: 1.22;
+  margin: 0 0 8px 0;
+  max-width: 620px;
+}
+
+.hpp-subtitle {
+  font-size: 14px;
+  color: #4b5563;
+  margin: 0 0 16px 0;
+  font-weight: 400;
+  max-width: 540px;
+  line-height: 1.45;
+}
+
+.hpp-trust-row {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  color: #374151;
+  font-size: 12.5px;
+  font-weight: 500;
+  background: #f8fafc;
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+}
+
+.hpp-trust-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #374151;
+}
+
+.hpp-trust-item svg {
+  color: #673de6;
+  flex-shrink: 0;
+}
+
+.hpp-trust-dot {
+  color: #cbd5e1;
+  font-size: 12px;
+}
+
+/* ── 3-CARD PRICING GRID (BALANCED ALIGNMENT) ── */
+.hpp-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  align-items: stretch;
+}
+
+@media (min-width: 992px) {
+  .hpp-cards-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+}
+
+/* Base Card Style */
+.hpp-card {
+  border-radius: 18px;
+  padding: 24px 20px 26px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* White Cards */
+.hpp-card-white {
+  background: #ffffff;
+  border: 1px solid #eef0f3;
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+}
+
+.hpp-card-white:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(103, 61, 230, 0.08);
+  border-color: #d8b4fe;
+}
+
+/* Featured Dark Card */
+.hpp-card-featured {
+  background: linear-gradient(180deg, #180a33 0%, #100624 30%, #0d041c 100%);
+  border: 1.5px solid rgba(139, 92, 246, 0.4);
+  box-shadow: 0 16px 40px rgba(13, 4, 28, 0.38);
+  color: #ffffff;
+  transform: scale(1.015);
+  z-index: 2;
+  overflow: hidden;
+}
+
+@media (min-width: 992px) {
+  .hpp-card-featured {
+    margin-top: -6px;
+    margin-bottom: -6px;
+    padding-top: 28px;
+    padding-bottom: 30px;
+  }
+}
+
+.hpp-card-featured:hover {
+  transform: scale(1.025) translateY(-3px);
+  box-shadow: 0 22px 50px rgba(103, 61, 230, 0.42);
+  border-color: rgba(167, 139, 250, 0.7);
+}
+
+/* Card Top Section */
+.hpp-card-top {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 2;
+}
+
+.hpp-card-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  gap: 6px;
+}
+
+.hpp-plan-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+  letter-spacing: -0.015em;
+}
+
+.hpp-card-featured .hpp-plan-name {
+  color: #ffffff;
+}
+
+/* Discount Badges on the right side of the card header */
+.hpp-discount-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  background: #ede9fe;
+  color: #673de6;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 9999px;
+  letter-spacing: -0.01em;
+  flex-shrink: 0;
+  border: 1px solid #ddd6fe;
+}
+
+.hpp-badge-featured {
+  background: rgba(103, 61, 230, 0.4);
+  color: #ede9fe;
+  border: 1px solid rgba(167, 139, 250, 0.5);
+  box-shadow: 0 2px 8px rgba(103, 61, 230, 0.25);
+}
+
+.hpp-plan-desc {
+  font-size: 13px;
+  line-height: 1.45;
+  color: #4b5563;
+  min-height: 36px;
+  margin: 0 0 14px 0;
+}
+
+.hpp-card-featured .hpp-plan-desc {
+  color: #cbd5e1;
+}
+
+/* Price Box */
+.hpp-price-box {
+  margin-bottom: 14px;
+}
+
+.hpp-old-price {
+  font-size: 12.5px;
+  color: #9ca3af;
+  text-decoration: line-through;
+  display: block;
+  margin-bottom: 2px;
+  font-weight: 500;
+}
+
+.hpp-card-featured .hpp-old-price {
+  color: #64748b;
+}
+
+.hpp-main-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 3px;
+}
+
+.hpp-price-val {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111827;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.hpp-card-featured .hpp-price-val {
+  color: #ffffff;
+}
+
+.hpp-price-period {
+  font-size: 13.5px;
+  color: #4b5563;
+  font-weight: 500;
+}
+
+.hpp-card-featured .hpp-price-period {
+  color: #94a3b8;
+}
+
+/* Plan Action Buttons */
+.hpp-plan-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  padding: 11px 18px;
+  border-radius: 9999px;
+  font-size: 13.5px;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+  box-sizing: border-box;
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+  margin-bottom: 12px;
+  cursor: pointer;
+  letter-spacing: -0.01em;
+}
+
+.hpp-btn-arrow {
+  transition: transform 0.25s ease;
+  flex-shrink: 0;
+}
+
+.hpp-plan-btn:hover .hpp-btn-arrow {
+  transform: translateX(3px);
+}
+
+.hpp-btn-outline {
+  border: 1.5px solid #673de6;
+  color: #673de6;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(103, 61, 230, 0.06);
+}
+
+.hpp-btn-outline:hover {
+  background: #673de6;
+  color: #ffffff;
+  border-color: #673de6;
+  box-shadow: 0 6px 18px rgba(103, 61, 230, 0.25);
+  transform: translateY(-1px);
+}
+
+.hpp-btn-solid {
+  background: linear-gradient(135deg, #7c3aed 0%, #673de6 100%);
+  color: #ffffff;
+  border: 1.5px solid #8b5cf6;
+  box-shadow: 0 4px 16px rgba(103, 61, 230, 0.45);
+}
+
+.hpp-btn-solid:hover {
+  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
+  border-color: #a78bfa;
+  box-shadow: 0 8px 24px rgba(124, 58, 237, 0.6);
+  transform: translateY(-1px);
+}
+
+.hpp-renewal-note {
+  font-size: 11px;
+  line-height: 1.35;
+  color: #6b7280;
+  margin: 0;
+}
+
+.hpp-card-featured .hpp-renewal-note {
+  color: #94a3b8;
+}
+
+/* Dividers */
+.hpp-divider {
+  width: 100%;
+  height: 1px;
+  background: #e5e7eb;
+  margin: 16px 0;
+}
+
+.hpp-divider-dark {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* Features Body */
+.hpp-features-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  position: relative;
+  z-index: 2;
+}
+
+.hpp-features-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 16px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.hpp-feature-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  word-spacing: 0.6px;
+}
+
+.hpp-feat-enabled {
+  color: #1f2937;
+}
+
+.hpp-card-featured .hpp-feat-enabled {
+  color: #f1f5f9;
+}
+
+.hpp-feat-disabled {
+  color: #9ca3af;
+}
+
+.hpp-card-featured .hpp-feat-disabled {
+  color: #64748b;
+}
+
+/* Dotted underline terms */
+.hpp-dashed-term {
+  text-decoration: underline dotted #cbd5e1;
+  text-underline-offset: 3px;
+}
+
+.hpp-card-featured .hpp-dashed-term {
+  text-decoration: underline dotted rgba(255, 255, 255, 0.4);
+}
+
+/* Check Icons */
+.hpp-check-icon {
+  color: #00b377;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.hpp-check-blue {
+  color: #7c3aed;
+}
+
+.hpp-dash-icon {
+  color: #9ca3af;
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+/* Feature Category SVG Icons */
+.hpp-feature-svg-icon {
+  color: #4b5563;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.hpp-icon-white {
+  color: #cbd5e1;
+}
+
+/* Group Subheadings */
+.hpp-group-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #111827;
+  margin: 6px 0 8px 0;
+  letter-spacing: -0.01em;
+}
+
+.hpp-title-dark {
+  color: #ffffff;
+}
+
+/* "Why this plan?" Callout Box */
+.hpp-why-box {
+  margin-top: auto;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 10px 12px;
+  box-sizing: border-box;
+}
+
+.hpp-why-title {
+  display: block;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #c4b5fd;
+  margin-bottom: 2px;
+}
+
+.hpp-why-text {
+  font-size: 11px;
+  line-height: 1.4;
+  color: #cbd5e1;
+  margin: 0;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 991px) {
+  .hpp-card-featured {
+    transform: none;
+  }
+
+  .hpp-card-featured:hover {
+    transform: translateY(-3px);
+  }
+}
+
+@media (max-width: 768px) {
+  .hpp-section-wrapper {
+    padding: 52px 18px 64px;
+    background: #ffffff;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .hpp-header-center {
+    margin-bottom: 32px;
+  }
+
+  .hpp-title {
+    font-size: clamp(28px, 6.8vw, 34px);
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.03em;
+    color: #090d16;
+    text-rendering: optimizeLegibility;
+  }
+
+  .hpp-subtitle {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #475569;
+    margin-bottom: 20px;
+    font-weight: 450;
+  }
+
+  /* Ultra HD Trust Guarantee Pill */
+  .hpp-trust-row {
+    padding: 10px 18px;
+    gap: 14px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 999px;
+    background: #f8fafc;
+    border: 1.5px solid #e2e8f0;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+  }
+
+  .hpp-trust-item {
+    gap: 8px;
+  }
+
+  .hpp-trust-item svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .hpp-cards-grid {
+    gap: 26px;
+  }
+
+  /* Ultra HD Card Styling */
+  .hpp-card {
+    padding: 28px 22px 30px;
+    border-radius: 20px;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .hpp-card-white {
+    border: 1.5px solid #e2e8f0;
+    box-shadow: 0 10px 30px -4px rgba(15, 23, 42, 0.07), 0 4px 10px rgba(15, 23, 42, 0.03);
+  }
+
+  .hpp-card-featured {
+    border: 1.5px solid rgba(167, 139, 250, 0.55);
+    box-shadow: 0 18px 45px rgba(13, 4, 28, 0.45), 0 0 0 1px rgba(139, 92, 246, 0.35);
+    background: linear-gradient(180deg, #170933 0%, #100624 35%, #0b0319 100%);
+  }
+
+  /* Card Header & Badges (Increased font size & Ultra HD badge look) */
+  .hpp-card-header-row {
+    margin-bottom: 12px;
+    align-items: center;
+  }
+
+  .hpp-plan-name {
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+  }
+
+  .hpp-discount-badge {
+    font-size: 13.5px;
+    font-weight: 800;
+    padding: 5.5px 13px;
+    border-radius: 9999px;
+    letter-spacing: -0.01em;
+    border: 1.5px solid #d8b4fe;
+    background: #f3e8ff;
+    color: #673de6;
+    box-shadow: 0 2px 8px rgba(103, 61, 230, 0.14);
+  }
+
+  .hpp-badge-featured {
+    font-size: 13.5px;
+    font-weight: 800;
+    padding: 5.5px 14px;
+    background: linear-gradient(135deg, rgba(124, 58, 237, 0.75) 0%, rgba(103, 61, 230, 0.95) 100%);
+    color: #ffffff;
+    border: 1.5px solid rgba(196, 181, 253, 0.75);
+    box-shadow: 0 4px 16px rgba(103, 61, 230, 0.45);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+  }
+
+  .hpp-plan-desc {
+    font-size: 15px;
+    line-height: 1.55;
+    min-height: auto;
+    margin-bottom: 18px;
+    color: #475569;
+  }
+
+  .hpp-card-featured .hpp-plan-desc {
+    color: #cbd5e1;
+  }
+
+  /* Pricing Box */
+  .hpp-price-box {
+    margin-bottom: 16px;
+  }
+
+  .hpp-old-price {
+    font-size: 14px;
+    margin-bottom: 3px;
+  }
+
+  .hpp-price-val {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+  }
+
+  .hpp-price-period {
+    font-size: 15.5px;
+    font-weight: 600;
+  }
+
+  /* Plan Buttons */
+  .hpp-plan-btn {
+    font-size: 15.5px;
+    font-weight: 800;
+    padding: 13.5px 22px;
+    margin-bottom: 14px;
+    border-radius: 9999px;
+    letter-spacing: -0.01em;
+  }
+
+  .hpp-btn-outline {
+    border-width: 2px;
+    box-shadow: 0 4px 12px rgba(103, 61, 230, 0.1);
+  }
+
+  .hpp-btn-solid {
+    border-width: 2px;
+    box-shadow: 0 6px 22px rgba(103, 61, 230, 0.5);
+  }
+
+  .hpp-renewal-note {
+    font-size: 12.5px;
+    line-height: 1.45;
+  }
+
+  .hpp-divider {
+    margin: 18px 0;
+  }
+
+  /* Feature List & Subheaders */
+  .hpp-features-list {
+    gap: 11px;
+    margin-bottom: 16px;
+  }
+
+  .hpp-feature-item {
+    font-size: 15px;
+    line-height: 1.48;
+    gap: 10px;
+  }
+
+  .hpp-check-icon {
+    font-size: 15.5px;
+    margin-top: 1px;
+  }
+
+  .hpp-feature-svg-icon svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .hpp-group-title {
+    font-size: 14px;
+    font-weight: 800;
+    margin: 12px 0 10px 0;
+    letter-spacing: -0.01em;
+  }
+
+  /* Why this plan box */
+  .hpp-why-box {
+    padding: 13px 15px;
+    border-radius: 14px;
+    border: 1.5px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+
+  .hpp-why-title {
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+
+  .hpp-why-text {
+    font-size: 13px;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 480px) {
+  .hpp-section-wrapper {
+    padding: 42px 14px 54px;
+  }
+
+  .hpp-header-center {
+    margin-bottom: 26px;
+  }
+
+  .hpp-title {
+    font-size: 28px;
+    line-height: 1.22;
+  }
+
+  .hpp-subtitle {
+    font-size: 15.5px;
+    line-height: 1.55;
+    margin-bottom: 18px;
+  }
+
+  .hpp-trust-row {
+    flex-direction: column;
+    gap: 8px;
+    border-radius: 16px;
+    padding: 12px 14px;
+    font-size: 13.5px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .hpp-trust-dot {
+    display: none;
+  }
+
+  .hpp-cards-grid {
+    gap: 22px;
+  }
+
+  .hpp-card {
+    padding: 24px 18px 26px;
+    border-radius: 18px;
+  }
+
+  .hpp-plan-name {
+    font-size: 20.5px;
+  }
+
+  .hpp-discount-badge {
+    font-size: 13px;
+    padding: 5px 11px;
+  }
+
+  .hpp-badge-featured {
+    font-size: 13px;
+    padding: 5px 12px;
+  }
+
+  .hpp-plan-desc {
+    font-size: 14.5px;
+    line-height: 1.52;
+  }
+
+  .hpp-price-val {
+    font-size: 34px;
+  }
+
+  .hpp-price-period {
+    font-size: 15px;
+  }
+
+  .hpp-plan-btn {
+    font-size: 15px;
+    padding: 13px 20px;
+  }
+
+  .hpp-features-list {
+    gap: 10px;
+  }
+
+  .hpp-feature-item {
+    font-size: 14.5px;
+    line-height: 1.45;
+  }
+
+  .hpp-renewal-note {
+    font-size: 12px;
+  }
+
+  .hpp-group-title {
+    font-size: 13.5px;
+  }
+
+  .hpp-why-title {
+    font-size: 13.5px;
+  }
+
+  .hpp-why-text {
+    font-size: 12.5px;
+  }
+}

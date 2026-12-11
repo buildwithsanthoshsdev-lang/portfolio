@@ -1,0 +1,2391 @@
+/* ═══════════════════════════════════════════════════════════════════
+   UK & INTERNATIONAL PRICING SECTION (Ultra HD Executive Alignment Format)
+   ═══════════════════════════════════════════════════════════════════ */
+
+.uk-pricing-section {
+  padding: 95px 0 105px;
+  background: radial-gradient(circle at 50% 0%, #ffffff 0%, #f8fafc 60%, #f1f5f9 100%);
+  border-top: 1px solid #eef2f6;
+  font-family: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #090d16;
+  transform: none !important;
+  perspective: none !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.uk-pricing-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 3.5vw, 56px);
+  box-sizing: border-box;
+}
+
+/* ── HEADER & BADGE (Ultra HD Crisp Presentation) ── */
+.uk-pricing-header {
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto 56px;
+}
+
+.uk-pricing-badge {
+  display: inline-block;
+  color: #673de6;
+  font-size: 12.5px;
+  font-weight: 850;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+  background: #f5f3ff;
+  border: 1px solid rgba(103, 61, 230, 0.22);
+  padding: 6px 18px;
+  border-radius: 999px;
+  box-shadow: 0 2px 10px rgba(103, 61, 230, 0.08);
+}
+
+.uk-pricing-title {
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 800;
+  color: #090d16;
+  letter-spacing: -0.025em;
+  line-height: 1.22;
+  margin: 0 0 12px 0;
+}
+
+.uk-pricing-subtitle {
+  font-size: 16.5px;
+  color: #475569;
+  line-height: 1.6;
+  margin: 0 0 34px 0;
+  font-weight: 450;
+}
+
+/* ── CONTROLS ROW (Segmented Switcher) ── */
+.uk-controls-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 28px auto 0;
+  width: 100%;
+}
+
+/* ── TAB SWITCHER (Ultra HD Glass Capsule) ── */
+.uk-tab-switcher {
+  display: inline-flex;
+  align-items: center;
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  padding: 5px;
+  border-radius: 999px;
+  gap: 6px;
+  box-shadow: 0 4px 20px -2px rgba(15, 23, 42, 0.06);
+}
+
+.uk-tab-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 24px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: #64748b;
+  font-size: 15px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  font-family: inherit;
+  white-space: nowrap;
+}
+
+.uk-tab-btn:hover {
+  color: #090d16;
+}
+
+.uk-tab-btn.active {
+  background: linear-gradient(135deg, #673de6 0%, #5425e3 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 16px rgba(103, 61, 230, 0.32);
+}
+
+.uk-tab-btn svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
+}
+
+/* ── 3-CARD PRICING GRID (Mathematical Laser Alignment) ── */
+.uk-pricing-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: stretch;
+  margin-bottom: 64px;
+}
+
+@media (min-width: 992px) {
+  .uk-pricing-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ── BASE PLAN CARD ── */
+.uk-plan-card {
+  border-radius: 24px;
+  padding: 38px 30px 34px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  box-sizing: border-box;
+  position: relative;
+  transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* White Card Style (Ultra HD Pristine Clean) */
+.uk-card-white {
+  background: #ffffff;
+  border: 1.5px solid #e5eaf2;
+  box-shadow: 0 8px 24px -4px rgba(15, 23, 42, 0.04), 0 2px 6px rgba(0, 0, 0, 0.02);
+  color: #090d16;
+}
+
+.uk-card-white:hover {
+  transform: translateY(-6px);
+  border-color: #cbd5e1;
+  box-shadow: 0 20px 40px -8px rgba(15, 23, 42, 0.1);
+}
+
+/* ── FEATURED DARK HOSTINGER CARD (Command Center Elevation) ── */
+.uk-card-dark {
+  background: linear-gradient(180deg, #0d0f19 0%, #131525 100%);
+  border: 1.5px solid #7c3aed;
+  color: #ffffff;
+  box-shadow: 0 20px 50px -10px rgba(103, 61, 230, 0.4), 0 0 0 1px rgba(139, 92, 246, 0.25);
+  position: relative;
+}
+
+@media (min-width: 992px) {
+  .uk-card-dark.uk-card-featured {
+    transform: scale(1.02);
+    z-index: 5;
+  }
+  .uk-card-dark.uk-card-featured:hover {
+    transform: scale(1.02) translateY(-6px);
+    box-shadow: 0 28px 64px -10px rgba(103, 61, 230, 0.52), 0 0 0 1.5px #8b5cf6;
+  }
+}
+
+/* ── CARD TOP BLOCK (Laser Aligned Horizontal Baselines) ── */
+.uk-card-top {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header Row: Plan Title & Discount Badges (Exact 42px Alignment) */
+.uk-card-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 42px;
+  margin-bottom: 14px;
+}
+
+.uk-plan-title-with-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.uk-plan-header-logo {
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.uk-plan-card:hover .uk-plan-header-logo {
+  transform: scale(1.12);
+}
+
+.uk-logo-starter,
+.uk-logo-business,
+.uk-logo-pro {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+.uk-plan-title-with-sparkle {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.uk-sparkle-glyph {
+  color: #c4b5fd;
+  font-size: 18px;
+  line-height: 1;
+  text-shadow: 0 0 12px rgba(196, 181, 253, 0.6);
+}
+
+.uk-plan-name {
+  font-size: 26px;
+  font-weight: 900;
+  margin: 0;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+}
+
+.uk-card-white .uk-plan-name {
+  color: #090d16;
+}
+
+.uk-card-dark .uk-plan-name {
+  color: #ffffff;
+}
+
+/* Discount Badge */
+.uk-discount-badge {
+  font-size: 12px;
+  font-weight: 850;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  color: #334155;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  border: 1px solid #e2e8f0;
+}
+
+.uk-discount-badge.featured {
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.4) 0%, rgba(88, 28, 135, 0.6) 100%);
+  color: #f5f3ff;
+  border: 1px solid rgba(167, 139, 250, 0.45);
+  box-shadow: 0 2px 10px rgba(124, 58, 237, 0.25);
+}
+
+/* Plan Description (Exact 58px Height for Laser Alignment Across 3 Cards) */
+.uk-plan-desc {
+  font-size: 13.5px;
+  line-height: 1.55;
+  margin: 0 0 20px 0;
+  min-height: 58px;
+  display: flex;
+  align-items: flex-start;
+  font-weight: 450;
+}
+
+.uk-card-white .uk-plan-desc {
+  color: #64748b;
+}
+
+.uk-card-dark .uk-plan-desc {
+  color: #94a3b8;
+}
+
+/* Price Box (Exact 76px Height for Identical Baseline Position) */
+.uk-price-box {
+  min-height: 76px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+
+.uk-old-price {
+  display: block;
+  font-size: 14px;
+  color: #94a3b8;
+  text-decoration: line-through;
+  margin-bottom: 4px;
+  font-weight: 600;
+  height: 18px;
+}
+
+.uk-main-price-row {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  line-height: 1;
+}
+
+.uk-price-val {
+  font-size: 44px;
+  font-weight: 950;
+  letter-spacing: -0.04em;
+  line-height: 1;
+}
+
+.uk-card-white .uk-price-val {
+  color: #090d16;
+}
+
+.uk-card-dark .uk-price-val {
+  color: #ffffff;
+}
+
+.uk-price-period {
+  font-size: 14px;
+  font-weight: 650;
+  color: #64748b;
+}
+
+.uk-card-dark .uk-price-period {
+  color: #94a3b8;
+}
+
+/* ── CTA BUTTONS (Ultra HD Premium Buttons) ── */
+.uk-plan-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  height: 50px;
+  border-radius: 14px;
+  font-size: 15.5px;
+  font-weight: 800;
+  text-decoration: none;
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  margin-bottom: 12px;
+}
+
+/* High-Contrast Obsidian Button for White Cards */
+.uk-btn-outline {
+  background: #0f172a;
+  color: #ffffff;
+  border: 1.5px solid #0f172a;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.12);
+}
+
+.uk-btn-outline:hover {
+  background: #1e293b;
+  border-color: #1e293b;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.2);
+}
+
+/* Radiant Violet Gradient Button for Featured Card */
+.uk-btn-solid-purple {
+  background: linear-gradient(135deg, #7c3aed 0%, #5b21b6 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 8px 26px -2px rgba(124, 58, 237, 0.5);
+}
+
+.uk-btn-solid-purple:hover {
+  background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(124, 58, 237, 0.65);
+}
+
+/* Delivery Note (Exact 36px Height for Horizontal Alignment) */
+.uk-delivery-note {
+  font-size: 12.5px;
+  margin: 0;
+  text-align: center;
+  line-height: 1.45;
+  min-height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.uk-card-white .uk-delivery-note {
+  color: #64748b;
+}
+
+.uk-card-dark .uk-delivery-note {
+  color: #94a3b8;
+}
+
+.uk-delivery-note strong {
+  font-weight: 800;
+}
+
+.uk-card-white .uk-delivery-note strong {
+  color: #0f172a;
+}
+
+.uk-card-dark .uk-delivery-note strong {
+  color: #ffffff;
+}
+
+/* Divider Line (Aligns Horizontally Across All 3 Cards) */
+.uk-card-divider {
+  height: 1px;
+  margin: 22px 0 24px;
+  border: none;
+}
+
+.uk-card-white .uk-card-divider {
+  background: #eef2f6;
+}
+
+.uk-card-dark .uk-card-divider {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+/* ── CARD FEATURES (Grid Layout for Laser-Straight Alignment) ── */
+.uk-card-features {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.uk-feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 24px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  flex: 1;
+}
+
+.uk-feature-list li {
+  display: grid;
+  grid-template-columns: 22px 1fr;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.5;
+  font-weight: 550;
+}
+
+.uk-card-white .uk-feature-list li.included {
+  color: #1e293b;
+}
+
+.uk-card-dark .uk-feature-list li.included {
+  color: #f1f5f9;
+}
+
+.uk-feature-list li.excluded {
+  color: #94a3b8;
+  opacity: 0.7;
+}
+
+/* Ultra HD Circular Pill Checkmarks */
+.uk-check-icon {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  min-height: 20px;
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 900;
+  color: #059669;
+  background: #ecfdf5;
+  border: 1px solid rgba(5, 150, 105, 0.25);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+  flex-shrink: 0;
+}
+
+.uk-check-icon.purple {
+  background: rgba(139, 92, 246, 0.25);
+  color: #ddd6fe;
+  border: 1px solid rgba(139, 92, 246, 0.45);
+}
+
+.uk-dash-icon {
+  width: 20px;
+  height: 20px;
+  min-width: 20px;
+  min-height: 20px;
+  border-radius: 50%;
+  font-size: 12px;
+  color: #94a3b8;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+  flex-shrink: 0;
+}
+
+.uk-card-dark .uk-dash-icon {
+  background: rgba(255, 255, 255, 0.05);
+  color: #64748b;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Stack Group (Cleanly Anchored at Bottom) */
+.uk-card-stack-group {
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px dashed rgba(100, 116, 139, 0.22);
+}
+
+.uk-card-dark .uk-card-stack-group {
+  border-top: 1px dashed rgba(255, 255, 255, 0.12);
+}
+
+.uk-stack-group-title {
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  font-weight: 850;
+  margin: 0 0 10px 0;
+}
+
+.uk-card-white .uk-stack-group-title {
+  color: #64748b;
+}
+
+.uk-card-dark .uk-stack-group-title {
+  color: #94a3b8;
+}
+
+.uk-stack-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.uk-stack-list li {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.uk-card-white .uk-stack-list li {
+  color: #334155;
+}
+
+.uk-card-dark .uk-stack-list li {
+  color: #cbd5e1;
+}
+
+/* Why this plan callout (Hostinger style) */
+.uk-why-plan-box {
+  margin-top: 22px;
+  background: rgba(124, 58, 237, 0.12);
+  border: 1px solid rgba(124, 58, 237, 0.28);
+  border-radius: 16px;
+  padding: 16px 18px;
+}
+
+.uk-why-title {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 850;
+  color: #c4b5fd;
+  margin-bottom: 5px;
+}
+
+.uk-why-desc {
+  font-size: 12.5px;
+  color: #cbd5e1;
+  line-height: 1.5;
+}
+
+/* ── OPTIONAL ADD-ONS SECTION (Perfect Uniform Grid) ── */
+.uk-addons-wrapper {
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 20px 0 34px;
+  margin-bottom: 34px;
+  box-shadow: none;
+}
+
+.uk-addons-header {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 38px;
+}
+
+.uk-addons-eyebrow {
+  display: inline-block;
+  color: #673de6;
+  font-size: 12.5px;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  background: #f5f3ff;
+  border: 1px solid rgba(103, 61, 230, 0.2);
+  padding: 6px 18px;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(103, 61, 230, 0.06);
+}
+
+.uk-addons-title {
+  font-size: clamp(21px, 2.1vw, 26px);
+  font-weight: 800;
+  color: #090d16;
+  letter-spacing: -0.025em;
+  line-height: 1.25;
+  margin: 0 0 10px 0;
+}
+
+.uk-addons-desc {
+  font-size: 16px;
+  color: #475569;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.uk-addons-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 680px) {
+  .uk-addons-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1080px) {
+  .uk-addons-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+}
+
+.uk-addon-card {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 18px;
+  padding: 22px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  box-sizing: border-box;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.025);
+}
+
+.uk-addon-card:hover {
+  background: #ffffff;
+  border-color: #673de6;
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(103, 61, 230, 0.1), 0 2px 8px rgba(103, 61, 230, 0.04);
+}
+
+.uk-addon-card.highlighted {
+  background: linear-gradient(145deg, #faf7ff 0%, #f3eeff 100%);
+  border-color: rgba(103, 61, 230, 0.4);
+  box-shadow: 0 4px 16px rgba(103, 61, 230, 0.06);
+}
+
+.uk-addon-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1), filter 0.25s ease;
+}
+
+.uk-addon-icon-box svg {
+  width: 42px;
+  height: 42px;
+  display: block;
+}
+
+.uk-addon-card:hover .uk-addon-icon-box {
+  transform: scale(1.1);
+  filter: drop-shadow(0 4px 12px rgba(103, 61, 230, 0.18));
+}
+
+.uk-addon-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.uk-addon-badge-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.uk-addon-popular-tag {
+  font-size: 10.5px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  background: #673de6;
+  color: #ffffff;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.uk-addon-name {
+  font-size: 17px;
+  font-weight: 750;
+  color: #0f172a;
+  margin: 0 0 4px 0;
+  letter-spacing: -0.015em;
+  line-height: 1.3;
+}
+
+.uk-addon-detail {
+  font-size: 13.5px;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.48;
+}
+
+.uk-addon-price {
+  font-size: 24px;
+  font-weight: 850;
+  color: #673de6;
+  white-space: nowrap;
+  text-align: right;
+  letter-spacing: -0.02em;
+}
+
+.uk-addon-price span {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #64748b;
+}
+
+/* ── PAYMENT TERMS BOX (Aligned Clean Banner) ── */
+.uk-payment-terms-box {
+  background: #ffffff;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 28px 34px;
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  margin-bottom: 30px;
+  box-shadow: 0 3px 16px rgba(15, 23, 42, 0.03);
+  box-sizing: border-box;
+}
+
+.uk-terms-icon-wrap {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #f5f3ff;
+  border: 1.5px solid rgba(103, 61, 230, 0.22);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(103, 61, 230, 0.08);
+}
+
+.uk-terms-content {
+  flex: 1;
+}
+
+.uk-terms-title {
+  font-size: 19px;
+  font-weight: 800;
+  color: #090d16;
+  margin: 0 0 8px 0;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+
+.uk-terms-statement {
+  font-size: 15.5px;
+  color: #1e293b;
+  line-height: 1.6;
+  margin: 0 0 6px 0;
+}
+
+.uk-terms-substatement {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.55;
+  margin: 0;
+}
+
+/* ── NEED SOMETHING CUSTOM ── */
+.uk-custom-quote-row {
+  background: #090d16;
+  border-radius: 18px;
+  padding: 28px 34px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: #ffffff;
+  box-sizing: border-box;
+}
+
+.uk-custom-quote-text h4 {
+  font-size: 18px;
+  font-weight: 800;
+  margin: 0 0 4px 0;
+}
+
+.uk-custom-quote-text p {
+  font-size: 14px;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.uk-custom-quote-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #673de6;
+  color: #ffffff;
+  padding: 12px 24px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 750;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.uk-custom-quote-btn:hover {
+  background: #582bd4;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(103, 61, 230, 0.4);
+}
+
+/* ═══════════════════════════════════════════════════════════════════
+   RESPONSIVE MEDIA QUERIES (Pixel-Perfect Mobile & Tablet Screen Layout)
+   ═══════════════════════════════════════════════════════════════════ */
+
+@media (max-width: 991px) {
+  .uk-pricing-section {
+    padding: 65px 0 75px;
+  }
+
+  .uk-pricing-container {
+    padding: 0 20px;
+  }
+
+  .uk-pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    max-width: 620px;
+    margin: 0 auto 48px;
+  }
+
+  .uk-card-featured {
+    order: -1;
+    /* Keep recommended plan at top on mobile/tablet */
+  }
+
+  .uk-addons-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .uk-pricing-section {
+    padding: 56px 0 76px;
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: clip;
+    box-sizing: border-box;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  .uk-pricing-container {
+    padding: 0 16px;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+
+  /* ── HEADER (Clean Center Aligned with Ultra HD Punchy Text) ── */
+  .uk-pricing-header {
+    text-align: center;
+    max-width: 100%;
+    margin: 0 auto 38px;
+    box-sizing: border-box;
+  }
+
+  .uk-pricing-badge {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 900;
+    padding: 8px 20px;
+    margin-bottom: 16px;
+    letter-spacing: 0.08em;
+    border-radius: 999px;
+    background: #f5f3ff;
+    border: 1.5px solid rgba(103, 61, 230, 0.28);
+    box-shadow: 0 2px 10px rgba(103, 61, 230, 0.12);
+    color: #673de6;
+    text-transform: uppercase;
+  }
+
+  .uk-pricing-title {
+    font-size: clamp(30px, 8vw, 42px);
+    font-weight: 950;
+    letter-spacing: -0.035em;
+    line-height: 1.2;
+    margin: 0 0 16px 0;
+    text-align: center;
+    color: #090d16;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .uk-pricing-subtitle {
+    font-size: 18.5px;
+    font-weight: 600;
+    color: #334155;
+    line-height: 1.65;
+    margin: 0 auto 28px;
+    max-width: 580px;
+    text-align: center;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  /* ── CONTROLS ROW (Centered with Clean Containment & Matched Sizing) ── */
+  .uk-controls-row {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin: 10px auto 0;
+    width: 100%;
+    max-width: 440px;
+    box-sizing: border-box;
+  }
+
+  /* Tab Switcher: 50/50 Equal-Width Segmented Switcher */
+  .uk-tab-switcher {
+    width: 100%;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 5px;
+    box-sizing: border-box;
+    border-radius: 20px;
+    background: #f1f5f9;
+    border: 1.5px solid #e2e8f0;
+    gap: 6px;
+  }
+
+  .uk-tab-btn {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 6px;
+    font-size: 15px;
+    font-weight: 850;
+    gap: 7px;
+    border-radius: 15px;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+    white-space: nowrap;
+    border: none;
+    color: #475569;
+    background: transparent;
+    cursor: pointer;
+  }
+
+  .uk-tab-btn span {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .uk-tab-btn.active {
+    background: #ffffff;
+    color: #673de6;
+    box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+  }
+
+  .uk-tab-btn svg {
+    width: 16px;
+    height: 16px;
+    flex-shrink: 0;
+  }
+
+  /* Currency Box: Precision 3-Column Symmetrical Grid */
+  .uk-flag-pills-bar {
+    width: 100%;
+    max-width: 100%;
+    padding: 14px 12px;
+    border-radius: 20px;
+    border: 1.5px solid #e2e8f0;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    background: #ffffff;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+  }
+
+  .uk-flag-bar-label {
+    font-size: 12px;
+    font-weight: 850;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #64748b;
+    text-align: center;
+    line-height: 1;
+    margin: 0;
+  }
+
+  .uk-flag-pills-scroll {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    width: 100%;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  .uk-flag-pill-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 4px;
+    font-size: 13.5px;
+    font-weight: 850;
+    border-radius: 12px;
+    gap: 5px;
+    white-space: nowrap;
+    background: #f8fafc;
+    border: 1.5px solid #e2e8f0;
+    color: #334155;
+    transition: all 0.2s ease;
+    box-sizing: border-box;
+    width: 100%;
+    text-align: center;
+    cursor: pointer;
+  }
+
+  .uk-flag-pill-btn.active {
+    background: #673de6;
+    border-color: #673de6;
+    color: #ffffff;
+    box-shadow: 0 3px 12px rgba(103, 61, 230, 0.35);
+  }
+
+  .uk-flag-pill-btn .uk-flag-emoji {
+    font-size: 15px;
+    line-height: 1;
+    flex-shrink: 0;
+  }
+
+  .uk-flag-pill-btn .uk-flag-text {
+    font-size: 12.5px;
+    font-weight: 850;
+    white-space: nowrap;
+  }
+
+  /* ── 3-CARD PRICING GRID (Mobile Stack & Clean Alignment) ── */
+  .uk-pricing-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto 48px;
+    box-sizing: border-box;
+  }
+
+  /* ── PLAN CARDS (Ultra HD Contrast & Flawless Contained Alignment) ── */
+  .uk-plan-card {
+    padding: 30px 18px 28px;
+    border-radius: 24px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
+  }
+
+  /* White Card Ultra HD */
+  .uk-card-white {
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    box-shadow: 0 14px 36px -6px rgba(15, 23, 42, 0.09), 0 2px 8px rgba(0, 0, 0, 0.03);
+    color: #090d16;
+  }
+
+  /* Featured Dark Card Ultra HD */
+  .uk-card-dark {
+    background: #0d0f18;
+    border: 1.5px solid #7c3aed;
+    color: #ffffff;
+    box-shadow: 0 18px 48px -8px rgba(0, 0, 0, 0.5), 0 0 26px rgba(124, 58, 237, 0.25);
+  }
+
+  /* Card Top Box */
+  .uk-card-top {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Card Header Row (Auto Height with Wrap Support to Never Cut Off Words) */
+  .uk-card-header-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 8px 12px;
+    height: auto;
+    min-height: 36px;
+    margin-bottom: 14px;
+    box-sizing: border-box;
+  }
+
+  .uk-plan-title-with-sparkle {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+
+  .uk-sparkle-glyph {
+    color: #d4ff00;
+    font-size: 20px;
+    line-height: 1;
+  }
+
+  .uk-plan-name {
+    font-size: 32px;
+    font-weight: 950;
+    letter-spacing: -0.03em;
+    margin: 0;
+    line-height: 1.15;
+    color: inherit;
+    word-break: break-word;
+  }
+
+  .uk-discount-badge {
+    font-size: 13.5px;
+    font-weight: 850;
+    padding: 6px 12px;
+    border-radius: 10px;
+    background: #f1f5f9;
+    color: #0f172a;
+    border: 1px solid #e2e8f0;
+    box-sizing: border-box;
+    white-space: normal;
+    text-align: center;
+    max-width: 100%;
+    word-break: break-word;
+  }
+
+  .uk-discount-badge.featured {
+    background: linear-gradient(135deg, #7c3aed, #581c87);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 4px 16px rgba(124, 58, 237, 0.45);
+    font-size: 13px;
+    font-weight: 850;
+    padding: 6px 12px;
+  }
+
+  /* Plan Description (Enlarged Crisp Word Size) */
+  .uk-plan-desc {
+    font-size: 17.5px;
+    font-weight: 550;
+    line-height: 1.6;
+    margin: 0 0 24px 0;
+    min-height: auto;
+    color: #475569;
+    text-align: left;
+    width: 100%;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .uk-card-dark .uk-plan-desc {
+    color: #cbd5e1;
+  }
+
+  /* Price Box (Baseline Alignment & Punchy Bold Numerals) */
+  .uk-price-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    margin-bottom: 24px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .uk-old-price {
+    font-size: 18px;
+    font-weight: 750;
+    color: #94a3b8;
+    text-decoration: line-through;
+    margin-bottom: 5px;
+    display: block;
+    line-height: 1;
+  }
+
+  .uk-main-price-row {
+    display: flex;
+    align-items: baseline;
+    gap: 7px;
+    line-height: 1;
+    flex-wrap: wrap;
+  }
+
+  .uk-price-val {
+    font-size: clamp(46px, 12.5vw, 56px);
+    font-weight: 950;
+    letter-spacing: -0.04em;
+    line-height: 1;
+    color: inherit;
+  }
+
+  .uk-price-period {
+    font-size: 18px;
+    font-weight: 850;
+    color: #64748b;
+    line-height: 1;
+  }
+
+  .uk-card-dark .uk-price-period {
+    color: #94a3b8;
+  }
+
+  /* CTA Button (100% Full Width Alignment & Crisp Typography) */
+  .uk-plan-btn {
+    width: 100%;
+    padding: 18px 24px;
+    font-size: 18.5px;
+    font-weight: 900;
+    letter-spacing: -0.01em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border-radius: 14px;
+    box-sizing: border-box;
+    text-decoration: none;
+    transition: all 0.22s ease;
+  }
+
+  .uk-btn-outline {
+    background: #090d16;
+    color: #ffffff;
+    border: 1.5px solid #090d16;
+    box-shadow: 0 4px 16px rgba(9, 13, 22, 0.16);
+  }
+
+  .uk-btn-solid-purple {
+    background: linear-gradient(135deg, #6c3cf7 0%, #5425e3 100%);
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    box-shadow: 0 8px 26px -4px rgba(84, 37, 227, 0.5);
+  }
+
+  .uk-plan-btn svg {
+    flex-shrink: 0;
+  }
+
+  /* Delivery Note */
+  .uk-delivery-note {
+    font-size: 15.5px;
+    font-weight: 650;
+    margin: 16px auto 0;
+    text-align: center;
+    width: 100%;
+    color: #64748b;
+    line-height: 1.5;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .uk-card-dark .uk-delivery-note {
+    color: #94a3b8;
+  }
+
+  .uk-card-dark .uk-delivery-note strong {
+    color: #ffffff;
+  }
+
+  .uk-card-white .uk-delivery-note strong {
+    color: #090d16;
+  }
+
+  /* Card Divider */
+  .uk-card-divider {
+    width: 100%;
+    height: 1px;
+    margin: 26px 0;
+    background: #eef2f6;
+    border: none;
+  }
+
+  .uk-card-dark .uk-card-divider {
+    background: #232533;
+  }
+
+  /* Features Box (Strict 2-Column Baseline Grid with Safe minmax(0, 1fr)) */
+  .uk-card-features {
+    width: 100%;
+    text-align: left;
+    box-sizing: border-box;
+  }
+
+  .uk-feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+  }
+
+  .uk-feature-list li {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr);
+    gap: 14px;
+    align-items: flex-start;
+    text-align: left;
+    width: 100%;
+    font-size: 17.5px;
+    font-weight: 550;
+    line-height: 1.6;
+    color: #1e293b;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .uk-card-dark .uk-feature-list li {
+    color: #f1f5f9;
+  }
+
+  .uk-feature-list li strong {
+    font-weight: 900;
+  }
+
+  .uk-feature-list li.excluded {
+    color: #94a3b8;
+  }
+
+  .uk-card-dark .uk-feature-list li.excluded {
+    color: #64748b;
+  }
+
+  /* Checkmark & Dash Icons Ultra HD */
+  .uk-check-icon,
+  .uk-dash-icon {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    min-height: 24px;
+    border-radius: 7px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    font-weight: 950;
+    line-height: 1;
+    margin-top: 2px;
+    flex-shrink: 0;
+    box-sizing: border-box;
+  }
+
+  /* White Card Green Checkmarks */
+  .uk-card-white .uk-check-icon {
+    background: #ecfdf5;
+    color: #059669;
+    border: 1.5px solid rgba(5, 150, 105, 0.28);
+  }
+
+  /* Dark Card Purple Checkmarks */
+  .uk-card-dark .uk-check-icon.purple {
+    background: rgba(124, 58, 237, 0.22);
+    color: #c4b5fd;
+    border: 1.5px solid rgba(124, 58, 237, 0.5);
+  }
+
+  .uk-dash-icon {
+    background: #f1f5f9;
+    color: #94a3b8;
+    border: 1.5px solid #e2e8f0;
+  }
+
+  .uk-card-dark .uk-dash-icon {
+    background: rgba(255, 255, 255, 0.06);
+    color: #64748b;
+    border: 1.5px solid rgba(255, 255, 255, 0.1);
+  }
+
+  /* Tech Stack Group */
+  .uk-card-stack-group {
+    width: 100%;
+    margin-top: 26px;
+    padding-top: 20px;
+    border-top: 1px solid #f1f5f9;
+    text-align: left;
+    box-sizing: border-box;
+  }
+
+  .uk-card-dark .uk-card-stack-group {
+    border-top: 1px solid #232533;
+  }
+
+  .uk-stack-group-title {
+    font-size: 15.5px;
+    font-weight: 900;
+    margin: 0 0 12px 0;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+
+  .uk-card-dark .uk-stack-group-title {
+    color: #94a3b8;
+  }
+
+  .uk-stack-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    box-sizing: border-box;
+  }
+
+  .uk-stack-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+    font-weight: 650;
+    color: #334155;
+    text-align: left;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .uk-card-dark .uk-stack-list li {
+    color: #e2e8f0;
+  }
+
+  .uk-stack-list li svg {
+    width: 17px;
+    height: 17px;
+    flex-shrink: 0;
+  }
+
+  /* Why Plan Box */
+  .uk-why-plan-box {
+    margin-top: 24px;
+    padding: 16px 18px;
+    border-radius: 16px;
+    background: rgba(124, 58, 237, 0.12);
+    border: 1px solid rgba(124, 58, 237, 0.28);
+    box-sizing: border-box;
+    width: 100%;
+  }
+
+  .uk-why-title {
+    display: block;
+    font-size: 16.5px;
+    font-weight: 900;
+    color: #c4b5fd;
+    margin-bottom: 6px;
+  }
+
+  .uk-why-desc {
+    font-size: 16px;
+    color: #e2e8f0;
+    line-height: 1.6;
+    margin: 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  /* ── ADD-ONS SECTION (Ultra HD Aligned Cards) ── */
+  .uk-addons-wrapper {
+    padding: 30px 18px;
+    border-radius: 24px;
+    border: 1.5px solid #e2e8f0;
+    margin-bottom: 32px;
+    background: #ffffff;
+    box-shadow: 0 8px 26px rgba(15, 23, 42, 0.05);
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .uk-addons-header {
+    text-align: center;
+    margin-bottom: 26px;
+  }
+
+  .uk-addons-eyebrow {
+    font-size: 14px;
+    font-weight: 900;
+    color: #673de6;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+    display: block;
+  }
+
+  .uk-addons-title {
+    font-size: 21px;
+    font-weight: 800;
+    color: #090d16;
+    margin: 0 0 10px 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .uk-addons-desc {
+    font-size: 17.5px;
+    font-weight: 550;
+    color: #64748b;
+    line-height: 1.6;
+    margin: 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .uk-addons-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .uk-addon-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 20px 18px;
+    border-radius: 18px;
+    border: 1.5px solid #e2e8f0;
+    background: #f8fafc;
+    box-sizing: border-box;
+    width: 100%;
+    text-align: left;
+    transition: all 0.2s ease;
+  }
+
+  .uk-addon-card.highlighted {
+    background: #f5f3ff;
+    border-color: rgba(103, 61, 230, 0.3);
+  }
+
+  .uk-addon-info {
+    flex: 1 1 0;
+    min-width: 0;
+    text-align: left;
+  }
+
+  .uk-addon-name {
+    font-size: 19px;
+    font-weight: 900;
+    color: #090d16;
+    margin: 0 0 4px 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .uk-addon-detail {
+    font-size: 15px;
+    color: #64748b;
+    line-height: 1.5;
+    margin: 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .uk-addon-price {
+    font-size: 23px;
+    font-weight: 950;
+    color: #673de6;
+    white-space: nowrap;
+    flex-shrink: 0;
+    text-align: right;
+  }
+
+  /* ── PAYMENT TERMS BOX (Aligned Banner) ── */
+  .uk-payment-terms-box {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 26px 18px;
+    border-radius: 22px;
+    border: 1.5px solid #e2e8f0;
+    background: #ffffff;
+    margin-bottom: 28px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+    box-sizing: border-box;
+    width: 100%;
+    text-align: left;
+    overflow: hidden;
+  }
+
+  .uk-terms-icon-wrap {
+    width: 50px;
+    height: 50px;
+    border-radius: 14px;
+    background: #f5f3ff;
+    border: 1.5px solid rgba(103, 61, 230, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .uk-terms-icon-wrap svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .uk-terms-content {
+    flex: 1;
+    text-align: left;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .uk-terms-title {
+    font-size: 20.5px;
+    font-weight: 900;
+    color: #090d16;
+    margin: 0 0 8px 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .uk-terms-statement {
+    font-size: 16.5px;
+    font-weight: 600;
+    color: #1e293b;
+    line-height: 1.6;
+    margin: 0 0 6px 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .uk-terms-substatement {
+    font-size: 15px;
+    color: #64748b;
+    line-height: 1.55;
+    margin: 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  /* ── CUSTOM QUOTE ROW (Full Width & Aligned) ── */
+  .uk-custom-quote-row {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    text-align: center;
+    padding: 30px 18px;
+    border-radius: 22px;
+    background: #090d16;
+    color: #ffffff;
+    gap: 20px;
+    box-sizing: border-box;
+    width: 100%;
+    box-shadow: 0 14px 38px rgba(0, 0, 0, 0.26);
+    border: 1.5px solid #232533;
+    overflow: hidden;
+  }
+
+  .uk-custom-quote-text h4 {
+    font-size: 23px;
+    font-weight: 900;
+    color: #ffffff;
+    margin: 0 0 6px 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .uk-custom-quote-text p {
+    font-size: 16px;
+    color: #94a3b8;
+    line-height: 1.55;
+    margin: 0;
+    overflow-wrap: break-word;
+    word-break: break-word;
+  }
+
+  .uk-custom-quote-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 17px 24px;
+    box-sizing: border-box;
+    font-size: 18px;
+    font-weight: 900;
+    border-radius: 14px;
+    background: #673de6;
+    color: #ffffff;
+    text-decoration: none;
+    gap: 10px;
+    box-shadow: 0 8px 24px rgba(103, 61, 230, 0.45);
+  }
+}
+
+@media (max-width: 440px) {
+  .uk-pricing-title {
+    font-size: clamp(28px, 7.5vw, 34px);
+  }
+
+  .uk-tab-btn {
+    font-size: 14.5px;
+    padding: 12px 6px;
+    gap: 5px;
+  }
+
+  .uk-tab-btn svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .uk-plan-card {
+    padding: 26px 15px 24px;
+    border-radius: 20px;
+  }
+
+  .uk-plan-name {
+    font-size: 29px;
+  }
+
+  .uk-price-val {
+    font-size: clamp(40px, 11vw, 48px);
+  }
+
+  .uk-feature-list li {
+    font-size: 16.5px;
+    gap: 12px;
+  }
+
+  .uk-flag-pill-btn {
+    padding: 8px 10px;
+    font-size: 13.5px;
+  }
+
+  .uk-addon-card {
+    padding: 18px 14px;
+  }
+
+  .uk-addon-name {
+    font-size: 17.5px;
+  }
+
+  .uk-addon-price {
+    font-size: 20.5px;
+  }
+}
+
+@media (max-width: 360px) {
+  .uk-tab-btn {
+    font-size: 13.5px;
+    padding: 10px 4px;
+  }
+
+  .uk-tab-btn svg {
+    display: none;
+  }
+
+  .uk-plan-name {
+    font-size: 26px;
+  }
+
+  .uk-feature-list li {
+    font-size: 15.5px;
+    gap: 10px;
+  }
+}
+
+/* ==========================================================================
+   COMPARE OUR PLANS TOGGLE BUTTON & COMPARISON MATRIX (Hostinger Format)
+   ========================================================================== */
+
+.uk-compare-toggle-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 38px auto 28px;
+  width: 100%;
+}
+
+.uk-compare-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #ffffff;
+  color: #090d16;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 999px;
+  padding: 14px 36px;
+  font-size: 15.5px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.05);
+  font-family: inherit;
+}
+
+.uk-compare-toggle-btn:hover {
+  background: #090d16;
+  color: #ffffff;
+  border-color: #090d16;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 26px rgba(9, 13, 22, 0.16);
+}
+
+.uk-compare-toggle-btn.expanded {
+  background: #f5f3ff;
+  color: #673de6;
+  border-color: rgba(103, 61, 230, 0.35);
+  box-shadow: 0 4px 18px rgba(103, 61, 230, 0.12);
+}
+
+.uk-compare-toggle-btn.expanded:hover {
+  background: #673de6;
+  color: #ffffff;
+  border-color: #673de6;
+}
+
+.uk-toggle-btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: inherit;
+}
+
+.uk-toggle-btn-arrow {
+  transition: transform 0.32s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.uk-compare-toggle-btn.expanded .uk-toggle-btn-arrow {
+  transform: rotate(180deg);
+}
+
+/* Compare Plans Wrapper (Clean, No Enclosed Background Box) */
+.uk-compare-plans-wrapper {
+  margin: 32px 0 54px;
+  width: 100%;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 12px 0 0 !important;
+  box-shadow: none !important;
+  box-sizing: border-box;
+  animation: ukCompareReveal 0.32s ease forwards;
+}
+
+@keyframes ukCompareReveal {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.uk-compare-header {
+  text-align: center;
+  max-width: 720px;
+  margin: 0 auto 38px;
+  padding: 0 16px;
+}
+
+.uk-compare-title {
+  font-size: clamp(28px, 3.8vw, 38px);
+  font-weight: 900;
+  letter-spacing: -0.03em;
+  color: #090d16;
+  margin: 0 0 10px 0;
+  line-height: 1.2;
+}
+
+.uk-compare-desc {
+  font-size: 16px;
+  font-weight: 450;
+  color: #64748b;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.uk-compare-table-container {
+  width: 100%;
+  border: none;
+  background: transparent;
+  box-shadow: none;
+  border-radius: 0;
+  box-sizing: border-box;
+  position: relative;
+  overflow: visible; /* Ensure position: sticky works without being blocked */
+}
+
+.uk-compare-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  text-align: left;
+  table-layout: fixed;
+  background: transparent;
+}
+
+/* ── STICKY THEAD ROW (Clean Normal State -> Ultra HD Translucent Glass on Scroll) ── */
+.uk-compare-thead-row th {
+  position: -webkit-sticky;
+  position: sticky;
+  top: 72px; /* Sits right beneath top fixed navbar on desktop */
+  z-index: 50;
+  background: #ffffff;
+  backdrop-filter: blur(0px);
+  -webkit-backdrop-filter: blur(0px);
+  border-bottom: 1.5px solid #eef2f6;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  vertical-align: top;
+  box-sizing: border-box;
+  transition: background-color 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              backdrop-filter 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              -webkit-backdrop-filter 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              border-color 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+              box-shadow 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Glassmorphic Translucent Effect when Sticky / Scrolling */
+.uk-compare-thead-row.is-stuck th {
+  background: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(16px) saturate(180%);
+  -webkit-backdrop-filter: blur(16px) saturate(180%);
+  border-bottom: 1.5px solid rgba(226, 232, 240, 0.95);
+  box-shadow: 0 12px 30px -8px rgba(15, 23, 42, 0.08);
+}
+
+/* Feature column in sticky header */
+.uk-compare-col-feature {
+  width: 28%;
+  padding: 24px 20px 24px 0 !important;
+  vertical-align: top !important;
+  border: none !important;
+  border-bottom: 1.5px solid #eef2f6 !important;
+}
+
+.uk-compare-thead-row.is-stuck .uk-compare-col-feature {
+  border-bottom: 1.5px solid rgba(226, 232, 240, 0.95) !important;
+}
+
+.uk-compare-col-plan {
+  width: 24%;
+  padding: 24px 18px 22px;
+  text-align: left;
+  box-sizing: border-box;
+  vertical-align: top;
+  border: none !important;
+  border-bottom: 1.5px solid #eef2f6 !important;
+}
+
+.uk-compare-plan-head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  width: 100%;
+}
+
+.uk-compare-plan-tier {
+  font-size: 22px;
+  font-weight: 850;
+  color: #090d16;
+  letter-spacing: -0.025em;
+  line-height: 1.2;
+  margin-bottom: 5px;
+  text-align: left;
+}
+
+.uk-compare-plan-price {
+  font-size: 15px;
+  font-weight: 600;
+  color: #334155;
+  margin-bottom: 16px;
+  line-height: 1.2;
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 3px;
+  text-align: left;
+}
+
+.uk-compare-plan-price small,
+.uk-compare-period {
+  font-size: 13.5px;
+  font-weight: 500;
+  color: #64748b;
+}
+
+/* Full-width Hostinger Black Pill Button (Ultra HD Finish) */
+.uk-compare-cta-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 100%;
+  padding: 11px 20px;
+  font-size: 13.5px;
+  font-weight: 750;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-sizing: border-box;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
+}
+
+.uk-compare-cta-btn:hover {
+  background: #1e293b;
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.18);
+}
+
+/* Category Separator Rows */
+.uk-compare-category-row {
+  background: transparent;
+}
+
+.uk-compare-category-cell {
+  padding: 32px 0 16px;
+  background: transparent;
+  border-top: none;
+  border-bottom: 1px solid #eef2f6;
+  border-left: none;
+  border-right: none;
+}
+
+.uk-compare-cat-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.uk-compare-cat-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 16px;
+  font-weight: 850;
+  color: #0f172a;
+  letter-spacing: -0.01em;
+}
+
+.uk-compare-cat-icon {
+  font-size: 18px;
+  line-height: 1;
+}
+
+.uk-compare-cat-toggle {
+  font-size: 18px;
+  font-weight: 500;
+  color: #0f172a;
+  margin-right: 6px;
+}
+
+/* Data Rows (Laser Straight Alignment) */
+.uk-compare-row {
+  border-bottom: 1px solid #f1f5f9;
+  transition: background 0.15s ease;
+}
+
+.uk-compare-row:hover {
+  background: rgba(248, 250, 252, 0.85);
+}
+
+.uk-compare-cell-label {
+  padding: 17px 20px 17px 0;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #334155;
+  vertical-align: middle;
+  border: none;
+  border-bottom: 1px solid #f1f5f9;
+  background: transparent;
+}
+
+.uk-compare-cell-val {
+  padding: 17px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #090d16;
+  text-align: left;
+  vertical-align: middle;
+  border: none;
+  border-bottom: 1px solid #f1f5f9;
+  background: transparent;
+}
+
+/* Featured Column Subtle Tint Running Down */
+.uk-col-featured-bg {
+  background: rgba(245, 243, 255, 0.45) !important;
+  border: none !important;
+  border-bottom: 1px solid #f1f5f9 !important;
+}
+
+/* Ultra HD Rounded Badges for Table Checkmarks and Dashes */
+.uk-cmp-check {
+  color: #059669;
+  font-size: 12px;
+  font-weight: 900;
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  min-height: 22px;
+  border-radius: 50%;
+  background: #ecfdf5;
+  border: 1px solid rgba(5, 150, 105, 0.25);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.uk-cmp-dash {
+  color: #94a3b8;
+  font-size: 13px;
+  font-weight: 600;
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  min-height: 22px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.uk-cmp-included {
+  color: #059669;
+  font-size: 14px;
+  font-weight: 650;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.uk-cmp-addon {
+  color: #64748b;
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.uk-cmp-purple-val {
+  color: #673de6;
+  font-weight: 700;
+}
+
+/* Mobile & Tablet Fine-Tuning */
+@media (max-width: 860px) {
+  .uk-compare-plans-wrapper {
+    margin: 40px 0 36px;
+  }
+
+  .uk-compare-table-container {
+    overflow: visible;
+  }
+
+  .uk-compare-table {
+    min-width: 100%;
+    width: 100%;
+    table-layout: fixed;
+  }
+
+  .uk-compare-thead-row th {
+    top: 60px; /* Aligns below mobile fixed navbar */
+  }
+
+  .uk-compare-col-feature {
+    width: 28%;
+    padding: 16px 8px 14px 0 !important;
+  }
+
+  .uk-compare-col-plan {
+    width: 24%;
+    padding: 16px 6px 14px;
+  }
+
+  .uk-compare-cell-label {
+    padding: 14px 8px 14px 0;
+    font-size: 13px;
+    word-break: break-word;
+  }
+
+  .uk-compare-cell-val {
+    padding: 14px 6px;
+    font-size: 12.5px;
+  }
+
+  .uk-compare-plan-tier {
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+
+  .uk-compare-plan-price {
+    font-size: 13px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+    gap: 2px;
+  }
+
+  .uk-compare-cta-btn {
+    padding: 8px 8px;
+    font-size: 11.5px;
+    letter-spacing: -0.01em;
+  }
+}
+
+/* ── LAPTOP & DESKTOP SCREEN FONT SIZE ENHANCEMENTS (min-width: 1024px) ── */
+@media (min-width: 1024px) {
+  .uk-compare-plans-wrapper {
+    margin: 64px 0 60px;
+  }
+
+  .uk-compare-thead-row th {
+    top: 72px;
+    /* aligns perfectly below desktop navbar */
+  }
+
+  .uk-compare-title {
+    font-size: 40px;
+    letter-spacing: -0.03em;
+  }
+
+  .uk-compare-desc {
+    font-size: 17.5px;
+    line-height: 1.6;
+  }
+
+  .uk-compare-plan-tier {
+    font-size: 21px;
+    margin-bottom: 6px;
+    text-align: left;
+  }
+
+  .uk-compare-plan-price {
+    font-size: 16px;
+    margin-bottom: 18px;
+    text-align: left;
+    justify-content: flex-start;
+  }
+
+  .uk-compare-plan-price small,
+  .uk-compare-period {
+    font-size: 14px;
+  }
+
+  .uk-compare-cta-btn {
+    font-size: 14.5px;
+    padding: 12px 20px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .uk-compare-category-cell {
+    padding: 36px 0 18px;
+  }
+
+  .uk-compare-cat-left {
+    font-size: 17px;
+  }
+
+  .uk-compare-cat-icon {
+    font-size: 19px;
+  }
+
+  .uk-compare-cell-label {
+    padding: 18px 24px 18px 0;
+    font-size: 15.5px;
+    line-height: 1.5;
+  }
+
+  .uk-compare-cell-val {
+    padding: 18px 20px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .uk-cmp-check {
+    font-size: 20px;
+  }
+
+  .uk-cmp-dash {
+    font-size: 20px;
+  }
+
+  .uk-cmp-included {
+    font-size: 15px;
+  }
+
+  .uk-cmp-addon {
+    font-size: 14px;
+  }
+
+  .uk-cmp-purple-val {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,517 @@
+/* ==========================================================================
+   COURSERA-STYLE CLEAN FEATURE BREAKDOWN SHOWCASE (EXACT SCREENSHOT REPLICA)
+   Website & App Engineering Capabilities Showcase
+   Mathematically Perfect Clean Alignment, 50/50 Symmetrical Grid
+   ========================================================================== */
+
+.cs-feature-showcase-section {
+  position: relative;
+  background: #ffffff;
+  padding: 44px 0 50px 0;
+  overflow: hidden;
+  border-top: 1px solid #f1f5f9;
+  border-bottom: 1px solid #f1f5f9;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.cs-feature-container {
+  width: 100%;
+  max-width: 1260px;
+  margin: 0 auto;
+  padding: 0 clamp(24px, 4vw, 56px);
+  box-sizing: border-box;
+}
+
+/* ── ZIG-ZAG FEATURE ROWS — 50/50 SYMMETRICAL GRID WITH PERFECT CENTERED ALIGNMENT ── */
+.cs-zigzag-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  justify-items: center;
+  gap: clamp(40px, 5.5vw, 84px);
+  padding: 28px 0;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.cs-zigzag-row.cs-row-normal {
+  /* left: text, right: visual */
+}
+
+.cs-zigzag-row.cs-row-reversed {
+  /* left: visual, right: text */
+}
+
+/* ── TEXT COLUMN — PERFECT CLEAN ALIGNMENT, PROFESSIONAL PLUS JAKARTA SANS ── */
+.cs-text-col {
+  width: 100%;
+  max-width: 470px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: left;
+}
+
+.cs-feature-title {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: clamp(21px, 1.9vw, 25px);
+  font-weight: 750;
+  color: #0f172a;
+  line-height: 1.25;
+  letter-spacing: -0.022em;
+  margin: 0 0 10px 0;
+  text-wrap: balance;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.cs-feature-desc {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 15px;
+  line-height: 1.62;
+  color: #475569;
+  font-weight: 450;
+  margin: 0;
+  max-width: 460px;
+  letter-spacing: -0.01em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── VISUAL COLUMN — CENTERED WITHIN ITS 50% GRID CELL ── */
+.cs-visual-col {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  min-height: 280px;
+  box-sizing: border-box;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   ROW 1: CERTIFICATES STACK (PERFECT CLEAN SCALE)
+   ══════════════════════════════════════════════════════════════════════════ */
+.cs-certificates-visual {
+  height: 345px;
+}
+
+.cs-cert-stack {
+  position: relative;
+  width: 420px;
+  height: 330px;
+}
+
+.cs-cert-card {
+  position: absolute;
+  width: 258px;
+  height: 146px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 16px 36px -6px rgba(15, 23, 42, 0.13), 0 3px 8px rgba(0, 0, 0, 0.04);
+  display: flex;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+}
+
+.cs-cert-card:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 22px 46px -8px rgba(15, 23, 42, 0.19);
+  z-index: 10 !important;
+}
+
+.cs-cert-top {
+  top: 6px;
+  right: 14px;
+  z-index: 2;
+}
+
+.cs-cert-middle {
+  top: 92px;
+  left: 6px;
+  z-index: 1;
+}
+
+.cs-cert-bottom {
+  bottom: 6px;
+  right: 28px;
+  z-index: 3;
+}
+
+.cs-cert-body {
+  flex: 1;
+  padding: 15px 14px 13px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cs-cert-org {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5px;
+}
+
+.cs-google-badge {
+  font-family: 'Product Sans', -apple-system, sans-serif;
+  font-size: 15.5px;
+  font-weight: 850;
+  letter-spacing: -0.5px;
+}
+
+.cs-tech-brand-name {
+  font-family: 'Impact', 'Arial Black', sans-serif;
+  font-size: 15.5px;
+  font-weight: 900;
+  color: #1e3a8a;
+  letter-spacing: 1px;
+}
+
+.cs-michigan-brand {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.michigan-m {
+  font-family: 'Arial Black', sans-serif;
+  font-weight: 900;
+  color: #f59e0b;
+  font-size: 15.5px;
+}
+
+.michigan-text {
+  font-size: 10px;
+  font-weight: 800;
+  color: #00274c;
+  letter-spacing: 0.5px;
+}
+
+.cs-org-sub {
+  font-size: 10.5px;
+  color: #64748b;
+  font-weight: 550;
+}
+
+.cs-cert-name {
+  font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.25;
+  margin: 3px 0 0 0;
+}
+
+.cs-cert-signature-line {
+  font-size: 9.5px;
+  color: #94a3b8;
+  font-style: italic;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 4px;
+}
+
+/* Blue Certificate Ribbon & Seal */
+.cs-cert-ribbon {
+  width: 48px;
+  background: #0056d2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.cs-cert-seal {
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  border: 1.8px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-family: -apple-system, sans-serif;
+  font-size: 13.5px;
+  font-weight: 850;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+   ROW 2: HONEYCOMB CIRCULAR TECH LOGO CLUSTER (PERFECT CLEAN SCALE)
+   ══════════════════════════════════════════════════════════════════════════ */
+.cs-cluster-visual {
+  height: 275px;
+}
+
+.cs-honeycomb-cluster {
+  position: relative;
+  width: 255px;
+  height: 240px;
+}
+
+.cs-honeycomb-node {
+  position: absolute;
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  background: #0056d2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 26px -4px rgba(0, 86, 210, 0.3), 0 0 0 2px rgba(255, 255, 255, 1) inset;
+  transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.cs-honeycomb-node:hover {
+  transform: scale(1.12) translateY(-3px);
+  box-shadow: 0 18px 34px -4px rgba(0, 86, 210, 0.42);
+  z-index: 10;
+}
+
+.node-top-left {
+  top: 8px;
+  left: 36px;
+  background: #0f172a;
+}
+
+.node-top-right {
+  top: 8px;
+  right: 36px;
+  background: #000000;
+}
+
+.node-mid-left {
+  top: 86px;
+  left: 0;
+  background: #10a37f;
+  box-shadow: 0 12px 26px -4px rgba(16, 163, 127, 0.32);
+}
+
+.node-mid-right {
+  top: 86px;
+  right: 0;
+  background: #0284c7;
+  box-shadow: 0 12px 26px -4px rgba(2, 132, 199, 0.32);
+}
+
+.node-bottom-center {
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0056d2;
+}
+
+.node-bottom-center:hover {
+  transform: translateX(-50%) scale(1.12) translateY(-3px);
+}
+
+/* ==========================================================================
+   RESPONSIVE DESIGN (TABLETS & MOBILE MEDIA SCREENS)
+   Mobile Media Screens: Perfect 1:1 Match to Reference Image 2 Format
+   ========================================================================== */
+
+/* Tablets & Small Laptops (<= 990px) */
+@media (max-width: 990px) {
+  .cs-feature-showcase-section {
+    padding: 38px 0 44px 0;
+  }
+
+  .cs-feature-container {
+    padding: 0 24px;
+  }
+
+  .cs-zigzag-row {
+    display: flex;
+    flex-direction: column !important;
+    text-align: left;
+    gap: 32px;
+    padding: 34px 28px !important;
+    border-radius: 20px;
+    margin-bottom: 22px !important;
+  }
+
+  .cs-zigzag-row.cs-row-reversed {
+    flex-direction: column-reverse !important;
+  }
+
+  .cs-text-col {
+    max-width: 100%;
+  }
+
+  .cs-visual-col {
+    width: 100%;
+    min-height: auto;
+    justify-content: center !important;
+  }
+}
+
+/* Mobile Media Screens (<= 768px) — Clean Professional Look Matching Image 2 */
+@media (max-width: 768px) {
+  .cs-feature-showcase-section {
+    padding: 40px 0 46px 0;
+    background: #ffffff;
+    border-top: none;
+    border-bottom: none;
+  }
+
+  .cs-feature-container {
+    padding: 0 20px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  /* Reset cards to clean seamless flow on mobile matching reference Image 2 */
+  .cs-zigzag-row {
+    display: flex;
+    flex-direction: column !important;
+    text-align: left;
+    gap: 28px;
+    padding: 0 0 46px 0 !important;
+    border: none !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    margin-bottom: 0 !important;
+  }
+
+  .cs-zigzag-row:last-child {
+    padding-bottom: 0 !important;
+  }
+
+  .cs-zigzag-row.cs-row-reversed {
+    flex-direction: column !important;
+  }
+
+  .cs-bg-shape {
+    display: none !important;
+  }
+
+  .cs-text-col {
+    width: 100%;
+    max-width: 100%;
+    text-align: left;
+  }
+
+  /* Exact Typography Match to Reference Image 2 & Offer Page - Balanced Sleek Size */
+  .cs-feature-title {
+    font-family: 'DM Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    font-size: clamp(22px, 5.8vw, 25px) !important;
+    font-weight: 800 !important;
+    color: #0f172a !important;
+    line-height: 1.24 !important;
+    letter-spacing: -0.025em !important;
+    word-spacing: 0.02em !important;
+    margin: 0 0 14px 0 !important;
+    text-align: left !important;
+  }
+
+  .cs-feature-desc {
+    font-family: 'DM Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+    font-size: 17.5px !important;
+    line-height: 1.72 !important;
+    font-weight: 500 !important;
+    color: #374151 !important;
+    letter-spacing: -0.01em !important;
+    word-spacing: normal !important;
+    text-wrap: pretty !important;
+    hyphens: none !important;
+    -webkit-hyphens: none !important;
+    margin: 0 0 24px 0 !important;
+    text-align: left !important;
+    -webkit-font-smoothing: antialiased !important;
+  }
+
+  .cs-visual-col {
+    width: 100%;
+    min-height: auto;
+    display: flex;
+    justify-content: center !important;
+    align-items: center;
+  }
+
+  .cs-certificates-visual {
+    height: 310px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .cs-cert-stack {
+    transform: scale(0.86);
+    transform-origin: center center;
+  }
+
+  .cs-cluster-visual {
+    height: 260px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .cs-honeycomb-cluster {
+    transform: scale(0.92);
+    transform-origin: center center;
+  }
+}
+
+/* Small Mobile Screens (<= 480px) */
+@media (max-width: 480px) {
+  .cs-feature-showcase-section {
+    padding: 36px 0 42px 0;
+  }
+
+  .cs-feature-container {
+    padding: 0 20px;
+  }
+
+  .cs-zigzag-row {
+    gap: 24px;
+    padding-bottom: 40px !important;
+  }
+
+  .cs-certificates-visual {
+    height: 280px;
+  }
+
+  .cs-cert-stack {
+    transform: scale(0.76);
+    transform-origin: center center;
+  }
+
+  .cs-cluster-visual {
+    height: 235px;
+  }
+
+  .cs-honeycomb-cluster {
+    transform: scale(0.84);
+    transform-origin: center center;
+  }
+}
+
+/* Ultra-Compact Mobile Screens (<= 375px) */
+@media (max-width: 375px) {
+  .cs-feature-container {
+    padding: 0 20px;
+  }
+
+  .cs-certificates-visual {
+    height: 250px;
+  }
+
+  .cs-cert-stack {
+    transform: scale(0.68);
+    transform-origin: center center;
+  }
+
+  .cs-honeycomb-cluster {
+    transform: scale(0.76);
+    transform-origin: center center;
+  }
+}

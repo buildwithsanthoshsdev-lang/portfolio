@@ -1,0 +1,616 @@
+/* ==========================================================================
+   Email / Gmail OTP Verification Suite (Enquiry Form & Offer Modals)
+   Ultra-Clean Executive Format Matched Across All Media Screens
+   ========================================================================== */
+
+.ck-gmail-verify-container {
+  margin-top: 8px;
+  font-family: 'DM Sans', 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  font-size: 0.84rem;
+}
+
+/* Inline Status Row */
+.ck-gmail-status-bar {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+/* Verified Gmail Account Badge */
+.ck-gmail-verified-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #f0fdf4;
+  border: 1px solid #86efac;
+  color: #166534;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 13px;
+  border-radius: 999px;
+  box-shadow: 0 1px 2px rgba(22, 101, 52, 0.08);
+}
+
+.ck-gmail-verified-text {
+  color: #166534;
+  font-weight: 700;
+}
+
+.ck-gmail-check-icon {
+  background: #22c55e;
+  color: #ffffff;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.68rem;
+  font-weight: 900;
+}
+
+/* Send OTP Trigger Button */
+.ck-gmail-trigger-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #0f172a;
+  font-family: inherit;
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.05);
+  transition: all 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.ck-gmail-trigger-btn:hover {
+  background: #f8fafc;
+  border-color: #2563eb;
+  color: #1d4ed8;
+  box-shadow: 0 2px 8px rgba(37, 99, 235, 0.16);
+  transform: translateY(-1px);
+}
+
+.ck-gmail-trigger-btn:disabled {
+  opacity: 0.75;
+  cursor: wait;
+}
+
+.ck-gauth-inline-error {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 8px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+/* ==========================================================================
+   MODAL BACKDROP & EXECUTIVE CARD
+   ========================================================================== */
+.ck-gauth-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.62);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  box-sizing: border-box;
+  animation: gauthFadeIn 0.2s ease forwards;
+}
+
+@keyframes gauthFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.ck-gauth-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 22px;
+  width: 100%;
+  max-width: 410px;
+  box-shadow: 0 24px 60px -12px rgba(15, 23, 42, 0.28), 0 0 1px rgba(15, 23, 42, 0.16);
+  overflow: hidden;
+  animation: gauthSlideUp 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  color: #0f172a;
+}
+
+.ck-gauth-card *,
+.ck-gauth-card *::before,
+.ck-gauth-card *::after {
+  box-sizing: border-box;
+}
+
+@keyframes gauthSlideUp {
+  from { opacity: 0; transform: translateY(10px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Modal Header */
+.ck-gauth-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid #f1f5f9;
+  background: #ffffff;
+}
+
+.ck-gauth-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.ck-gauth-brand-text {
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+}
+
+.ck-gauth-close-btn {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  color: #475569;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  line-height: 1;
+  transition: all 0.15s ease;
+}
+
+.ck-gauth-close-btn:hover {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+
+/* Modal Body */
+.ck-gauth-body {
+  padding: 18px 20px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #ffffff;
+}
+
+.ck-gauth-subtitle {
+  font-size: 0.83rem;
+  color: #64748b;
+  margin: 0;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.ck-gauth-subtitle strong {
+  color: #0f172a;
+  font-weight: 700;
+}
+
+/* Compact Target Email Pill */
+.ck-gauth-target-pill {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+
+.ck-gauth-target-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  flex: 1;
+}
+
+.ck-gauth-mail-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ck-gauth-email {
+  font-size: 0.83rem;
+  font-weight: 700;
+  color: #0f172a;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ck-gauth-open-gmail-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 5px 10px;
+  border-radius: 999px;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+.ck-gauth-open-gmail-link:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+/* 6-Digit Split Numeric Boxes */
+.ck-gauth-otp-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ck-gauth-boxes-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.ck-gauth-boxes-row.shake {
+  animation: gauthShake 0.46s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
+}
+
+@keyframes gauthShake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-5px); }
+  40%, 80% { transform: translateX(5px); }
+}
+
+.ck-gauth-digit-box {
+  width: 100%;
+  min-width: 0;
+  height: 50px;
+  border-radius: 11px;
+  background: #ffffff;
+  border: 1.5px solid #cbd5e1;
+  color: #0f172a;
+  font-family: 'DM Sans', 'Plus Jakarta Sans', monospace;
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-align: center;
+  outline: none;
+  padding: 0;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: border-color 0.16s ease, box-shadow 0.16s ease, transform 0.14s ease;
+}
+
+.ck-gauth-digit-box:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+  transform: translateY(-1px);
+}
+
+.ck-gauth-digit-box.filled {
+  border-color: #2563eb;
+}
+
+.ck-gauth-digit-box.error {
+  border-color: #ef4444 !important;
+  background: #fef2f2 !important;
+  color: #b91c1c !important;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15) !important;
+}
+
+/* Single Crisp Status / Warning Strip Below Boxes */
+.ck-gauth-sent-strip {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border-radius: 11px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+  font-size: 0.76rem;
+  font-weight: 650;
+}
+
+.ck-gauth-sent-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.18);
+  flex-shrink: 0;
+}
+
+.ck-gauth-warning-banner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 11px;
+  padding: 9px 12px;
+  color: #b91c1c;
+  font-size: 0.77rem;
+  font-weight: 600;
+  line-height: 1.35;
+  animation: gauthFadeIn 0.2s ease forwards;
+}
+
+.ck-gauth-warning-icon {
+  color: #dc2626;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.ck-gauth-warning-text {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Expiry & Resend Meta Row */
+.ck-gauth-meta-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.ck-gauth-expiry-pill {
+  font-size: 0.73rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  color: #334155;
+}
+
+.ck-gauth-expiry-pill.low {
+  background: #fef3c7;
+  border-color: #fcd34d;
+  color: #92400e;
+}
+
+.ck-gauth-expiry-pill.expired {
+  background: #fee2e2;
+  border-color: #fca5a5;
+  color: #b91c1c;
+}
+
+.ck-gauth-resend-btn {
+  background: none;
+  border: none;
+  color: #1d4ed8;
+  font-family: inherit;
+  font-size: 0.77rem;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 4px 2px;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.15s ease;
+}
+
+.ck-gauth-resend-btn:hover:not(:disabled) {
+  color: #1e40af;
+}
+
+.ck-gauth-resend-btn:disabled {
+  color: #64748b;
+  text-decoration: none;
+  cursor: not-allowed;
+}
+
+/* Primary Verify CTA */
+.ck-gauth-verify-btn {
+  width: 100%;
+  height: 48px;
+  background: linear-gradient(180deg, #182235 0%, #0f172a 100%);
+  color: #ffffff;
+  border: 1px solid #0f172a;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 2px 6px rgba(15, 23, 42, 0.12);
+}
+
+.ck-gauth-verify-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #1e3a8a 0%, #1d4ed8 100%);
+  border-color: #1d4ed8;
+  box-shadow: 0 6px 16px rgba(29, 78, 216, 0.28);
+  transform: translateY(-1px);
+}
+
+.ck-gauth-verify-btn:disabled {
+  background: #cbd5e1;
+  border-color: #cbd5e1;
+  color: #64748b;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Modal Footer */
+.ck-gauth-footer {
+  padding: 11px 20px;
+  background: #f8fafc;
+  border-top: 1px solid #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+/* ==========================================================================
+   Success Celebration Popup Modal
+   ========================================================================== */
+.ck-gauth-success-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.62);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 9999999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  animation: gauthFadeIn 0.2s ease forwards;
+}
+
+.ck-gauth-success-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 22px;
+  padding: 28px 24px;
+  max-width: 380px;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  box-shadow: 0 24px 60px -12px rgba(15, 23, 42, 0.28);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #0f172a;
+  animation: gauthZoomIn 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes gauthZoomIn {
+  from { opacity: 0; transform: scale(0.92); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.ck-gauth-success-icon-wrap {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #f0fdf4;
+  border: 1.5px solid #22c55e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #166534;
+  font-size: 1.75rem;
+}
+
+.ck-gauth-success-check {
+  line-height: 1;
+  font-weight: 900;
+}
+
+.ck-gauth-success-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.74rem;
+  color: #1d4ed8;
+  font-weight: 700;
+}
+
+.ck-gauth-success-card h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+}
+
+.ck-gauth-success-card p {
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: #64748b;
+  margin: 0;
+}
+
+.ck-gauth-success-card p strong {
+  color: #0f172a;
+}
+
+.ck-gauth-success-done-btn {
+  background: #16a34a;
+  color: #ffffff;
+  border: none;
+  font-weight: 700;
+  font-size: 0.88rem;
+  padding: 10px 30px;
+  border-radius: 11px;
+  cursor: pointer;
+  margin-top: 4px;
+  transition: background 0.18s ease, transform 0.15s ease;
+}
+
+.ck-gauth-success-done-btn:hover {
+  background: #15803d;
+  transform: translateY(-1px);
+}
+
+/* Responsive Narrow Phone Tweaks */
+@media (max-width: 420px) {
+  .ck-gauth-header {
+    padding: 14px 16px;
+  }
+
+  .ck-gauth-body {
+    padding: 16px;
+  }
+
+  .ck-gauth-boxes-row {
+    gap: 6px;
+  }
+
+  .ck-gauth-digit-box {
+    height: 45px;
+    font-size: 1.12rem;
+    border-radius: 10px;
+  }
+}
