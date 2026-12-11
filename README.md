@@ -13,11 +13,20 @@
 </p>
 
 <p>
-  <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-19-0f172a?style=flat&logo=react&logoColor=38bdf8" alt="React 19" /></a>
-  <a href="https://vite.dev/"><img src="https://img.shields.io/badge/Vite-8-0f172a?style=flat&logo=vite&logoColor=a78bfa" alt="Vite 8" /></a>
-  <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node.js-Express%205-0f172a?style=flat&logo=nodedotjs&logoColor=4ade80" alt="Node.js" /></a>
-  <a href="https://supabase.com/"><img src="https://img.shields.io/badge/Supabase-Auth%20%26%20DB-0f172a?style=flat&logo=supabase&logoColor=3ecf8e" alt="Supabase" /></a>
-  <a href="https://www.docker.com/"><img src="https://img.shields.io/badge/Docker-CI%2FCD-0f172a?style=flat&logo=docker&logoColor=38bdf8" alt="Docker" /></a>
+  <a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" height="44" alt="React" /></a>&nbsp;
+  <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" height="44" alt="Next.js" /></a>&nbsp;
+  <a href="https://vite.dev/"><img src="https://skillicons.dev/icons?i=vite" height="44" alt="Vite" /></a>&nbsp;
+  <a href="https://www.typescriptlang.org/"><img src="https://skillicons.dev/icons?i=ts" height="44" alt="TypeScript" /></a>&nbsp;
+  <a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" height="44" alt="Node.js" /></a>&nbsp;
+  <a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" height="44" alt="Express" /></a>&nbsp;
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="44" alt="Python" /></a>&nbsp;
+  <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" height="44" alt="PostgreSQL" /></a>&nbsp;
+  <a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" height="44" alt="MongoDB" /></a>&nbsp;
+  <a href="https://supabase.com/"><img src="https://skillicons.dev/icons?i=supabase" height="44" alt="Supabase" /></a>&nbsp;
+  <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" height="44" alt="Docker" /></a>&nbsp;
+  <a href="https://aws.amazon.com/"><img src="https://skillicons.dev/icons?i=aws" height="44" alt="AWS" /></a>&nbsp;
+  <a href="https://vercel.com/"><img src="https://skillicons.dev/icons?i=vercel" height="44" alt="Vercel" /></a>&nbsp;
+  <a href="https://www.figma.com/"><img src="https://skillicons.dev/icons?i=figma" height="44" alt="Figma" /></a>
 </p>
 
 </div>
